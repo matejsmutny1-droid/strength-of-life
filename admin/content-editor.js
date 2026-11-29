@@ -53,7 +53,7 @@ export async function initContentEditor(client) {
         render();
     }
     async function save(changes) {
-        if (!changes.length) return message('Nie sú tu žiadne neuložené zmeny.');
+        if (!changes.length) { render(); return message('Nie sú tu žiadne neuložené zmeny.'); }
         setBusy(true);
         message('Ukladám zmeny…');
         try {
@@ -89,6 +89,7 @@ export async function initContentEditor(client) {
     document.getElementById('reset-content').addEventListener('click', async () => {
         if (busy || !window.confirm('Obnoviť pôvodné texty vybranej stránky? Ostatné stránky a ponuky zostanú zachované.')) return;
         const changes = definition().fields.filter((field) => saved.has(field.key)).map((field) => ({ key: field.key, value: null, expected_updated_at: saved.get(field.key).updated_at }));
+        if (!changes.length) { render(); message('Pôvodné texty sú obnovené.'); return; }
         await save(changes);
     });
     return { get dirty() { return dirty || busy; }, reload, discard: render };

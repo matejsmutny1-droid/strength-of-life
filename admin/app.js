@@ -1,5 +1,5 @@
 import { SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY, offerURL, offerImageURL, slugify, validateOffer, imageBucket } from '../js/offers-data.js?v=20261129-4';
-import { initContentEditor } from './content-editor.js?v=20261129-4';
+import { initContentEditor } from './content-editor.js?v=20261129-5';
 
 const authScreen = document.getElementById('auth-screen');
 const loginForm = document.getElementById('admin-login');
