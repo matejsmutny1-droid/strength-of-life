@@ -25,7 +25,9 @@ set role = 'trainer', display_name = 'Miroslav Hájek'
 where email = 'EMAIL_TRENERA';
 ```
 
-Tréner sa prihlási e-mailom a heslom. Klient otvorí rovnakú adresu portálu, klikne **Ešte nemáš účet? Vytvor si ho**, vyplní svoje údaje a potvrdí e-mail. Účet sa automaticky zobrazí trénerovi v zozname klientov. Tréner mu potom priradí návody. Tréner a klient používajú samostatné e-mailové účty.
+Tréner sa prihlási e-mailom a heslom. Klient otvorí rovnakú adresu portálu, klikne **Ešte nemáš účet? Vytvor si ho** a vyplní svoje údaje. Účet sa automaticky zobrazí trénerovi v zozname klientov. Tréner mu potom priradí návody. Tréner a klient používajú samostatné e-mailové účty.
+
+Aktuálny stav overený 29. 11. 2026: registrácia je povolená bez potvrdenia e-mailu. Vlastný SMTP je vypnutý; pred používaním obnovy hesla alebo zapnutím potvrdzovania e-mailov treba nastaviť odosielateľa a overiť doručenie. Doména portálu je `https://strengthoflife.sk/klientsky-portal/`; táto adresa a jej varianty `?signup=1`, `?recovery=1`, `?invite=1` sú nastavené v Supabase Auth URL Configuration.
 
 ## Súkromie a prístup
 

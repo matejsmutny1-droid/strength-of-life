@@ -58,6 +58,8 @@ V GitHub Pages je nastavená vlastná doména `strengthoflife.sk`, uložená aj 
 
 Pri budúcej zmene hostingu postupujte podľa [aktuálneho návodu GitHubu](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site). HTTPS musí byť aktívne pred ostrým spustením. Samotný push na GitHub nenastaví DNS ani e-mailovú schránku.
 
+Overenie 29. 11. 2026: hlavná doména má platný HTTPS certifikát a zapnuté Enforce HTTPS. Cez HTTPS prešlo 27 kontrol verejných stránok a potrebných súborov. HTTP adresy hlavnej domény aj `www` a pôvodný GitHub náhľad presmerujú na `https://strengthoflife.sk/`. Formspree pre oba formuláre povoľuje CORS z novej domény; tento test neposielal e-mail. GitHub ešte žiada rozšírený certifikát pre `www` (`https_certificate.state: dns_changed`); HTTPS na `www` zatiaľ neprešlo overením, preto používajte hlavnú adresu bez `www`.
+
 Verejný kontaktný e-mail je zatiaľ potvrdený Gmail. `hello@strengthoflife.sk` nahraďte až po vytvorení a overení schránky. Canonical adresy a sitemap už smerujú na finálnu doménu.
 
 ## Obsah ponechaný na neskoršie doplnenie
@@ -68,4 +70,4 @@ Informácie o spracovaní údajov sú v `ochrana-osobnych-udajov.html`. Prevádz
 
 ## Klientsky portál
 
-Samostatný návod je v `klientsky-portal/README.md`. Supabase Auth Site URL je `https://strengthoflife.sk/klientsky-portal/`; povolené návratové URL zahŕňajú túto adresu aj varianty `?signup=1`, `?recovery=1` a `?invite=1`. Po zmene domény sa existujúci používatelia prihlásia znovu. Vlastný SMTP odosielateľ zatiaľ nie je zapnutý; pred registráciou verejných klientov a používaním obnovy hesla ho treba nakonfigurovať a overiť doručenie. Kontaktné formuláre používajú samostatnú službu Formspree.
+Samostatný návod je v `klientsky-portal/README.md`. Supabase Auth Site URL je `https://strengthoflife.sk/klientsky-portal/`; povolené návratové URL zahŕňajú túto adresu aj varianty `?signup=1`, `?recovery=1` a `?invite=1`. Po zmene domény sa existujúci používatelia prihlásia znovu. Registrácia je aktuálne povolená bez potvrdzovania e-mailu (`mailer_autoconfirm: true`). Vlastný SMTP odosielateľ zatiaľ nie je zapnutý; pre obnovu hesla a prípadné zapnutie potvrdzovania registrácií ho treba nakonfigurovať a overiť doručenie. Kontaktné formuláre používajú samostatnú službu Formspree.
