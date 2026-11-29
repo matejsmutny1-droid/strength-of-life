@@ -3,7 +3,8 @@
 Statický web pre Miroslava Hájeka. Nasadenie cez GitHub Pages z vetvy `main`, koreň repozitára. Nevyžaduje build ani balíčky.
 
 - Náhľad: https://matejsmutny1-droid.github.io/strength-of-life/
-- Produkčná doména po pripojení: https://strengthoflife.sk/
+- Produkčná doména: https://strengthoflife.sk/
+- Administrácia obsahu: https://strengthoflife.sk/admin/
 - Lokálny náhľad: `python3 -m http.server 8765 --bind 127.0.0.1`
 - Kontroly bez odoslania e-mailov: `node --test tests/forms.test.cjs tests/offers.test.cjs tests/content.test.cjs`
 - Kontrola lokálnych odkazov a súborov: `python3 tests/check_site.py`
@@ -53,7 +54,9 @@ Texty sa ukladajú cez migráciu `003_site_content.sql`; oprávnenia a atómové
 
 ## Pripojenie domény
 
-Doména sa pripája v **Settings → Pages → Custom domain** a DNS u registrátora podľa [aktuálneho návodu GitHubu](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site). Až po zaregistrovaní a správnom nastavení domény má zmysel pridať `CNAME`; skoré pridanie by presmerovalo funkčný náhľad na ešte nepripravenú doménu. HTTPS musí byť aktívne pred ostrým spustením. Samotný push na GitHub nenastaví DNS ani e-mailovú schránku.
+V GitHub Pages je nastavená vlastná doména `strengthoflife.sk`, uložená aj v súbore `CNAME`. DNS spravuje Websupport. Koreň domény má štyri A záznamy `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`; `www` má CNAME na `matejsmutny1-droid.github.io`. Pôvodné webové A/AAAA záznamy boli nahradené, e-mailové MX/TXT a adresy poštových služieb zostali zachované. GitHub náhľad po pripojení presmeruje na vlastnú doménu.
+
+Pri budúcej zmene hostingu postupujte podľa [aktuálneho návodu GitHubu](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site). HTTPS musí byť aktívne pred ostrým spustením. Samotný push na GitHub nenastaví DNS ani e-mailovú schránku.
 
 Verejný kontaktný e-mail je zatiaľ potvrdený Gmail. `hello@strengthoflife.sk` nahraďte až po vytvorení a overení schránky. Canonical adresy a sitemap už smerujú na finálnu doménu.
 
@@ -65,4 +68,4 @@ Informácie o spracovaní údajov sú v `ochrana-osobnych-udajov.html`. Prevádz
 
 ## Klientsky portál
 
-Samostatný návod je v `klientsky-portal/README.md`. Pri prepnutí na vlastnú doménu nastavte aj produkčné Auth URL v Supabase a overte registráciu, obnovu hesla a oddelenie prístupov medzi klientmi. Zmena verejného webu nenahrádza overenie týchto nastavení.
+Samostatný návod je v `klientsky-portal/README.md`. Supabase Auth Site URL je `https://strengthoflife.sk/klientsky-portal/`; povolené návratové URL zahŕňajú túto adresu aj varianty `?signup=1`, `?recovery=1` a `?invite=1`. Po zmene domény sa existujúci používatelia prihlásia znovu. Vlastný SMTP odosielateľ zatiaľ nie je zapnutý; pred registráciou verejných klientov a používaním obnovy hesla ho treba nakonfigurovať a overiť doručenie. Kontaktné formuláre používajú samostatnú službu Formspree.
