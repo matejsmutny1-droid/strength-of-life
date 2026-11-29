@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="sk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#101010">
+    <title>Správa webu | StrengthofLife</title>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="../favicon.ico" sizes="any">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+    <link rel="stylesheet" href="styles.css?v=20261129-2">
+    <script type="module" src="app.js?v=20261129-2"></script>
+</head>
+<body>
+    <header class="admin-header">
+        <a href="../index.html" class="brand"><img src="../images/logo.svg" alt="Strength of Life"></a>
+        <a href="../index.html" target="_blank" rel="noopener noreferrer">Otvoriť web ↗</a>
+    </header>
+    <main>
+        <section class="login-card" id="auth-screen">
+            <p class="eyebrow">SPRÁVA WEBU</p>
+            <h1>Ponuky pod kontrolou.</h1>
+            <p class="muted">Prihláste sa rovnakým trénerovým účtom ako do klientského portálu.</p>
+            <p id="auth-message" class="status" role="status" aria-live="polite">Overujem prihlásenie…</p>
+            <form id="admin-login" hidden>
+                <label>E-mail<input name="email" type="email" autocomplete="username" required></label>
+                <label>Heslo<input name="password" type="password" autocomplete="current-password" required></label>
+                <button type="submit" class="button primary">Prihlásiť sa</button>
+            </form>
+            <a class="small-link" href="../klientsky-portal/">Obnova hesla v klientskom portáli →</a>
+        </section>
+
+        <section id="admin-workspace" hidden>
+            <div class="page-heading">
+                <div><p class="eyebrow">STRENGTHOFLIFE · SPRÁVA WEBU</p><h1>Ponuky a podujatia</h1><p class="muted">Kemp, zimná príprava aj nová skupina. Vytvorte, upravte a zverejnite, keď ste pripravený.</p></div>
+                <button type="button" class="button secondary" id="admin-logout">Odhlásiť sa</button>
+            </div>
+            <p id="workspace-status" class="status" role="status" aria-live="polite" tabindex="-1"></p>
+            <div class="toolbar">
+                <button type="button" class="button primary" id="new-offer">＋ Pridať ponuku</button>
+                <span class="muted" id="offer-count"></span>
+            </div>
+            <p class="hint">Skrytá ponuka zostane uložená. Keď sa uvoľní kapacita, tlačidlom <strong>Zverejniť</strong> ju vrátite na web. Pre ďalší ročník použite <strong>Duplikovať</strong>.</p>
+            <div class="offer-list" id="offer-list"></div>
+        </section>
+
+        <dialog id="offer-editor" aria-labelledby="editor-title">
+            <form id="offer-form">
+                <div class="editor-heading"><div><p class="eyebrow">SEZÓNNA PONUKA</p><h2 id="editor-title">Nová ponuka</h2></div><button type="button" class="close-button" data-close-editor aria-label="Zavrieť editor">×</button></div>
+                <p class="hint" id="editor-state">Nová ponuka sa uloží ako skrytý koncept.</p>
+                <div class="template-row" id="template-row"><span>Začať zo vzoru:</span><button type="button" data-template="camp" class="text-button">Letný kemp</button><button type="button" data-template="winter" class="text-button">Zimná príprava</button></div>
+                <label>Názov ponuky *<input name="title" required minlength="3" maxlength="160" placeholder="Napr. Zimná športová príprava detí"></label>
+                <label>Adresa ponuky *<input name="slug" required minlength="3" maxlength="100" pattern="[a-z0-9]+(-[a-z0-9]+)*" aria-describedby="slug-help"><small id="slug-help">Krátky názov bez diakritiky, napr. zimna-priprava. Po zverejnení adresu ponechajte, aby fungovali zdieľané odkazy.</small></label>
+                <label>Krátky popis na webe *<textarea name="summary" required minlength="10" maxlength="300" rows="3" placeholder="Dve vety o tom, pre koho je ponuka a čo prináša."></textarea></label>
+                <label>Podrobný popis<textarea name="description" maxlength="6000" rows="7" placeholder="Čo účastníkov čaká, čo je v cene a čo si majú priniesť. Odseky oddeľte prázdnym riadkom."></textarea></label>
+                <label>Termíny a časy<textarea name="schedule" maxlength="2000" rows="4" placeholder="Každý termín môžete napísať na samostatný riadok."></textarea></label>
+                <div class="field-grid"><label>Cena<input name="price" maxlength="80" placeholder="Napr. 85 € / týždeň"></label><label>Pre koho<input name="audience" maxlength="100" placeholder="Napr. Deti 5–15 rokov"></label></div>
+                <label>Miesto<input name="location" maxlength="250" value="Fullova 1, Rajec"></label>
+                <label>Fotografia<input name="image" type="file" accept="image/jpeg,image/png,image/webp"><small>JPG, PNG alebo WebP do 5 MB. Použite fotografiu určenú na verejné zverejnenie.</small></label>
+                <img id="image-preview" class="image-preview" alt="Náhľad fotografie ponuky">
+                <p class="status" id="editor-status" role="status" aria-live="polite" tabindex="-1"></p>
+                <div class="editor-footer"><button type="button" class="button secondary" data-close-editor>Zrušiť</button><button type="submit" class="button primary" id="save-offer">Uložiť koncept</button></div>
+            </form>
+        </dialog>
+    </main>
+    <footer><a href="../klientsky-portal/">Klientsky portál</a><a href="../ochrana-osobnych-udajov.html">Ochrana osobných údajov</a></footer>
+</body>
+</html>

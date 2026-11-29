@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="sk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sezónna ponuka | StrengthofLife</title>
+    <meta name="description" content="Aktuálne sezónne ponuky a podujatia StrengthofLife v Rajci.">
+    <link rel="canonical" href="https://strengthoflife.sk/podujatie.html">
+    <meta name="theme-color" content="#000000">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="stylesheet" href="css/base.css?v=20261129-2">
+    <link rel="stylesheet" href="css/header.css?v=20261129-2">
+    <link rel="stylesheet" href="css/footer.css?v=20261129-2">
+    <style>
+        [hidden] { display: none !important; }
+        .offer-page { background: #111; color: #fff; padding: 100px 20px; min-height: 65vh; }
+        .offer-content { max-width: 1200px; margin: auto; }
+        .offer-top { display: grid; grid-template-columns: 1fr 1.1fr; gap: 60px; align-items: start; }
+        .offer-top img { width: 100%; max-height: 550px; object-fit: cover; border-radius: 12px; }
+        .offer-page h1 { font-size: clamp(30px, 4vw, 52px); line-height: 1.15; margin-bottom: 24px; text-transform: uppercase; overflow-wrap: anywhere; }
+        .offer-page h2 { font-size: 24px; margin-bottom: 14px; }
+        .offer-label { color: #ff2a1a; font-size: 13px; letter-spacing: 2px; font-weight: 800; margin-bottom: 20px; }
+        .offer-summary { font-size: 19px; color: #ccc; margin-bottom: 25px; }
+        .offer-facts { display: grid; gap: 18px; margin: 24px 0 30px; }
+        .offer-facts dt { color: #aaa; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; }
+        .offer-facts dd { margin: 4px 0 0; font-size: 20px; white-space: pre-line; overflow-wrap: anywhere; }
+        .offer-button { display: inline-flex; justify-content: center; padding: 18px 30px; background: #ff2a1a; color: #fff; border-radius: 4px; font-weight: 800; text-align: center; }
+        .offer-body { max-width: 850px; margin: 70px auto 0; }
+        .offer-body p { white-space: pre-line; color: #ccc; font-size: 18px; line-height: 1.8; overflow-wrap: anywhere; }
+        .offer-unavailable { max-width: 700px; text-align: center; margin: auto; }
+        .offer-unavailable p { margin: 25px 0; color: #bbb; }
+        @media (max-width: 992px) { .offer-page { padding: 70px 20px; } .offer-top { grid-template-columns: 1fr; gap: 35px; } .offer-top img { max-height: 360px; } }
+    </style>
+</head>
+<body>
+<header class="header">
+    <div class="container">
+        <a href="index.html" class="logo">
+            <img src="images/logo.svg" alt="Strength of Life">
+        </a>
+
+        <button type="button" class="hamburger" id="hamburger" aria-label="Otvoriť navigáciu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav" id="nav-menu" aria-label="Hlavná navigácia">
+            <ul>
+                <li><a href="index.html" >DOMOV</a></li>
+                <li><a href="about.html">O MNE</a></li>
+                <li><a href="services.html">SLUŽBY</a></li>
+                <li><a href="gallery.html">GALÉRIA</a></li>
+                <li><a href="contact.html">KONTAKT</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<main class="offer-page">
+    <p class="offer-content" id="offer-loading" role="status">Načítavam ponuku…</p>
+    <section class="offer-content" data-offer-detail hidden>
+        <div class="offer-top">
+            <img src="images/hero.avif" alt="">
+            <div>
+                <p class="offer-label">STRENGTHOFLIFE · SEZÓNNA PONUKA</p>
+                <h1></h1>
+                <p class="offer-summary" data-offer-summary></p>
+                <dl class="offer-facts">
+                    <div data-optional><dt>Pre koho</dt><dd data-offer-audience></dd></div>
+                    <div data-optional><dt>Termíny a časy</dt><dd data-offer-schedule></dd></div>
+                    <div data-optional><dt>Cena</dt><dd data-offer-price></dd></div>
+                    <div data-optional><dt>Miesto</dt><dd data-offer-location></dd></div>
+                </dl>
+                <a href="contact.html" class="offer-button" data-offer-contact>MÁM ZÁUJEM</a>
+            </div>
+        </div>
+        <div class="offer-body" data-optional><h2>O ponuke</h2><p data-offer-description></p></div>
+    </section>
+    <section id="offer-unavailable" class="offer-unavailable" hidden>
+        <h1>Táto ponuka práve nie je dostupná</h1>
+        <p>Ponuka môže byť naplnená alebo mimo sezóny. Ozvite sa nám a radi vám poradíme s aktuálnymi možnosťami.</p>
+        <a href="contact.html" class="offer-button">KONTAKTOVAŤ TRÉNERA</a>
+    </section>
+</main>
+<footer class="footer">
+    <div class="footer-top">
+        <div class="footer-cta">
+            <span class="footer-label">ZAČNI DNES</span>
+            <h2>Sila. Kondícia. Výsledky.</h2>
+            <p>Každý progres začína prvým krokom. Napíš mi a spoločne nastavíme plán, ktorý bude fungovať dlhodobo.</p>
+            <div class="footer-buttons">
+                <a href="tel:+421910109147" class="footer-btn">Zavolať</a>
+                <a href="https://wa.me/421910109147" target="_blank" rel="noopener noreferrer" class="footer-btn red">WhatsApp</a>
+            </div>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Kontakt</h3>
+            <a href="tel:+421910109147">+421 910 109 147</a>
+            <a href="mailto:miroslavhajek5@gmail.com">miroslavhajek5@gmail.com</a>
+            <a href="https://www.instagram.com/strength_of_life_/" target="_blank" rel="noopener noreferrer">IG: @strength_of_life_</a>
+            <p>Fullova 1<br>Rajec, Slovensko</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 StrengthofLife. Všetky práva vyhradené.</p>
+        <a class="footer-privacy" href="ochrana-osobnych-udajov.html">Ochrana osobných údajov</a> · <a class="footer-privacy" href="admin/">Správa webu</a>
+    </div>
+</footer>
+<script src="js/script.js?v=20261129-2"></script>
+<script type="module" src="js/offers.js?v=20261129-2"></script>
+</body>
+</html>

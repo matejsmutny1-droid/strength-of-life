@@ -5,7 +5,7 @@ Statický web pre Miroslava Hájeka. Nasadenie cez GitHub Pages z vetvy `main`, 
 - Náhľad: https://matejsmutny1-droid.github.io/strength-of-life/
 - Produkčná doména po pripojení: https://strengthoflife.sk/
 - Lokálny náhľad: `python3 -m http.server 8765 --bind 127.0.0.1`
-- Kontrola spracovania formulárov bez odoslania e-mailov: `node --test tests/forms.test.cjs`
+- Kontroly bez odoslania e-mailov: `node --test tests/forms.test.cjs tests/offers.test.cjs`
 
 ## Formuláre
 
@@ -15,11 +15,26 @@ Príjemca je nastavený vo Formspree, nie v HTML:
 | --- | --- | --- |
 | Kontakt | `mbgjzznv` | `miroslavhajek5@gmail.com` |
 | Športová príprava detí | `xzebjjng` | `miroslavhajek5@gmail.com` |
-| Letný kemp | `mbgjzznv`, odlíšený predmetom správy | `miroslavhajek5@gmail.com` |
+| Záujem o sezónnu ponuku / kemp | `mbgjzznv`, odlíšený predmetom správy | `miroslavhajek5@gmail.com` |
 
 Príjemcovia a zapnutie e-mailových akcií boli overené v rozhraní Formspree 29. 11. 2026. Testy simulujú úspech aj chyby služby a neposielajú skúšobné e-maily. Doručenie až do schránky treba potvrdiť po reálnom testovacom odoslaní.
 
-Spoločný skript `js/forms.js` kontroluje výber aspoň jednej skupiny/termínu, bráni opakovanému odoslaniu počas požiadavky a ponecháva údaje pri chybe. Pole `email` zabezpečuje správny Reply-To. Pole `_gotcha` je honeypot; ďalšie pravidlá ochrany pred spamom sa nastavujú vo Formspree. Vypnutie JavaScriptu zachová štandardné odoslanie POST, ale nie kontrolu skupiny checkboxov.
+Spoločný skript `js/forms.js` kontroluje výber aspoň jednej tréningovej skupiny, bráni opakovanému odoslaniu počas požiadavky a ponecháva údaje pri chybe. Pole `email` zabezpečuje správny Reply-To. Pole `_gotcha` je honeypot; ďalšie pravidlá ochrany pred spamom sa nastavujú vo Formspree. Vypnutie JavaScriptu zachová štandardné odoslanie POST, ale nie kontrolu skupiny checkboxov. Tlačidlo Mám záujem pri sezónnej ponuke otvorí kontaktný formulár s vyplneným názvom ponuky.
+
+## Správa sezónnych ponúk
+
+Admin je na `/admin/` (na náhľade `/strength-of-life/admin/`). Prihlasuje sa rovnakým účtom s rolou `trainer` ako do klientského portálu. Bežný klient ani neprihlásený návštevník nemôže upravovať ponuky; oprávnenia vynucuje databázové RLS, nielen skryté tlačidlá.
+
+Po migrácii `klientsky-portal/supabase/migrations/002_site_offers.sql` je k dispozícii skrytý pôvodný letný kemp s nezmenenými termínmi. Admin môže:
+
+1. Pridať novú ponuku alebo použiť vzor Letný kemp / Zimná príprava.
+2. Upraviť názov, popisy, termíny, cenu, cieľovú skupinu, miesto a fotografiu.
+3. Uložiť koncept a tlačidlom Zverejniť ho pridať na úvodnú stránku aj medzi služby.
+4. Jedným kliknutím ponuku skryť bez jej vymazania; pri ďalšej sezóne ju duplikovať a upraviť termíny.
+
+Zverejnenie a skrytie sa prejaví pri ďalšom načítaní stránky, bez Git commitu alebo nasadenia. Skryté ponuky nie sú čitateľné ani cez verejné API alebo priamy odkaz. Nahrané fotografie sú určené na verejné použitie a zostávajú dostupné cez svoju URL aj po skrytí ponuky; nevkladajte súkromné ani klientské materiály. Formát fotografie: JPG/PNG/WebP do 5 MB.
+
+Kmeňové stránky a dizajn sa cez túto administráciu nemenia. Pôvodná adresa `letny-kemp.html` otvára spravovanú ponuku; keď je skrytá, návštevník dostane informáciu, že práve nie je dostupná.
 
 ## Pripojenie domény
 

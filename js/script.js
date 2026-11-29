@@ -70,6 +70,13 @@ window.addEventListener('scroll', () => {
     lastScroll = currentScroll;
 });
 document.addEventListener('DOMContentLoaded', () => {
+    const offerName = new URLSearchParams(window.location.search).get('ponuka');
+    const contactMessage = document.querySelector('#contactForm textarea[name="message"]');
+    if (offerName && offerName.length <= 160 && contactMessage && !contactMessage.value) {
+        contactMessage.value = `Dobrý deň, mám záujem o ponuku „${offerName}“. Prosím o bližšie informácie.`;
+        const subject = document.querySelector('#contactForm input[name="subject"]');
+        if (subject) subject.value = `StrengthofLife – záujem: ${offerName}`;
+    }
     const loadMap = document.getElementById('load-map');
     const contactMap = document.getElementById('contact-map');
     if (loadMap && contactMap) {

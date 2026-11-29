@@ -212,6 +212,7 @@ function renderProfile() {
 
 function renderNavForRole() {
     const isTrainer = currentProfile.role === 'trainer';
+    document.querySelector('[data-web-admin]').hidden = !isTrainer;
     document.querySelectorAll('.nav-item[data-view="clients"]').forEach((item) => item.hidden = !isTrainer);
     document.querySelectorAll('.nav-item[data-view="overview"]').forEach((item) => item.hidden = !isTrainer);
     document.querySelector('[data-action="new-guide"]')?.toggleAttribute('hidden', !isTrainer);
