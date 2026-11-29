@@ -29,7 +29,7 @@ Verejný kontaktný e-mail je zatiaľ potvrdený Gmail. `hello@strengthoflife.sk
 
 ## Obsah ponechaný na neskoršie doplnenie
 
-Galéria zostáva vo fáze „pripravujeme“. Na výslovné želanie vlastníka sa nemenili termíny kempu z leta 2026; pred propagáciou ďalšej sezóny aktualizujte aj hodnoty termínov vo formulári. Favicon je samostatná značka SL v existujúcich farbách; hlavné logo sa nemenilo.
+Galéria zostáva vo fáze „pripravujeme“. Kemp je dočasne skrytý z verejnej ponuky; pôvodné termíny z leta 2026 zostávajú zachované pre neskoršiu úpravu. Favicon je samostatná značka SL v existujúcich farbách; hlavné logo sa nemenilo.
 
 Informácie o spracovaní údajov sú v `ochrana-osobnych-udajov.html`. Prevádzkovateľ má pred spustením potvrdiť, že uvedená identita, postupy uchovávania údajov a využívané služby zodpovedajú jeho skutočnému nastaveniu; prípadné firemné údaje doplňte podľa reálneho prevádzkovateľa.
 
