@@ -32,7 +32,8 @@ class Page(HTMLParser):
 
 
 pages = [Page(path) for path in root.rglob('*.html')
-         if path.name != 'index-old.html' and '.git' not in path.parts and 'node_modules' not in path.parts]
+         if path.name != 'index-old.html' and '.git' not in path.parts and 'node_modules' not in path.parts
+         and not re.fullmatch(r'google[0-9a-f]{16}\.html', path.name)]
 errors = []
 for page in pages:
     name = page.path.relative_to(root)
