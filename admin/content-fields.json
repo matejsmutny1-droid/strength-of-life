@@ -97,7 +97,7 @@
       {
         "key": "seo.home.title",
         "label": "Názov záložky prehliadača",
-        "default": "Strength of Life | Silový tréning Rajec",
+        "default": "Miroslav Hájek | Kondičný tréner Rajec – StrengthofLife",
         "type": "text",
         "max": 160,
         "group": "Vyhľadávanie a záložka"
@@ -105,15 +105,15 @@
       {
         "key": "seo.home.description",
         "label": "Vyhľadávanie – krátky popis stránky",
-        "default": "Individuálny silový tréning, športová príprava detí, rehabilitačné programy a bežecké plány v Rajci. Dohodnite si konzultáciu so StrengthofLife.",
+        "default": "Miroslav Hájek, osobný a kondičný tréner v Rajci. Individuálny silový tréning, športová príprava detí, bežecké plány a laktátové testovanie.",
         "type": "textarea",
         "max": 300,
         "group": "Vyhľadávanie a záložka"
       },
       {
         "key": "home.p.0",
-        "label": "Text – STRENGTHofLIFE",
-        "default": "STRENGTHofLIFE",
+        "label": "Text – MIROSLAV HÁJEK · RAJEC",
+        "default": "MIROSLAV HÁJEK · RAJEC",
         "type": "textarea",
         "max": 3000,
         "group": "Úvod"
@@ -128,16 +128,16 @@
       },
       {
         "key": "home.h2.0",
-        "label": "Nadpis – Silový tréning v Rajci",
-        "default": "Silový tréning v Rajci",
+        "label": "Nadpis – Kondičný tréner v Rajci",
+        "default": "Kondičný tréner v Rajci",
         "type": "text",
         "max": 220,
         "group": "Úvod"
       },
       {
         "key": "home.p.1",
-        "label": "Text – Pomáham klientom zlepšiť silu, kondíciu a zdravie cez individuáln",
-        "default": "Pomáham klientom zlepšiť silu, kondíciu a zdravie cez individuálny prístup a dlhodobý systém tréningu.",
+        "label": "Text – Som Miroslav Hájek, osobný a kondičný tréner v Rajci. Pomôžem vám",
+        "default": "Som Miroslav Hájek, osobný a kondičný tréner v Rajci. Pomôžem vám zlepšiť silu, kondíciu a pohyb cez individuálny tréning.",
         "type": "textarea",
         "max": 3000,
         "group": "Úvod"
@@ -248,8 +248,8 @@
       },
       {
         "key": "home.p.7",
-        "label": "Text – Každý tréning vychádza z vašich cieľov, skúseností a aktuálnych m",
-        "default": "Každý tréning vychádza z vašich cieľov, skúseností a aktuálnych možností. Ozvite sa a spoločne preberieme, čo vám bude najviac vyhovovať.",
+        "label": "Text – Hľadáte osobného trénera v Rajci a okolí? Som Miroslav Hájek a tr",
+        "default": "Hľadáte osobného trénera v Rajci a okolí? Som Miroslav Hájek a tréning prispôsobím vašim cieľom, skúsenostiam a možnostiam. Venujem sa silovému tréningu, kondičnej príprave, bežeckým plánom a pohybovému rozvoju detí. Ozvite sa a spoločne vyberieme vhodnú službu.",
         "type": "textarea",
         "max": 3000,
         "group": "Osobný prístup"
@@ -287,7 +287,7 @@
       {
         "key": "seo.about.title",
         "label": "Názov záložky prehliadača",
-        "default": "O mne | StrengthofLife",
+        "default": "Miroslav Hájek – osobný a kondičný tréner v Rajci",
         "type": "text",
         "max": 160,
         "group": "Vyhľadávanie a záložka"
@@ -295,15 +295,15 @@
       {
         "key": "seo.about.description",
         "label": "Vyhľadávanie – krátky popis stránky",
-        "default": "Spoznajte trénera StrengthofLife v Rajci a jeho prístup k silovému tréningu, športovej príprave a dlhodobému zlepšovaniu pohybu.",
+        "default": "Spoznajte Miroslava Hájeka, kondičného a osobného trénera v Rajci. Silový tréning, pohybový rozvoj detí a skúsenosti z futbalu a triatlonu.",
         "type": "textarea",
         "max": 300,
         "group": "Vyhľadávanie a záložka"
       },
       {
         "key": "about.h1.0",
-        "label": "Hlavný nadpis – MÔJ PRÍBEH",
-        "default": "MÔJ PRÍBEH",
+        "label": "Hlavný nadpis – MIROSLAV HÁJEK",
+        "default": "MIROSLAV HÁJEK",
         "type": "text",
         "max": 220,
         "group": "O mne – úvod"
@@ -318,8 +318,8 @@
       },
       {
         "key": "about.p.0",
-        "label": "Text – Šport bol súčasťou môjho života od úplného začiatku. Vyrastal som",
-        "default": "Šport bol súčasťou môjho života od úplného začiatku. Vyrastal som vo futbalovom prostredí a postupne som sa dostal až na vyššie úrovne, kde som mal možnosť byť medzi profesionálnymi hráčmi.",
+        "label": "Text – Som Miroslav Hájek, kondičný a osobný tréner pôsobiaci v Rajci po",
+        "default": "Som Miroslav Hájek, kondičný a osobný tréner pôsobiaci v Rajci pod značkou StrengthofLife. Šport bol súčasťou môjho života od úplného začiatku. Vyrastal som vo futbalovom prostredí a postupne som sa dostal až na vyššie úrovne, kde som mal možnosť byť medzi profesionálnymi hráčmi.",
         "type": "textarea",
         "max": 3000,
         "group": "O mne – úvod"
@@ -533,7 +533,7 @@
       {
         "key": "seo.services.title",
         "label": "Názov záložky prehliadača",
-        "default": "Služby | StrengthofLife",
+        "default": "Osobný a kondičný tréning Rajec | Miroslav Hájek",
         "type": "text",
         "max": 160,
         "group": "Vyhľadávanie a záložka"
@@ -541,7 +541,7 @@
       {
         "key": "seo.services.description",
         "label": "Vyhľadávanie – krátky popis stránky",
-        "default": "Prehľad tréningových služieb v Rajci: osobný silový tréning, príprava detí, rehabilitačné programy, bežecké plány, športový kemp a laktátový test.",
+        "default": "Tréningové služby Miroslava Hájeka v Rajci: osobný silový tréning, športová príprava detí, bežecké plány, návrat k pohybu a laktátové testy.",
         "type": "textarea",
         "max": 300,
         "group": "Vyhľadávanie a záložka"
@@ -675,7 +675,7 @@
       {
         "key": "seo.gallery.title",
         "label": "Názov záložky prehliadača",
-        "default": "Galéria | StrengthofLife",
+        "default": "Galéria – pripravujeme | StrengthofLife Rajec",
         "type": "text",
         "max": 160,
         "group": "Vyhľadávanie a záložka"
@@ -683,7 +683,7 @@
       {
         "key": "seo.gallery.description",
         "label": "Vyhľadávanie – krátky popis stránky",
-        "default": "Galéria fotografií z tréningov a športovej prípravy StrengthofLife v Rajci.",
+        "default": "Galériu tréningov StrengthofLife v Rajci pripravujeme.",
         "type": "textarea",
         "max": 300,
         "group": "Vyhľadávanie a záložka"
@@ -721,7 +721,7 @@
       {
         "key": "seo.contact_page.title",
         "label": "Názov záložky prehliadača",
-        "default": "Kontakt | StrengthofLife",
+        "default": "Kontakt – Miroslav Hájek, kondičný tréner Rajec",
         "type": "text",
         "max": 160,
         "group": "Vyhľadávanie a záložka"
@@ -729,7 +729,7 @@
       {
         "key": "seo.contact_page.description",
         "label": "Vyhľadávanie – krátky popis stránky",
-        "default": "Kontaktujte StrengthofLife v Rajci a dohodnite si tréning, konzultáciu alebo športovú diagnostiku.",
+        "default": "Kontaktujte Miroslava Hájeka, kondičného a osobného trénera v Rajci. Dohodnite si tréning alebo konzultáciu. Telefón, e-mail a mapa tréningového centra.",
         "type": "textarea",
         "max": 300,
         "group": "Vyhľadávanie a záložka"
@@ -744,8 +744,8 @@
       },
       {
         "key": "contact_page.p.0",
-        "label": "Text – Máte záujem o individuálne tréningy, športovú prípravu detí, reha",
-        "default": "Máte záujem o individuálne tréningy, športovú prípravu detí, rehabilitačné programy alebo laktátové testovanie? Napíšte mi alebo zavolajte.",
+        "label": "Text – Miroslav Hájek, kondičný a osobný tréner v Rajci. Máte záujem o i",
+        "default": "Miroslav Hájek, kondičný a osobný tréner v Rajci. Máte záujem o individuálny tréning, športovú prípravu detí, bežecký plán alebo laktátové testovanie? Napíšte mi alebo zavolajte.",
         "type": "textarea",
         "max": 3000,
         "group": "Kontakt"
@@ -759,7 +759,7 @@
       {
         "key": "seo.strength.title",
         "label": "Názov záložky prehliadača",
-        "default": "Individuálny silový tréning | StrengthofLife",
+        "default": "Osobný silový tréning Rajec | Miroslav Hájek",
         "type": "text",
         "max": 160,
         "group": "Vyhľadávanie a záložka"
@@ -767,7 +767,7 @@
       {
         "key": "seo.strength.description",
         "label": "Vyhľadávanie – krátky popis stránky",
-        "default": "Osobný silový tréning v Rajci prispôsobený vašej kondícii, cieľom a skúsenostiam. Zameranie na techniku, silu a postupný progres.",
+        "default": "Individuálny silový tréning v Rajci s Miroslavom Hájekom. Osobný tréner, správna technika, rozvoj sily a kondície podľa vašich cieľov.",
         "type": "textarea",
         "max": 300,
         "group": "Vyhľadávanie a záložka"
@@ -782,8 +782,8 @@
       },
       {
         "key": "strength.p.0",
-        "label": "Text – Tréning je prispôsobený tvojej aktuálnej forme a možnostiam. Zame",
-        "default": "Tréning je prispôsobený tvojej aktuálnej forme a možnostiam. Zameriame sa na silu, kondíciu, techniku a efektívny progres pre dosiahnutie viditeľných výsledkov.",
+        "label": "Text – Individuálny silový tréning v Rajci vediem osobne ako tréner Miro",
+        "default": "Individuálny silový tréning v Rajci vediem osobne ako tréner Miroslav Hájek. Tréning prispôsobím tvojej aktuálnej forme a možnostiam. Zameriame sa na silu, kondíciu, správnu techniku a postupný progres.",
         "type": "textarea",
         "max": 3000,
         "group": "Detail služby"
@@ -877,7 +877,7 @@
       {
         "key": "seo.rehab.title",
         "label": "Názov záložky prehliadača",
-        "default": "Rehabilitačné programy | StrengthofLife",
+        "default": "Návrat k pohybu a kondičný tréning Rajec | Miroslav Hájek",
         "type": "text",
         "max": 160,
         "group": "Vyhľadávanie a záložka"
@@ -885,7 +885,7 @@
       {
         "key": "seo.rehab.description",
         "label": "Vyhľadávanie – krátky popis stránky",
-        "default": "Individuálny návrat k pohybu po zranení alebo bolesti v Rajci, s postupným a bezpečným zaťažovaním.",
+        "default": "Postupný návrat k pohybu v Rajci s trénerom Miroslavom Hájekom. Individuálny rozvoj sily, stability a pohybových návykov podľa vašich možností.",
         "type": "textarea",
         "max": 300,
         "group": "Vyhľadávanie a záložka"
@@ -900,8 +900,8 @@
       },
       {
         "key": "rehab.p.0",
-        "label": "Text – Zbavte sa bolesti a posilnite svoje telo pod dohľadom odborníka. ",
-        "default": "Zbavte sa bolesti a posilnite svoje telo pod dohľadom odborníka. Zameriavame sa na dlhodobé výsledky a prevenciu budúcich zranení.",
+        "label": "Text – Návrat k pohybu a kondičný tréning v Rajci s Miroslavom Hájekom. ",
+        "default": "Návrat k pohybu a kondičný tréning v Rajci s Miroslavom Hájekom. Postupne budujeme silu, stabilitu a pohybové návyky podľa vašich možností. Pri zdravotných ťažkostiach tréning nadväzuje na odporúčania lekára alebo fyzioterapeuta.",
         "type": "textarea",
         "max": 3000,
         "group": "Detail služby"
@@ -995,7 +995,7 @@
       {
         "key": "seo.running.title",
         "label": "Názov záložky prehliadača",
-        "default": "Individuálny bežecký plán na mieru | StrengthofLife",
+        "default": "Bežecký plán na mieru – tréner Rajec | Miroslav Hájek",
         "type": "text",
         "max": 160,
         "group": "Vyhľadávanie a záložka"
@@ -1003,7 +1003,7 @@
       {
         "key": "seo.running.description",
         "label": "Vyhľadávanie – krátky popis stránky",
-        "default": "Bežecký tréningový plán prispôsobený vašej aktuálnej kondícii, cieľu a časovým možnostiam.",
+        "default": "Bežecké plány od Miroslava Hájeka, kondičného trénera z Rajca. Individuálna príprava na 5 km, 10 km, polmaratón a maratón podľa vašich možností.",
         "type": "textarea",
         "max": 300,
         "group": "Vyhľadávanie a záložka"
@@ -1018,8 +1018,8 @@
       },
       {
         "key": "running.p.0",
-        "label": "Text – Dosiahnite svoje ciele bezpečne a efektívne. Či už plánujete prvý",
-        "default": "Dosiahnite svoje ciele bezpečne a efektívne. Či už plánujete prvých 5 km alebo maratónsky debut, pripravím vám stratégiu, ktorá rešpektuje vašu aktuálnu formu a zdravý progres.",
+        "label": "Text – Som Miroslav Hájek, kondičný tréner z Rajca, a pripravím vám beže",
+        "default": "Som Miroslav Hájek, kondičný tréner z Rajca, a pripravím vám bežecký plán na mieru. Či už plánujete prvých 5 km, polmaratón alebo maratónsky debut, tréning prispôsobím vašej aktuálnej forme a časovým možnostiam.",
         "type": "textarea",
         "max": 3000,
         "group": "Detail služby"
@@ -1113,7 +1113,7 @@
       {
         "key": "seo.lactate.title",
         "label": "Názov záložky prehliadača",
-        "default": "Test laktátovej krivky | StrengthofLife",
+        "default": "Laktátový test Rajec – tréningové zóny | Miroslav Hájek",
         "type": "text",
         "max": 160,
         "group": "Vyhľadávanie a záložka"
@@ -1121,7 +1121,7 @@
       {
         "key": "seo.lactate.description",
         "label": "Vyhľadávanie – krátky popis stránky",
-        "default": "Laktátový test a diagnostika kondície pre presnejšie nastavenie bežeckého a vytrvalostného tréningu.",
+        "default": "Laktátové testovanie v Rajci s Miroslavom Hájekom. Test laktátovej krivky a nastavenie tréningových zón pre beh a vytrvalostnú prípravu.",
         "type": "textarea",
         "max": 300,
         "group": "Vyhľadávanie a záložka"
@@ -1152,8 +1152,8 @@
       },
       {
         "key": "lactate.p.0",
-        "label": "Text – Zistite presne, ako váš organizmus reaguje na záťaž. Vymeňte odha",
-        "default": "Zistite presne, ako váš organizmus reaguje na záťaž. Vymeňte odhady za exaktné fyziologické dáta a nastavte si tréningové zóny tak, aby ste napredovali maximálne efektívne.",
+        "label": "Text – Laktátové testovanie v Rajci s trénerom Miroslavom Hájekom vám po",
+        "default": "Laktátové testovanie v Rajci s trénerom Miroslavom Hájekom vám pomôže lepšie porozumieť reakcii organizmu na záťaž. Podľa nameraných hodnôt nastavíme tréningové zóny pre beh a vytrvalostnú prípravu.",
         "type": "textarea",
         "max": 3000,
         "group": "Detail služby"
@@ -1295,7 +1295,7 @@
       {
         "key": "seo.kids.title",
         "label": "Názov záložky prehliadača",
-        "default": "Športová príprava detí v Rajci | Miroslav Hájek",
+        "default": "Športová príprava detí Rajec | Miroslav Hájek",
         "type": "text",
         "max": 160,
         "group": "Vyhľadávanie a záložka"
@@ -1303,7 +1303,7 @@
       {
         "key": "seo.kids.description",
         "label": "Vyhľadávanie – krátky popis stránky",
-        "default": "Športová príprava detí v Rajci s trénerom Miroslavom Hájekom. Skupiny pre deti 5–8 a 9–15 rokov, tréning 6 € za jednotku.",
+        "default": "Športová príprava detí v Rajci s Miroslavom Hájekom. Hravý rozvoj koordinácie, kondície a pohybových návykov pre deti od 5 do 15 rokov.",
         "type": "textarea",
         "max": 300,
         "group": "Vyhľadávanie a záložka"
@@ -1318,8 +1318,8 @@
       },
       {
         "key": "kids.p.0",
-        "label": "Text – Silné, zdravé a sebavedomé deti. Komplexný pohybový rozvoj, ktorý",
-        "default": "Silné, zdravé a sebavedomé deti. Komplexný pohybový rozvoj, ktorý učí deti správne behať, skákať a hýbať sa bez bolesti — a pomáha im budovať lásku k športu na celý život.",
+        "label": "Text – Všeobecná športová príprava detí v Rajci s trénerom Miroslavom Há",
+        "default": "Všeobecná športová príprava detí v Rajci s trénerom Miroslavom Hájekom. Hravou formou rozvíjame beh, skoky, koordináciu a kondíciu a pomáhame deťom budovať pozitívny vzťah k športu.",
         "type": "textarea",
         "max": 3000,
         "group": "Detail služby"

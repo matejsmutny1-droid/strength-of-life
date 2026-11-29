@@ -49,6 +49,47 @@ function applyContacts(values) {
     }
 }
 
+export function syncStructuredData(values) {
+    const script = document.getElementById('site-structured-data');
+    if (!script) return;
+    try {
+        const data = JSON.parse(script.textContent);
+        for (const node of data['@graph'] || []) {
+            if (node['@id']?.endsWith('#webpage')) {
+                node.name = document.title;
+                node.description = document.querySelector('meta[name="description"]')?.content || node.description;
+            }
+            if (!node['@id']?.endsWith('#business')) continue;
+            const phone = values.get('contact.phone');
+            const email = values.get('contact.email');
+            const instagram = values.get('contact.instagram')?.replace(/^@/, '');
+            if (phone && /^\+?[\d ()-]{9,30}$/.test(phone)) node.telephone = phone.replace(/[^+\d]/g, '');
+            if (email && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) node.email = email;
+            if (instagram && /^[A-Za-z0-9._]{1,30}$/.test(instagram)) node.sameAs = [`https://www.instagram.com/${instagram}/`];
+            const address = values.get('contact.address');
+            if (address && address.trim() !== 'Fullova 1\nRajec, Slovensko') {
+                const parts = address.split(/\n|,/).map((part) => part.trim()).filter(Boolean);
+                node.address = { '@type': 'PostalAddress', streetAddress: parts[0] };
+                const city = parts[1]?.match(/^(?:(\d{3}\s?\d{2})\s+)?(.+)$/);
+                if (city) {
+                    node.address.addressLocality = city[2];
+                    if (city[1]) node.address.postalCode = city[1];
+                }
+                if (parts.some((part) => /^(Slovensko|SK)$/i.test(part))) node.address.addressCountry = 'SK';
+                // A changed address must not retain the old location's verified coordinates.
+                delete node.geo;
+                delete node.hasMap;
+            }
+        }
+        const service = data['@graph']?.find((node) => node['@type'] === 'Service');
+        const summary = document.querySelector('.service-description');
+        if (service && summary) service.description = summary.textContent.trim().replace(/\s+/g, ' ');
+        script.textContent = JSON.stringify(data);
+    } catch (error) {
+        // A metadata error must never interrupt public content or contact updates.
+    }
+}
+
 export function applyContent(rows) {
     const values = new Map(rows.map((row) => [row.key, row.value]));
     document.querySelectorAll('[data-content-key]').forEach((target) => {
@@ -72,6 +113,7 @@ export function applyContent(rows) {
         }
     });
     applyContacts(values);
+    syncStructuredData(values);
 }
 
 if (typeof document !== 'undefined' && !location.pathname.includes('/admin/')) {

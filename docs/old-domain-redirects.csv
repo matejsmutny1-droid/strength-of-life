@@ -1,0 +1,13 @@
+old_path,new_url,status
+/,https://strengthoflife.sk/,Pripravené; nenastavené na starej doméne
+/kontakt,https://strengthoflife.sk/contact.html,Pripravené; nenastavené na starej doméne
+/o-mne,https://strengthoflife.sk/about.html,Pripravené; nenastavené na starej doméne
+/portfolio,https://strengthoflife.sk/services.html,Overiť cieľ vo Wixe pred aktiváciou
+/inquiry-services-page,https://strengthoflife.sk/contact.html,Overiť cieľ vo Wixe pred aktiváciou
+/portfolio-collections/portfolio,https://strengthoflife.sk/services.html,Overiť cieľ vo Wixe pred aktiváciou
+/portfolio-collections/portfolio/individual-strength-training,https://strengthoflife.sk/individualny-silovy-trening.html,Overiť cieľ vo Wixe pred aktiváciou
+/portfolio-collections/portfolio/childrens-sports-training,https://strengthoflife.sk/sportova-priprava-deti.html,Overiť cieľ vo Wixe pred aktiváciou
+/portfolio-collections/portfolio/running-plan-development,https://strengthoflife.sk/bezecke-plany.html,Overiť cieľ vo Wixe pred aktiváciou
+/portfolio-collections/portfolio/rehabilitation-programs,https://strengthoflife.sk/rehabilitacne-programy.html,Overiť cieľ vo Wixe pred aktiváciou
+/portfolio-collections/portfolio/testovanie,https://strengthoflife.sk/laktatovy-test.html,Overiť cieľ vo Wixe pred aktiváciou
+/portfolio-collections/portfolio/recovery-services,,Cieľ treba potvrdiť vo Wixe; nepresmerovať naslepo

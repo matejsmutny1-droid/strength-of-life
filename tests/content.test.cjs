@@ -16,6 +16,8 @@ async function withDocument(selectors, action) {
     const api = await import('../js/site-content.js');
     const previous = global.document;
     global.document = {
+        title: 'Upravená stránka',
+        getElementById: (id) => (selectors['#' + id] || [])[0] || null,
         querySelectorAll: (selector) => selectors[selector] || [],
         querySelector: (selector) => (selectors[selector] || [])[0] || null,
         createElement: (tag) => node(tag.toUpperCase()),
@@ -33,6 +35,28 @@ test('edited text stays plain text and retains deliberate line breaks', async ()
         assert.equal(heading.children[0].textContent, '<img src=x onerror=alert(1)>');
         assert.equal(heading.children[1].tagName, 'BR');
         assert.equal(heading.children[2].textContent, 'Silnejší každý deň');
+    });
+});
+
+test('structured data follows edited contacts and removes stale map coordinates', async () => {
+    const script = { textContent: JSON.stringify({ '@graph': [
+        { '@id': 'https://strengthoflife.sk/#business', telephone: 'old', email: 'old', geo: { latitude: 49 }, hasMap: 'old map' },
+        { '@id': 'https://strengthoflife.sk/about.html#webpage', name: 'old', description: 'old' },
+    ] }) };
+    await withDocument({ '#site-structured-data': [script], 'meta[name="description"]': [{ content: 'Nový popis' }] }, ({ syncStructuredData }) => {
+        syncStructuredData(new Map([
+            ['contact.phone', '+421 900 123 456'], ['contact.email', 'trener@example.com'],
+            ['contact.instagram', '@strength_of_life_'], ['contact.address', 'Nová 2\n010 01 Žilina, Slovensko'],
+        ]));
+        const [business, page] = JSON.parse(script.textContent)['@graph'];
+        assert.equal(business.telephone, '+421900123456');
+        assert.equal(business.email, 'trener@example.com');
+        assert.equal(business.address.addressLocality, 'Žilina');
+        assert.equal(business.address.postalCode, '010 01');
+        assert.equal(business.geo, undefined);
+        assert.equal(business.hasMap, undefined);
+        assert.equal(page.name, 'Upravená stránka');
+        assert.equal(page.description, 'Nový popis');
     });
 });
 

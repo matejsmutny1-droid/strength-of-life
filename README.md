@@ -70,6 +70,18 @@ Galéria zostáva vo fáze „pripravujeme“. Kemp je dočasne skrytý z verejn
 
 Informácie o spracovaní údajov sú v `ochrana-osobnych-udajov.html`. Prevádzkovateľ má pred spustením potvrdiť, že uvedená identita, postupy uchovávania údajov a využívané služby zodpovedajú jeho skutočnému nastaveniu; prípadné firemné údaje doplňte podľa reálneho prevádzkovateľa.
 
+## Lokálne SEO a indexácia
+
+Úvod a služby prirodzene uvádzajú meno Miroslav Hájek, osobný/kondičný tréner a lokalitu Rajec. Každá hlavná stránka má samostatný titulok, popis a canonical URL. Statické JSON-LD obsahuje overenú firmu, trénera, adresu, telefón a prepojenie na konkrétny profil Google Máp; služby majú vlastné údaje a hierarchiu BreadcrumbList. Zmeny kontaktov a SEO textov cez admin sa premietnu aj do JSON-LD. Hodnotenia, recenzie, otváracie hodiny ani kvalifikácie sa nevymýšľajú.
+
+`python3 scripts/build_seo.py` obnoví predvolené titulky, popisy, JSON-LD, robots a sitemap; potom spustite `python3 scripts/build_content_fields.py`, aby admin ponúkal aktuálne predvolené texty. Kontrola: `python3 tests/check_seo.py`. Generátor SEO mení predvolené SEO texty podľa slovníka vo svojom zdroji, preto pri ich vývojovej úprave upravte aj tento slovník. Galéria zostáva vizuálne vo fáze pripravujeme, má noindex a je vynechaná zo sitemap. Admin, portál a ďakovná stránka majú noindex; robots im umožňuje načítanie tejto značky.
+
+Profil Google Máp bol 29. 11. 2026 nájdený ako **Strengthoflife**, Fullova 1, 015 01 Rajec, 0910 109 147. Webový odkaz v profile stále smeruje na starý `strengthoflife.net`; treba ho zmeniť z účtu správcu firmy. V dostupnom účte `matejsmutny1@gmail.com` nebol prístup k Search Console pre `https://strengthoflife.sk/`, preto sa indexácia nevyžiadala a sitemap sa tam neodoslala. Neprítomnosť vo verejnom vyhľadávaní nie je spoľahlivý dôkaz o indexácii; stav treba overiť cez URL Inspection po získaní prístupu.
+
+Starý Wix web a jeho verejné sitemap boli dostupné. Návrh mapovania starých adries je v `docs/old-domain-redirects.csv`; presmerovania na starej doméne **nie sú nasadené**. Ciele nejednoznačných portfolio stránok treba potvrdiť vo Wixe. Po získaní správy starej domény nastaviť trvalé presmerovania jednotlivých adries, overiť obe domény v Search Console, odoslať sitemap novej domény a podľa podmienok Googlu oznámiť zmenu adresy. Starú doménu ponechať zaregistrovanú a presmerovania udržiavať aspoň rok podľa [návodu na presun webu](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes).
+
+Pozíciu vo vyhľadávaní nemožno zaručiť. Ďalšie kroky pre miestne výsledky sú aktuálny a overený firemný profil, pravé recenzie od klientov a vlastné fotografie, podľa [odporúčaní Google pre miestne vyhľadávanie](https://support.google.com/business/answer/7091?hl=sk).
+
 ## Klientsky portál
 
 Samostatný návod je v `klientsky-portal/README.md`. Supabase Auth Site URL je `https://strengthoflife.sk/klientsky-portal/`; povolené návratové URL zahŕňajú túto adresu aj varianty `?signup=1`, `?recovery=1` a `?invite=1`. Po zmene domény sa existujúci používatelia prihlásia znovu. Registrácia je aktuálne povolená bez potvrdzovania e-mailu (`mailer_autoconfirm: true`). Vlastný SMTP odosielateľ zatiaľ nie je zapnutý; pre obnovu hesla a prípadné zapnutie potvrdzovania registrácií ho treba nakonfigurovať a overiť doručenie. Kontaktné formuláre používajú samostatnú službu Formspree.

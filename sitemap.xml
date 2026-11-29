@@ -1,14 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://strengthoflife.sk/about.html</loc></url>
-  <url><loc>https://strengthoflife.sk/bezecke-plany.html</loc></url>
-  <url><loc>https://strengthoflife.sk/contact.html</loc></url>
-  <url><loc>https://strengthoflife.sk/gallery.html</loc></url>
   <url><loc>https://strengthoflife.sk/</loc></url>
-  <url><loc>https://strengthoflife.sk/individualny-silovy-trening.html</loc></url>
-  <url><loc>https://strengthoflife.sk/laktatovy-test.html</loc></url>
-  <url><loc>https://strengthoflife.sk/ochrana-osobnych-udajov.html</loc></url>
-  <url><loc>https://strengthoflife.sk/rehabilitacne-programy.html</loc></url>
+  <url><loc>https://strengthoflife.sk/about.html</loc></url>
   <url><loc>https://strengthoflife.sk/services.html</loc></url>
+  <url><loc>https://strengthoflife.sk/contact.html</loc></url>
+  <url><loc>https://strengthoflife.sk/individualny-silovy-trening.html</loc></url>
   <url><loc>https://strengthoflife.sk/sportova-priprava-deti.html</loc></url>
+  <url><loc>https://strengthoflife.sk/bezecke-plany.html</loc></url>
+  <url><loc>https://strengthoflife.sk/laktatovy-test.html</loc></url>
+  <url><loc>https://strengthoflife.sk/rehabilitacne-programy.html</loc></url>
+  <url><loc>https://strengthoflife.sk/ochrana-osobnych-udajov.html</loc></url>
 </urlset>
