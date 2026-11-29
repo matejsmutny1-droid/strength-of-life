@@ -1,0 +1,50 @@
+.form-privacy {
+    margin: 20px 0 12px;
+    color: #555;
+    font-size: 13px;
+    line-height: 1.6;
+    text-align: left;
+}
+
+.form-privacy a {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.form-status {
+    margin: 16px 0 0;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #333;
+    overflow-wrap: anywhere;
+}
+
+.form-status:empty {
+    display: none;
+}
+
+.form-status.is-error {
+    color: #a61c10;
+}
+
+.form-honeypot {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+form [type="submit"]:disabled {
+    cursor: wait;
+    opacity: .65;
+}
+
+@media (max-width: 768px) {
+    form input,
+    form textarea,
+    form select {
+        font-size: 16px !important;
+        max-width: 100%;
+    }
+}

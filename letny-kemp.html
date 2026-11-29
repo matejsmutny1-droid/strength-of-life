@@ -8,15 +8,24 @@
     <meta name="description" content="Informácie o letnom športovom kempe StrengthofLife pre deti: pohyb, hry a všestranný športový rozvoj.">
     <meta property="og:title" content="Letný športový kemp pre deti | StrengthofLife">
     <meta property="og:description" content="Informácie o letnom športovom kempe StrengthofLife pre deti: pohyb, hry a všestranný športový rozvoj.">
+    <link rel="canonical" href="https://strengthoflife.sk/letny-kemp.html">
+    <meta property="og:url" content="https://strengthoflife.sk/letny-kemp.html">
+    <meta property="og:image" content="https://strengthoflife.sk/images/social-preview.jpg">
+    <meta property="og:image:alt" content="StrengthofLife – silový tréning v Rajci">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="sk_SK">
     <meta name="theme-color" content="#000000">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
-    <link rel="stylesheet" href="css/base.css">
-    <link rel="stylesheet" href="css/header.css">
-    <link rel="stylesheet" href="css/responsive.css">
-    <link rel="stylesheet" href="css/footer.css">
-    <link rel="stylesheet" href="css/about.css">
+
+    <link rel="stylesheet" href="css/base.css?v=20261129">
+    <link rel="stylesheet" href="css/forms.css?v=20261129">
+    <link rel="stylesheet" href="css/header.css?v=20261129">
+    <link rel="stylesheet" href="css/responsive.css?v=20261129">
+    <link rel="stylesheet" href="css/footer.css?v=20261129">
+    <link rel="stylesheet" href="css/about.css?v=20261129">
     <style>
         .service-detail {
             background: #0d0d0d;
@@ -502,36 +511,38 @@
         <div class="form-container" id="prihlaska">
             <h3>Prihlasovací formulár do kempu</h3>
             
-            <form action="https://formspree.io/f/miroslavhajek5@gmail.com" method="POST">
+            <form id="campForm" data-async-form action="https://formspree.io/f/mbgjzznv" method="POST">
+                <input type="hidden" name="subject" value="StrengthofLife – prihláška do letného kempu">
+                <div class="form-honeypot" aria-hidden="true"><label>Nechajte prázdne<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
                 <div class="form-grid">
                     <div class="form-group">
                         <label for="rodic-meno">Meno rodiča *</label>
-                        <input type="text" id="rodic-meno" name="Meno Rodiča" required placeholder="Mária">
+                        <input type="text" id="rodic-meno" name="Meno Rodiča" autocomplete="given-name" maxlength="120" required placeholder="Mária">
                     </div>
 
                     <div class="form-group">
                         <label for="rodic-priezvisko">Priezvisko rodiča *</label>
-                        <input type="text" id="rodic-priezvisko" name="Priezvisko Rodiča" required placeholder="Nováková">
+                        <input type="text" id="rodic-priezvisko" name="Priezvisko Rodiča" autocomplete="family-name" maxlength="120" required placeholder="Nováková">
                     </div>
 
                     <div class="form-group">
                         <label for="atlet-meno">Meno a priezvisko dieťaťa *</label>
-                        <input type="text" id="atlet-meno" name="Meno Atléta" required placeholder="Adam Novák">
+                        <input type="text" id="atlet-meno" name="Meno Atléta" maxlength="120" required placeholder="Adam Novák">
                     </div>
 
                     <div class="form-group">
                         <label for="email">E-mail rodiča *</label>
-                        <input type="email" id="email" name="E-mail" required placeholder="vas@email.sk">
+                        <input type="email" id="email" name="email" autocomplete="email" maxlength="254" required placeholder="vas@email.sk">
                     </div>
 
                     <div class="form-group full-width">
                         <label for="telefon">Telefón *</label>
-                        <input type="tel" id="telefon" name="Telefón" required placeholder="+421 9XX XXX XXX">
+                        <input type="tel" id="telefon" name="phone" autocomplete="tel" maxlength="30" required placeholder="+421 9XX XXX XXX">
                     </div>
 
                     <div class="form-group full-width">
-                        <label>Výber termínu *</label>
-                        <div class="checkbox-group">
+                        <label id="camp-choice-label">Výber termínu *</label>
+                        <div class="checkbox-group" role="group" aria-labelledby="camp-choice-label" data-required-choice data-choice-error="Vyberte aspoň jeden termín kempu.">
                             <label class="checkbox-item">
                                 <input type="checkbox" name="Termín[]" value="Starší (27.7. - 31.7. 2026)">
                                 Starší 10 - 15 rokov (27.7. – 31.7.)
@@ -548,7 +559,9 @@
                     </div>
                 </div>
 
+                <p class="form-privacy">Údaje použijem na vybavenie prihlášky a dohodnutie účasti na kempe. Neposielajte zdravotné ani iné citlivé údaje. <a href="ochrana-osobnych-udajov.html">Informácie o spracovaní osobných údajov</a>.</p>
                 <button type="submit" class="btn-submit">Odoslať prihlášku</button>
+                <p class="form-status" data-form-status role="status" aria-live="polite" tabindex="-1"></p>
             </form>
         </div>
 
@@ -570,18 +583,20 @@
         <div class="footer-contact">
             <h3>Kontakt</h3>
             <a href="tel:+421910109147">+421 910 109 147</a>
-            <a href="mailto:hello@strengthoflife.sk">hello@strengthoflife.sk</a>
-            <a href="https://www.instagram.com/miroslav_hajek_tri/" target="_blank" rel="noopener noreferrer">IG: @miroslav_hajek_tri</a>
+            <a href="mailto:miroslavhajek5@gmail.com">miroslavhajek5@gmail.com</a>
+            <a href="https://www.instagram.com/strength_of_life_/" target="_blank" rel="noopener noreferrer">IG: @strength_of_life_</a>
             <p>Fullova 1<br>Rajec, Slovensko</p>
         </div>
     </div>
 
     <div class="footer-bottom">
         <p>© 2026 StrengthofLife. Všetky práva vyhradené.</p>
+        <a class="footer-privacy" href="ochrana-osobnych-udajov.html">Ochrana osobných údajov</a>
     </div>
 </footer>
 
-<script src="js/script.js"></script>
+<script src="js/script.js?v=20261129"></script>
+<script src="js/forms.js?v=20261129"></script>
 </body>
 
 </html>

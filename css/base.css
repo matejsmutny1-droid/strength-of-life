@@ -39,3 +39,13 @@ a {
 section {
     overflow: hidden;
 }
+
+html.no-scroll,
+body.no-scroll {
+    overflow: hidden;
+}
+
+:focus-visible {
+    outline: 2px solid #ff2a1a;
+    outline-offset: 4px;
+}

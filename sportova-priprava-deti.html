@@ -8,15 +8,24 @@
     <meta name="description" content="Športová príprava detí v Rajci s trénerom Miroslavom Hájekom. Skupiny pre deti 5–8 a 9–15 rokov, tréning 6 € za jednotku.">
     <meta property="og:title" content="Športová príprava detí v Rajci | Miroslav Hájek">
     <meta property="og:description" content="Silné, zdravé a sebavedomé deti. Hravý pohybový rozvoj v Rajci pre deti od 5 do 15 rokov. Tréner Miroslav Hájek.">
+    <link rel="canonical" href="https://strengthoflife.sk/sportova-priprava-deti.html">
+    <meta property="og:url" content="https://strengthoflife.sk/sportova-priprava-deti.html">
+    <meta property="og:image" content="https://strengthoflife.sk/images/social-preview.jpg">
+    <meta property="og:image:alt" content="StrengthofLife – silový tréning v Rajci">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="sk_SK">
     <meta name="theme-color" content="#000000">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
-    <link rel="stylesheet" href="css/base.css">
-    <link rel="stylesheet" href="css/header.css">
-    <link rel="stylesheet" href="css/responsive.css">
-    <link rel="stylesheet" href="css/footer.css">
-    <link rel="stylesheet" href="css/about.css">
+
+    <link rel="stylesheet" href="css/base.css?v=20261129">
+    <link rel="stylesheet" href="css/forms.css?v=20261129">
+    <link rel="stylesheet" href="css/header.css?v=20261129">
+    <link rel="stylesheet" href="css/responsive.css?v=20261129">
+    <link rel="stylesheet" href="css/footer.css?v=20261129">
+    <link rel="stylesheet" href="css/about.css?v=20261129">
     <style>
         .service-detail {
             background: #ffffff;
@@ -541,31 +550,33 @@
         <div class="registration-card">
             <h2>PRIHLÁSIŤ DIEŤA DO SKUPINY</h2>
 
-            <form id="kidsForm" action="https://formspree.io/f/xzebjjng" method="POST">
+            <form data-async-form id="kidsForm" action="https://formspree.io/f/xzebjjng" method="POST">
+                    <input type="hidden" name="subject" value="StrengthofLife – prihláška na športovú prípravu detí">
+                    <div class="form-honeypot" aria-hidden="true"><label>Nechajte prázdne<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
                 
                 <div class="form-group">
                     <label for="parent_name">Meno a Priezvisko rodiča *</label>
-                    <input type="text" id="parent_name" name="parent_name" required>
+                    <input type="text" id="parent_name" name="parent_name" autocomplete="name" maxlength="120" required>
                 </div>
 
                 <div class="form-group">
                     <label for="child_name">Meno a priezvisko dieťaťa *</label>
-                    <input type="text" id="child_name" name="child_name" required>
+                    <input type="text" id="child_name" name="child_name" maxlength="120" required>
                 </div>
 
                 <div class="form-group">
                     <label for="email">E-mail *</label>
-                    <input type="email" id="email" name="email" required>
+                    <input type="email" id="email" name="email" autocomplete="email" maxlength="254" required>
                 </div>
 
                 <div class="form-group">
                     <label for="phone">Telefón *</label>
-                    <input type="tel" id="phone" name="phone" placeholder="+421" required>
+                    <input type="tel" autocomplete="tel" maxlength="30" id="phone" name="phone" placeholder="+421" required>
                 </div>
 
                 <div class="form-group">
-                    <span class="checkbox-group-label">Vyberte tréningovú skupinu (možno označiť viac možností) *</span>
-                    <div class="checkbox-grid">
+                    <span id="group-choice-label" class="checkbox-group-label">Vyberte tréningovú skupinu (možno označiť viac možností) *</span>
+                    <div class="checkbox-grid" role="group" aria-labelledby="group-choice-label" data-required-choice>
                         <label class="checkbox-item">
                             <input type="checkbox" name="Skupina[]" value="Pondelok 16:00 - Mladší 5 - 8 rokov">
                             <span>Pondelok 16:00 — Mladší (5–8 rokov)</span>
@@ -588,9 +599,11 @@
                     </div>
                 </div>
 
-                <button type="submit" class="btn-submit">Odoslať</button>
+                <p class="form-privacy">Údaje použijem na vybavenie vašej správy alebo prihlášky. Neposielajte zdravotné ani iné citlivé údaje. <a href="ochrana-osobnych-udajov.html">Informácie o spracovaní osobných údajov</a>.</p>
+                    <button type="submit" class="btn-submit">Odoslať</button>
 
-            </form>
+            <p class="form-status" data-form-status role="status" aria-live="polite" tabindex="-1"></p>
+                </form>
         </div>
 
     </div>
@@ -619,49 +632,13 @@
 
     <div class="footer-bottom">
         <p>© 2026 StrengthofLife. Všetky práva vyhradené.</p>
+        <a class="footer-privacy" href="ochrana-osobnych-udajov.html">Ochrana osobných údajov</a>
     </div>
 </footer>
 
-<script src="js/script.js"></script>
+<script src="js/script.js?v=20261129"></script>
 
-<script>
-    const kidsForm = document.getElementById('kidsForm');
-    
-    if (kidsForm) {
-        kidsForm.addEventListener('submit', async function(e) {
-            e.preventDefault();
-            
-            const btn = kidsForm.querySelector('.btn-submit');
-            const originalText = btn.textContent;
-            btn.textContent = 'Odosiela sa...';
-            btn.disabled = true;
-
-            const formData = new FormData(kidsForm);
-
-            try {
-                const response = await fetch(kidsForm.action, {
-                    method: 'POST',
-                    body: formData,
-                    headers: {
-                        'Accept': 'application/json'
-                    }
-                });
-
-                if (response.ok) {
-                    window.location.href = 'success.html';
-                } else {
-                    alert('Nastal problém pri odosielaní. Skúste to prosím znova.');
-                    btn.textContent = originalText;
-                    btn.disabled = false;
-                }
-            } catch (error) {
-                alert('Chyba pripojenia. Skontrolujte internet a skúste to znova.');
-                btn.textContent = originalText;
-                btn.disabled = false;
-            }
-        });
-    }
-</script>
+<script src="js/forms.js?v=20261129"></script>
 
 </body>
 

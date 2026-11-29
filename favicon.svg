@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Strength of Life</title>
+  <rect width="64" height="64" rx="14" fill="#101010"/>
+  <g transform="skewX(-9) translate(5 0)">
+    <path d="M30 17H18a7 7 0 0 0-7 7v3a6 6 0 0 0 6 6h7v7H10v8h15a7 7 0 0 0 7-7v-8a6 6 0 0 0-6-6h-7v-2h11z" fill="#fff"/>
+    <path d="M37 17h9v23h10v8H37z" fill="#fff"/>
+  </g>
+  <path d="m12 54 42-4-2 5H12z" fill="#ff2a1a"/>
+</svg>

@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /klientsky-portal/
+Disallow: /success.html
+Disallow: /index-old.html
+Sitemap: https://strengthoflife.sk/sitemap.xml

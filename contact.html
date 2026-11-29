@@ -9,16 +9,25 @@
     <meta name="description" content="Kontaktujte StrengthofLife v Rajci a dohodnite si tréning, konzultáciu alebo športovú diagnostiku.">
     <meta property="og:title" content="Kontakt | StrengthofLife Rajec">
     <meta property="og:description" content="Kontaktujte StrengthofLife v Rajci a dohodnite si tréning, konzultáciu alebo športovú diagnostiku.">
+    <link rel="canonical" href="https://strengthoflife.sk/contact.html">
+    <meta property="og:url" content="https://strengthoflife.sk/contact.html">
+    <meta property="og:image" content="https://strengthoflife.sk/images/social-preview.jpg">
+    <meta property="og:image:alt" content="StrengthofLife – silový tréning v Rajci">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="sk_SK">
     <meta name="theme-color" content="#000000">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
-    <link rel="stylesheet" href="css/base.css">
-    <link rel="stylesheet" href="css/header.css">
-    <link rel="stylesheet" href="css/responsive.css">
-    <link rel="stylesheet" href="css/contact.css">
-    <link rel="stylesheet" href="css/about.css">
-    <link rel="stylesheet" href="css/footer.css">
+
+    <link rel="stylesheet" href="css/base.css?v=20261129">
+    <link rel="stylesheet" href="css/forms.css?v=20261129">
+    <link rel="stylesheet" href="css/header.css?v=20261129">
+    <link rel="stylesheet" href="css/responsive.css?v=20261129">
+    <link rel="stylesheet" href="css/contact.css?v=20261129">
+    <link rel="stylesheet" href="css/about.css?v=20261129">
+    <link rel="stylesheet" href="css/footer.css?v=20261129">
     <style>
         .contact-page-section {
             background: #111111;
@@ -73,6 +82,7 @@
             display: flex;
             flex-direction: column;
             gap: 20px;
+            min-width: 0;
         }
 
         .info-card-item {
@@ -120,6 +130,12 @@
             font-weight: 700;
             color: #ffffff;
             margin: 0;
+            overflow-wrap: anywhere;
+        }
+
+        .info-card-text,
+        .form-container-card {
+            min-width: 0;
         }
 
         /* Moderný formulár */
@@ -205,6 +221,23 @@
             background: #111111;
         }
 
+        .map-placeholder {
+            min-height: 450px;
+            padding: 50px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            text-align: center;
+            color: #cccccc;
+            line-height: 1.6;
+        }
+
+        .map-section [hidden] {
+            display: none;
+        }
+
         .map-section iframe {
             width: 100%;
             height: 450px;
@@ -214,7 +247,7 @@
 
         @media (max-width: 992px) {
             .contact-grid-wrap {
-                grid-template-columns: 1fr;
+                grid-template-columns: minmax(0, 1fr);
             }
 
             .contact-header h1 {
@@ -278,11 +311,11 @@
                     </div>
                 </a>
 
-                <a href="mailto:hello@strengthoflife.sk" class="info-card-item">
+                <a href="mailto:miroslavhajek5@gmail.com" class="info-card-item">
                     <div class="info-card-icon">✉️</div>
                     <div class="info-card-text">
                         <small>E-mail</small>
-                        <p>hello@strengthoflife.sk</p>
+                        <p>miroslavhajek5@gmail.com</p>
                     </div>
                 </a>
 
@@ -302,11 +335,11 @@
                     </div>
                 </div>
 
-                <a href="https://www.instagram.com/miroslav_hajek_tri/" target="_blank" rel="noopener noreferrer" class="info-card-item">
+                <a href="https://www.instagram.com/strength_of_life_/" target="_blank" rel="noopener noreferrer" class="info-card-item">
                     <div class="info-card-icon">📸</div>
                     <div class="info-card-text">
                         <small>Instagram</small>
-                        <p>@miroslav_hajek_tri</p>
+                        <p>@strength_of_life_</p>
                     </div>
                 </a>
 
@@ -317,28 +350,32 @@
                 <h2>Kontaktný formulár</h2>
                 <p>Vyplňte formulár nižšie a ozvem sa vám hneď, ako to bude možné.</p>
 
-                <form id="contactForm" action="https://formspree.io/f/mbgjzznv" method="POST">
+                <form data-async-form id="contactForm" action="https://formspree.io/f/mbgjzznv" method="POST">
+                    <input type="hidden" name="subject" value="StrengthofLife – kontaktný formulár">
+                    <div class="form-honeypot" aria-hidden="true"><label>Nechajte prázdne<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
                     <div class="form-group">
                         <label for="name">Meno a priezvisko *</label>
-                        <input type="text" id="name" name="Meno" required placeholder="Ján Novák">
+                        <input type="text" id="name" name="name" autocomplete="name" maxlength="120" required placeholder="Ján Novák">
                     </div>
 
                     <div class="form-group">
                         <label for="email">E-mail *</label>
-                        <input type="email" id="email" name="E-mail" required placeholder="jan.novak@gmail.com">
+                        <input type="email" id="email" name="email" autocomplete="email" maxlength="254" required placeholder="jan.novak@gmail.com">
                     </div>
 
                     <div class="form-group">
                         <label for="phone">Telefónne číslo</label>
-                        <input type="tel" id="phone" name="Telefón" placeholder="+421 9XX XXX XXX">
+                        <input type="tel" autocomplete="tel" maxlength="30" id="phone" name="Telefón" placeholder="+421 9XX XXX XXX">
                     </div>
 
                     <div class="form-group">
                         <label for="message">Vaša správa *</label>
-                        <textarea id="message" name="Správa" rows="5" required placeholder="Napíšte, s čím vám môžem pomôcť..."></textarea>
+                        <textarea id="message" name="message" rows="5" maxlength="5000" required placeholder="Napíšte, s čím vám môžem pomôcť..."></textarea>
                     </div>
 
+                    <p class="form-privacy">Údaje použijem na vybavenie vašej správy alebo prihlášky. Neposielajte zdravotné ani iné citlivé údaje. <a href="ochrana-osobnych-udajov.html">Informácie o spracovaní osobných údajov</a>.</p>
                     <button type="submit" class="btn-submit">Odoslať správu</button>
+                <p class="form-status" data-form-status role="status" aria-live="polite" tabindex="-1"></p>
                 </form>
             </div>
 
@@ -349,8 +386,16 @@
 
 <!-- Mapa -->
 <section class="map-section">
+    <div class="map-placeholder" id="map-placeholder">
+        <p>Fullova 1, Rajec</p>
+        <p>Načítaním mapy sa pripojíte k službe Google Mapy.</p>
+        <button type="button" class="footer-btn" id="load-map">Načítať mapu Google</button>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Fullova%201%20Rajec" target="_blank" rel="noopener noreferrer">Otvoriť navigáciu ↗</a>
+    </div>
     <iframe
-        src="https://maps.google.com/maps?q=Fullova%201%20Rajec&t=&z=15&ie=UTF8&iwloc=&output=embed"
+        id="contact-map"
+        data-src="https://maps.google.com/maps?q=Fullova%201%20Rajec&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+        hidden
         loading="lazy"
         title="Miesto tréningov">
     </iframe>
@@ -371,55 +416,21 @@
         <div class="footer-contact">
             <h3>Kontakt</h3>
             <a href="tel:+421910109147">+421 910 109 147</a>
-            <a href="mailto:hello@strengthoflife.sk">hello@strengthoflife.sk</a>
-            <a href="https://www.instagram.com/miroslav_hajek_tri/" target="_blank" rel="noopener noreferrer">IG: @miroslav_hajek_tri</a>
+            <a href="mailto:miroslavhajek5@gmail.com">miroslavhajek5@gmail.com</a>
+            <a href="https://www.instagram.com/strength_of_life_/" target="_blank" rel="noopener noreferrer">IG: @strength_of_life_</a>
             <p>Fullova 1<br>Rajec, Slovensko</p>
         </div>
     </div>
 
     <div class="footer-bottom">
         <p>© 2026 StrengthofLife. Všetky práva vyhradené.</p>
+        <a class="footer-privacy" href="ochrana-osobnych-udajov.html">Ochrana osobných údajov</a>
     </div>
 </footer>
 
-<script src="js/script.js"></script>
+<script src="js/script.js?v=20261129"></script>
 
-<script>
-    const form = document.getElementById('contactForm');
-    
-    form.addEventListener('submit', async function(e) {
-        e.preventDefault();
-        
-        const btn = form.querySelector('.btn-submit');
-        const originalText = btn.textContent;
-        btn.textContent = 'Odosiela sa...';
-        btn.disabled = true;
-
-        const formData = new FormData(form);
-
-        try {
-            const response = await fetch(form.action, {
-                method: 'POST',
-                body: formData,
-                headers: {
-                    'Accept': 'application/json'
-                }
-            });
-
-            if (response.ok) {
-                window.location.href = 'success.html';
-            } else {
-                alert('Nastal problém pri odosielaní. Skúste to prosím znova.');
-                btn.textContent = originalText;
-                btn.disabled = false;
-            }
-        } catch (error) {
-            alert('Chyba pripojenia. Skontrolujte internet a skúste to znova.');
-            btn.textContent = originalText;
-            btn.disabled = false;
-        }
-    });
-</script>
+<script src="js/forms.js?v=20261129"></script>
 
 </body>
 
