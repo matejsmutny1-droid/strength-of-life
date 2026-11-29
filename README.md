@@ -58,7 +58,9 @@ V GitHub Pages je nastavená vlastná doména `strengthoflife.sk`, uložená aj 
 
 Pri budúcej zmene hostingu postupujte podľa [aktuálneho návodu GitHubu](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site). HTTPS musí byť aktívne pred ostrým spustením. Samotný push na GitHub nenastaví DNS ani e-mailovú schránku.
 
-Overenie 29. 11. 2026: hlavná doména má platný HTTPS certifikát a zapnuté Enforce HTTPS. Cez HTTPS prešlo 27 kontrol verejných stránok a potrebných súborov. HTTP adresy hlavnej domény aj `www` a pôvodný GitHub náhľad presmerujú na `https://strengthoflife.sk/`. Formspree pre oba formuláre povoľuje CORS z novej domény; tento test neposielal e-mail. GitHub ešte žiada rozšírený certifikát pre `www` (`https_certificate.state: dns_changed`); HTTPS na `www` zatiaľ neprešlo overením, preto používajte hlavnú adresu bez `www`.
+Overenie 29. 11. 2026: hlavná doména má platný HTTPS certifikát. Cez HTTPS prešlo 27 kontrol verejných stránok a potrebných súborov. Formspree pre oba formuláre povoľuje CORS z novej domény; tento test neposielal e-mail. GitHub ešte žiada rozšírený certifikát pre `www` (`https_certificate.state: dns_changed`); HTTPS na `www` zatiaľ neprešlo overením, preto používajte `https://strengthoflife.sk/`.
+
+Enforce HTTPS bolo po vydaní prvého certifikátu úspešne zapnuté a presmerovania overené. Pri obnove certifikátu pre `www` ho GitHub znovu vypol a API momentálne odmieta zapnutie hlásením „The certificate has not finished being issued“. Po dokončení obnovy treba znovu zapnúť Enforce HTTPS a overiť HTTP aj HTTPS na oboch adresách. Reset pripojenia domény podľa návodu GitHubu zatiaľ neprebehol: automatická kontrola ho odmietla pre možný krátky výpadok a vyžaduje výslovné potvrdenie používateľa.
 
 Verejný kontaktný e-mail je zatiaľ potvrdený Gmail. `hello@strengthoflife.sk` nahraďte až po vytvorení a overení schránky. Canonical adresy a sitemap už smerujú na finálnu doménu.
 
