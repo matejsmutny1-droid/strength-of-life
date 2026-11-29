@@ -5,8 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Kontakt | StrengthofLife</title>
-    <meta name="description" content="Kontaktujte StrengthofLife v Rajci a dohodnite si tréning, konzultáciu alebo športovú diagnostiku.">
+    <title data-content-key="seo.contact_page.title">Kontakt | StrengthofLife</title>
+    <meta name="description" content="Kontaktujte StrengthofLife v Rajci a dohodnite si tréning, konzultáciu alebo športovú diagnostiku." data-content-key="seo.contact_page.description">
     <meta property="og:title" content="Kontakt | StrengthofLife Rajec">
     <meta property="og:description" content="Kontaktujte StrengthofLife v Rajci a dohodnite si tréning, konzultáciu alebo športovú diagnostiku.">
     <link rel="canonical" href="https://strengthoflife.sk/contact.html">
@@ -20,13 +20,13 @@
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
-    <link rel="stylesheet" href="css/base.css?v=20261129-2">
-    <link rel="stylesheet" href="css/forms.css?v=20261129-2">
-    <link rel="stylesheet" href="css/header.css?v=20261129-2">
-    <link rel="stylesheet" href="css/responsive.css?v=20261129-2">
-    <link rel="stylesheet" href="css/contact.css?v=20261129-2">
-    <link rel="stylesheet" href="css/about.css?v=20261129-2">
-    <link rel="stylesheet" href="css/footer.css?v=20261129-2">
+    <link rel="stylesheet" href="css/base.css?v=20261129-4">
+    <link rel="stylesheet" href="css/forms.css?v=20261129-4">
+    <link rel="stylesheet" href="css/header.css?v=20261129-4">
+    <link rel="stylesheet" href="css/responsive.css?v=20261129-4">
+    <link rel="stylesheet" href="css/contact.css?v=20261129-4">
+    <link rel="stylesheet" href="css/about.css?v=20261129-4">
+    <link rel="stylesheet" href="css/footer.css?v=20261129-4">
     <style>
         .contact-page-section {
             background: #111111;
@@ -278,11 +278,11 @@
 
         <nav class="nav" id="nav-menu" aria-label="Hlavná navigácia">
             <ul>
-                <li><a href="index.html">DOMOV</a></li>
-                <li><a href="about.html">O MNE</a></li>
-                <li><a href="services.html">SLUŽBY</a></li>
-                <li><a href="gallery.html">GALÉRIA</a></li>
-                <li><a href="contact.html" class="active">KONTAKT</a></li>
+                <li><a href="index.html" data-content-key="navigation.home">DOMOV</a></li>
+                <li><a href="about.html" data-content-key="navigation.about">O MNE</a></li>
+                <li><a href="services.html" data-content-key="navigation.services">SLUŽBY</a></li>
+                <li><a href="gallery.html" data-content-key="navigation.gallery">GALÉRIA</a></li>
+                <li><a href="contact.html" class="active" data-content-key="navigation.contact">KONTAKT</a></li>
             </ul>
         </nav>
     </div>
@@ -293,8 +293,8 @@
         
         <div class="contact-header">
             <span>KONTAKT</span>
-            <h1>Ozvite sa mi</h1>
-            <p>Máte záujem o individuálne tréningy, športovú prípravu detí, rehabilitačné programy alebo laktátové testovanie? Napíšte mi alebo zavolajte.</p>
+            <h1 data-content-key="contact_page.h1.0">Ozvite sa mi</h1>
+            <p data-content-key="contact_page.p.0">Máte záujem o individuálne tréningy, športovú prípravu detí, rehabilitačné programy alebo laktátové testovanie? Napíšte mi alebo zavolajte.</p>
         </div>
 
         <div class="contact-grid-wrap">
@@ -330,7 +330,7 @@
                     <div class="info-card-icon">📍</div>
                     <div class="info-card-text">
                         <small>Adresa tréningov</small>
-                        <p>Fullova 1, 015 01 Rajec</p>
+                        <p data-contact-address>Fullova 1, 015 01 Rajec</p>
                     </div>
                 </div>
 
@@ -386,7 +386,7 @@
 <!-- Mapa -->
 <section class="map-section">
     <div class="map-placeholder" id="map-placeholder">
-        <p>Fullova 1, Rajec</p>
+        <p data-contact-address>Fullova 1, Rajec</p>
         <p>Načítaním mapy sa pripojíte k službe Google Mapy.</p>
         <button type="button" class="footer-btn" id="load-map">Načítať mapu Google</button>
         <a href="https://www.google.com/maps/search/?api=1&amp;query=Fullova%201%20Rajec" target="_blank" rel="noopener noreferrer">Otvoriť navigáciu ↗</a>
@@ -403,9 +403,9 @@
 <footer class="footer">
     <div class="footer-top">
         <div class="footer-cta">
-            <span class="footer-label">ZAČNI DNES</span>
-            <h2>Sila. Kondícia. Výsledky.</h2>
-            <p>Každý progres začína prvým krokom. Napíš mi a spoločne nastavíme plán, ktorý bude fungovať dlhodobo.</p>
+            <span class="footer-label" data-content-key="footer.label">ZAČNI DNES</span>
+            <h2 data-content-key="footer.title">Sila. Kondícia. Výsledky.</h2>
+            <p data-content-key="footer.text">Každý progres začína prvým krokom. Napíš mi a spoločne nastavíme plán, ktorý bude fungovať dlhodobo.</p>
             <div class="footer-buttons">
                 <a href="tel:+421910109147" class="footer-btn">Zavolať</a>
                 <a href="https://wa.me/421910109147" target="_blank" rel="noopener noreferrer" class="footer-btn red">WhatsApp</a>
@@ -427,10 +427,11 @@
     </div>
 </footer>
 
-<script src="js/script.js?v=20261129-2"></script>
+<script src="js/script.js?v=20261129-4"></script>
 
-<script src="js/forms.js?v=20261129-2"></script>
+<script src="js/forms.js?v=20261129-4"></script>
 
+<script type="module" src="js/site-content.js?v=20261129-4"></script>
 </body>
 
 </html>

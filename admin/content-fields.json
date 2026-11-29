@@ -1,0 +1,1497 @@
+[
+  {
+    "id": "global",
+    "label": "Spoločné kontakty a menu",
+    "fields": [
+      {
+        "key": "contact.phone",
+        "label": "Telefón",
+        "default": "+421 910 109 147",
+        "type": "tel",
+        "max": 30
+      },
+      {
+        "key": "contact.email",
+        "label": "Kontaktný e-mail na webe",
+        "default": "miroslavhajek5@gmail.com",
+        "type": "email",
+        "max": 254,
+        "help": "Zmena tejto adresy nepresmeruje správy z formulárov. Tie naďalej chodia na miroslavhajek5@gmail.com."
+      },
+      {
+        "key": "contact.instagram",
+        "label": "Instagram – používateľské meno",
+        "default": "strength_of_life_",
+        "type": "instagram",
+        "max": 30
+      },
+      {
+        "key": "contact.address",
+        "label": "Adresa tréningov",
+        "default": "Fullova 1\nRajec, Slovensko",
+        "type": "textarea",
+        "max": 500
+      },
+      {
+        "key": "navigation.home",
+        "label": "Menu – DOMOV",
+        "default": "DOMOV",
+        "type": "text",
+        "max": 40
+      },
+      {
+        "key": "navigation.about",
+        "label": "Menu – O MNE",
+        "default": "O MNE",
+        "type": "text",
+        "max": 40
+      },
+      {
+        "key": "navigation.services",
+        "label": "Menu – SLUŽBY",
+        "default": "SLUŽBY",
+        "type": "text",
+        "max": 40
+      },
+      {
+        "key": "navigation.gallery",
+        "label": "Menu – GALÉRIA",
+        "default": "GALÉRIA",
+        "type": "text",
+        "max": 40
+      },
+      {
+        "key": "navigation.contact",
+        "label": "Menu – KONTAKT",
+        "default": "KONTAKT",
+        "type": "text",
+        "max": 40
+      },
+      {
+        "key": "footer.label",
+        "label": "Spodná časť webu – malý nadpis",
+        "default": "ZAČNI DNES",
+        "type": "text",
+        "max": 160
+      },
+      {
+        "key": "footer.title",
+        "label": "Spodná časť webu – hlavný nadpis",
+        "default": "Sila. Kondícia. Výsledky.",
+        "type": "text",
+        "max": 160
+      },
+      {
+        "key": "footer.text",
+        "label": "Spodná časť webu – text",
+        "default": "Každý progres začína prvým krokom. Napíš mi a spoločne nastavíme plán, ktorý bude fungovať dlhodobo.",
+        "type": "textarea",
+        "max": 1000
+      }
+    ]
+  },
+  {
+    "id": "home",
+    "label": "Domov",
+    "fields": [
+      {
+        "key": "seo.home.title",
+        "label": "Názov záložky prehliadača",
+        "default": "Strength of Life | Silový tréning Rajec",
+        "type": "text",
+        "max": 160,
+        "group": "Vyhľadávanie a záložka"
+      },
+      {
+        "key": "seo.home.description",
+        "label": "Vyhľadávanie – krátky popis stránky",
+        "default": "Individuálny silový tréning, športová príprava detí, rehabilitačné programy a bežecké plány v Rajci. Dohodnite si konzultáciu so StrengthofLife.",
+        "type": "textarea",
+        "max": 300,
+        "group": "Vyhľadávanie a záložka"
+      },
+      {
+        "key": "home.p.0",
+        "label": "Text – STRENGTHofLIFE",
+        "default": "STRENGTHofLIFE",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Úvod"
+      },
+      {
+        "key": "home.h1.0",
+        "label": "Hlavný nadpis – STRENGTHofLIFE",
+        "default": "STRENGTHofLIFE",
+        "type": "text",
+        "max": 220,
+        "group": "Úvod"
+      },
+      {
+        "key": "home.h2.0",
+        "label": "Nadpis – Silový tréning v Rajci",
+        "default": "Silový tréning v Rajci",
+        "type": "text",
+        "max": 220,
+        "group": "Úvod"
+      },
+      {
+        "key": "home.p.1",
+        "label": "Text – Pomáham klientom zlepšiť silu, kondíciu a zdravie cez individuáln",
+        "default": "Pomáham klientom zlepšiť silu, kondíciu a zdravie cez individuálny prístup a dlhodobý systém tréningu.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Úvod"
+      },
+      {
+        "key": "home.a.0",
+        "label": "Text tlačidla – REZERVOVAŤ TRÉNING",
+        "default": "REZERVOVAŤ TRÉNING",
+        "type": "text",
+        "max": 220,
+        "group": "Úvod"
+      },
+      {
+        "key": "home.h2.1",
+        "label": "Nadpis – KOMPLEXNÝ SYSTÉM VRCHOLNÉHO VÝKONU",
+        "default": "KOMPLEXNÝ SYSTÉM VRCHOLNÉHO VÝKONU",
+        "type": "text",
+        "max": 220,
+        "group": "Služby"
+      },
+      {
+        "key": "home.h3.0",
+        "label": "Podnadpis – Individuálny tréning",
+        "default": "Individuálny tréning",
+        "type": "text",
+        "max": 220,
+        "group": "Služby"
+      },
+      {
+        "key": "home.p.2",
+        "label": "Text – Plán nastavený podľa vašich potrieb a fyziológie s dôrazom na tec",
+        "default": "Plán nastavený podľa vašich potrieb a fyziológie s dôrazom na techniku, balans a funkčnú silu.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Služby"
+      },
+      {
+        "key": "home.h3.1",
+        "label": "Podnadpis – Všeobecná športová príprava detí",
+        "default": "Všeobecná športová príprava detí",
+        "type": "text",
+        "max": 220,
+        "group": "Služby"
+      },
+      {
+        "key": "home.p.3",
+        "label": "Text – Rozvoj motoriky a disciplíny. Tvoríme pozitívny vzťah k pohybu ak",
+        "default": "Rozvoj motoriky a disciplíny. Tvoríme pozitívny vzťah k pohybu ako základ pre budúcnosť dieťaťa.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Služby"
+      },
+      {
+        "key": "home.h3.2",
+        "label": "Podnadpis – Rehabilitácia & obnova",
+        "default": "Rehabilitácia & obnova",
+        "type": "text",
+        "max": 220,
+        "group": "Služby"
+      },
+      {
+        "key": "home.p.4",
+        "label": "Text – Návrat k aktivite bez obmedzení. Profesionálna obnova mobility a ",
+        "default": "Návrat k aktivite bez obmedzení. Profesionálna obnova mobility a sily po rôznych zraneniach.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Služby"
+      },
+      {
+        "key": "home.h3.3",
+        "label": "Podnadpis – Bežecké plány",
+        "default": "Bežecké plány",
+        "type": "text",
+        "max": 220,
+        "group": "Služby"
+      },
+      {
+        "key": "home.p.5",
+        "label": "Text – Výrazný progres a systém. Analýza biomechaniky pre bežcov, ktorí ",
+        "default": "Výrazný progres a systém. Analýza biomechaniky pre bežcov, ktorí chcú rýchlosť bez bolesti.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Služby"
+      },
+      {
+        "key": "home.h3.4",
+        "label": "Podnadpis – Ďalšie služby",
+        "default": "Ďalšie služby",
+        "type": "text",
+        "max": 220,
+        "group": "Služby"
+      },
+      {
+        "key": "home.p.6",
+        "label": "Text – Test laktátovej krivky a kompletný prehľad služieb nájdete na jed",
+        "default": "Test laktátovej krivky a kompletný prehľad služieb nájdete na jednom mieste.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Služby"
+      },
+      {
+        "key": "home.h2.2",
+        "label": "Nadpis – Osobný prístup. Tréning s jasným plánom.",
+        "default": "Osobný prístup. Tréning s jasným plánom.",
+        "type": "text",
+        "max": 220,
+        "group": "Osobný prístup"
+      },
+      {
+        "key": "home.p.7",
+        "label": "Text – Každý tréning vychádza z vašich cieľov, skúseností a aktuálnych m",
+        "default": "Každý tréning vychádza z vašich cieľov, skúseností a aktuálnych možností. Ozvite sa a spoločne preberieme, čo vám bude najviac vyhovovať.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Osobný prístup"
+      },
+      {
+        "key": "home.h2.3",
+        "label": "Nadpis – Začnite ešte dnes",
+        "default": "Začnite ešte dnes",
+        "type": "text",
+        "max": 220,
+        "group": "Výzva na kontakt"
+      },
+      {
+        "key": "home.p.8",
+        "label": "Text – Pomáham klientom zlepšiť silu, kondíciu a zdravie cez individuáln",
+        "default": "Pomáham klientom zlepšiť silu, kondíciu a zdravie cez individuálny prístup a dlhodobý systém tréningu.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Výzva na kontakt"
+      },
+      {
+        "key": "home.a.1",
+        "label": "Text tlačidla – OBJEDNAŤ KONZULTÁCIU",
+        "default": "OBJEDNAŤ KONZULTÁCIU",
+        "type": "text",
+        "max": 220,
+        "group": "Výzva na kontakt"
+      }
+    ]
+  },
+  {
+    "id": "about",
+    "label": "O mne",
+    "fields": [
+      {
+        "key": "seo.about.title",
+        "label": "Názov záložky prehliadača",
+        "default": "O mne | StrengthofLife",
+        "type": "text",
+        "max": 160,
+        "group": "Vyhľadávanie a záložka"
+      },
+      {
+        "key": "seo.about.description",
+        "label": "Vyhľadávanie – krátky popis stránky",
+        "default": "Spoznajte trénera StrengthofLife v Rajci a jeho prístup k silovému tréningu, športovej príprave a dlhodobému zlepšovaniu pohybu.",
+        "type": "textarea",
+        "max": 300,
+        "group": "Vyhľadávanie a záložka"
+      },
+      {
+        "key": "about.h1.0",
+        "label": "Hlavný nadpis – MÔJ PRÍBEH",
+        "default": "MÔJ PRÍBEH",
+        "type": "text",
+        "max": 220,
+        "group": "O mne – úvod"
+      },
+      {
+        "key": "about.h2.0",
+        "label": "Nadpis – Od futbalu a triatlonu k silovému tréningu, rehabilitácii a práci",
+        "default": "Od futbalu a triatlonu k silovému tréningu, rehabilitácii a práci s mládežou – viac než 10 rokov hľadám spôsoby, ako ľuďom pomôcť hýbať sa lepšie, bez bolesti a s jasným systémom.",
+        "type": "text",
+        "max": 220,
+        "group": "O mne – úvod"
+      },
+      {
+        "key": "about.p.0",
+        "label": "Text – Šport bol súčasťou môjho života od úplného začiatku. Vyrastal som",
+        "default": "Šport bol súčasťou môjho života od úplného začiatku. Vyrastal som vo futbalovom prostredí a postupne som sa dostal až na vyššie úrovne, kde som mal možnosť byť medzi profesionálnymi hráčmi.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "O mne – úvod"
+      },
+      {
+        "key": "about.p.1",
+        "label": "Text – Toto prostredie ma naučilo pokore. Naučilo ma vážiť si skúsenejší",
+        "default": "Toto prostredie ma naučilo pokore. Naučilo ma vážiť si skúsenejších, počúvať a zároveň na sebe každý deň pracovať. Už vtedy som však nebol len „hráč“. Vždy ma zaujímalo viac – prečo tréning funguje, ako funguje telo, čo rozhoduje o výkone a prečo niektorí napredujú rýchlejšie než ostatní.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Môj príbeh"
+      },
+      {
+        "key": "about.p.2",
+        "label": "Text – Vzdelávanie sa pre mňa stalo prirodzenou súčasťou. Nezáležalo na ",
+        "default": "Vzdelávanie sa pre mňa stalo prirodzenou súčasťou. Nezáležalo na tom, o aký typ tréningu išlo – vždy som hľadal súvislosti, detaily a spôsoby, ako veci robiť lepšie. Tento prístup ma postupne priviedol k odbornému rastu. Absolvoval som množstvo školení, konferencií a webinárov, kde som získal nielen vedomosti, ale aj nový pohľad na pohyb, tréning a prácu s ľuďmi.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Môj príbeh"
+      },
+      {
+        "key": "about.p.3",
+        "label": "Text – Postupne sa z vášne stal jasný smer. Mojím cieľom nikdy nebolo le",
+        "default": "Postupne sa z vášne stal jasný smer. Mojím cieľom nikdy nebolo len „trénovať“. Mojím cieľom bolo pomáhať. Pomáhať ľuďom zlepšiť ich telo, výkon aj kvalitu života.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Môj príbeh"
+      },
+      {
+        "key": "about.p.4",
+        "label": "Text – Dnes sa venujem silovému tréningu, rehabilitáciám a práci s mláde",
+        "default": "Dnes sa venujem silovému tréningu, rehabilitáciám a práci s mládežou – práve tá ma napĺňa najviac. Vidieť progres, návrat k pohybu bez bolesti a budovanie správnych návykov od mladého veku je pre mňa najväčší zmysel tejto práce.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Môj príbeh"
+      },
+      {
+        "key": "about.p.5",
+        "label": "Text – Popri tom sa aktívne venujem aj vytrvalostnému športu – konkrétne",
+        "default": "Popri tom sa aktívne venujem aj vytrvalostnému športu – konkrétne triatlonu na úrovni polovičného Ironmana (70.3). Tento typ prípravy si vyžaduje systematickosť, disciplínu a dlhodobé myslenie, čo priamo prenášam aj do práce s klientmi. Vďaka vlastnej skúsenosti presne viem, čo znamená budovať výkon, zvládať záťaž a posúvať limity bez zbytočných chýb.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Môj príbeh"
+      },
+      {
+        "key": "about.p.6",
+        "label": "Text – Za viac ako 10 rokov praxe som pochopil jednu zásadnú vec – každý",
+        "default": "Za viac ako 10 rokov praxe som pochopil jednu zásadnú vec – každý človek je iný. Neexistuje univerzálny plán. Preto ku každému pristupujem individuálne, s dôrazom na detaily, techniku a dlhodobý výsledok.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Môj príbeh"
+      },
+      {
+        "key": "about.p.7",
+        "label": "Text – Neponúkam skratky. Ponúkam systém, skúsenosti a prístup, ktorý fu",
+        "default": "Neponúkam skratky. Ponúkam systém, skúsenosti a prístup, ktorý funguje.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Môj príbeh"
+      },
+      {
+        "key": "about.p.8",
+        "label": "Text – Ak hľadáš niekoho, kto ťa bude len „motivovať“, nie som pre teba.",
+        "default": "Ak hľadáš niekoho, kto ťa bude len „motivovať“, nie som pre teba. Ak hľadáš niekoho, kto ťa posunie – fyzicky aj mentálne – si na správnom mieste.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Môj príbeh"
+      },
+      {
+        "key": "about.h2.1",
+        "label": "Nadpis – FILOZOFIA MÔJHO POHYBU",
+        "default": "FILOZOFIA MÔJHO POHYBU",
+        "type": "text",
+        "max": 220,
+        "group": "Filozofia"
+      },
+      {
+        "key": "about.h3.0",
+        "label": "Podnadpis – Disciplína",
+        "default": "Disciplína",
+        "type": "text",
+        "max": 220,
+        "group": "Filozofia"
+      },
+      {
+        "key": "about.p.9",
+        "label": "Text – Základný kameň úspechu. Bez pevnej vôle a pravidelného režimu pro",
+        "default": "Základný kameň úspechu. Bez pevnej vôle a pravidelného režimu progres nie je možný.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Filozofia"
+      },
+      {
+        "key": "about.h3.1",
+        "label": "Podnadpis – Systém",
+        "default": "Systém",
+        "type": "text",
+        "max": 220,
+        "group": "Filozofia"
+      },
+      {
+        "key": "about.p.10",
+        "label": "Text – Metodika založená na vede. Každý prvok tréningu má jasne určený ú",
+        "default": "Metodika založená na vede. Každý prvok tréningu má jasne určený účel a cieľ.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Filozofia"
+      },
+      {
+        "key": "about.h3.2",
+        "label": "Podnadpis – Osobný prístup",
+        "default": "Osobný prístup",
+        "type": "text",
+        "max": 220,
+        "group": "Filozofia"
+      },
+      {
+        "key": "about.p.11",
+        "label": "Text – Rešpektujem vašu unikátnu anatómiu a limity. Plán je navrhnutý na",
+        "default": "Rešpektujem vašu unikátnu anatómiu a limity. Plán je navrhnutý na mieru vám.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Filozofia"
+      },
+      {
+        "key": "about.h3.3",
+        "label": "Podnadpis – Trvalé výsledky",
+        "default": "Trvalé výsledky",
+        "type": "text",
+        "max": 220,
+        "group": "Filozofia"
+      },
+      {
+        "key": "about.p.12",
+        "label": "Text – Odmietam skratky. Budujem silu a telesné zdravie, ktoré vám zosta",
+        "default": "Odmietam skratky. Budujem silu a telesné zdravie, ktoré vám zostanú navždy.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Filozofia"
+      },
+      {
+        "key": "about.h2.2",
+        "label": "Nadpis – SPOLUPRÁCA SO MNOU",
+        "default": "SPOLUPRÁCA SO MNOU",
+        "type": "text",
+        "max": 220,
+        "group": "Spolupráca"
+      },
+      {
+        "key": "about.p.13",
+        "label": "Text – Pracujem so širokým spektrom klientov, od začínajúcich športovcov",
+        "default": "Pracujem so širokým spektrom klientov, od začínajúcich športovcov až po profesionálov. Každý tréningový plán vytváram individuálne podľa cieľov, výkonnosti a aktuálneho stavu klienta.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Spolupráca"
+      },
+      {
+        "key": "about.p.14",
+        "label": "Text – Mládež a rozvoj pohybového talentu",
+        "default": "Mládež a rozvoj pohybového talentu",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Spolupráca"
+      },
+      {
+        "key": "about.p.15",
+        "label": "Text – Dospelí a rozvoj funkčnej sily",
+        "default": "Dospelí a rozvoj funkčnej sily",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Spolupráca"
+      },
+      {
+        "key": "about.p.16",
+        "label": "Text – Rehabilitácie a návrat po zraneniach",
+        "default": "Rehabilitácie a návrat po zraneniach",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Spolupráca"
+      },
+      {
+        "key": "about.p.17",
+        "label": "Text – Maximálny športový výkon",
+        "default": "Maximálny športový výkon",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Spolupráca"
+      },
+      {
+        "key": "about.h2.3",
+        "label": "Nadpis – Pripravený posunúť svoje telo na vyššiu úroveň?",
+        "default": "Pripravený posunúť svoje telo na vyššiu úroveň?",
+        "type": "text",
+        "max": 220,
+        "group": "Výzva na kontakt"
+      },
+      {
+        "key": "about.p.18",
+        "label": "Text – Či už chceš schudnúť, nabrať silu, zbaviť sa bolesti alebo zlepši",
+        "default": "Či už chceš schudnúť, nabrať silu, zbaviť sa bolesti alebo zlepšiť športový výkon, vytvoríme plán presne podľa tvojich cieľov.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Výzva na kontakt"
+      }
+    ]
+  },
+  {
+    "id": "services",
+    "label": "Služby",
+    "fields": [
+      {
+        "key": "seo.services.title",
+        "label": "Názov záložky prehliadača",
+        "default": "Služby | StrengthofLife",
+        "type": "text",
+        "max": 160,
+        "group": "Vyhľadávanie a záložka"
+      },
+      {
+        "key": "seo.services.description",
+        "label": "Vyhľadávanie – krátky popis stránky",
+        "default": "Prehľad tréningových služieb v Rajci: osobný silový tréning, príprava detí, rehabilitačné programy, bežecké plány, športový kemp a laktátový test.",
+        "type": "textarea",
+        "max": 300,
+        "group": "Vyhľadávanie a záložka"
+      },
+      {
+        "key": "services.h1.0",
+        "label": "Hlavný nadpis – AKO TI VIEM POMÔCŤ",
+        "default": "AKO TI VIEM POMÔCŤ",
+        "type": "text",
+        "max": 220,
+        "group": "Prehľad služieb"
+      },
+      {
+        "key": "services.h3.0",
+        "label": "Podnadpis – INDIVIDUÁLNY SILOVÝ TRÉNING",
+        "default": "INDIVIDUÁLNY SILOVÝ TRÉNING",
+        "type": "text",
+        "max": 220,
+        "group": "Prehľad služieb"
+      },
+      {
+        "key": "services.p.0",
+        "label": "Text – Osobný tréning zameraný na funkčnú silu, stabilitu a kontrolu tel",
+        "default": "Osobný tréning zameraný na funkčnú silu, stabilitu a kontrolu tela. Učíme sa správnu techniku, budujeme dlhodobú silu a výkon.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Prehľad služieb"
+      },
+      {
+        "key": "services.h3.1",
+        "label": "Podnadpis – VŠEOBECNÁ ŠPORTOVÁ PRÍPRAVA DETÍ",
+        "default": "VŠEOBECNÁ ŠPORTOVÁ PRÍPRAVA DETÍ",
+        "type": "text",
+        "max": 220,
+        "group": "Prehľad služieb"
+      },
+      {
+        "key": "services.p.1",
+        "label": "Text – Rozvoj pohybových schopností, koordinácie a správnych návykov pro",
+        "default": "Rozvoj pohybových schopností, koordinácie a správnych návykov prostredníctvom pohybu, hier a športu.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Prehľad služieb"
+      },
+      {
+        "key": "services.h3.2",
+        "label": "Podnadpis – REHABILITAČNÉ PROGRAMY",
+        "default": "REHABILITAČNÉ PROGRAMY",
+        "type": "text",
+        "max": 220,
+        "group": "Prehľad služieb"
+      },
+      {
+        "key": "services.p.2",
+        "label": "Text – Individuálny návrat k pohybu po zraneniach alebo bolestiach s dôr",
+        "default": "Individuálny návrat k pohybu po zraneniach alebo bolestiach s dôrazom na bezpečné zaťažovanie.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Prehľad služieb"
+      },
+      {
+        "key": "services.h3.3",
+        "label": "Podnadpis – TVORBA BEŽECKÝCH PLÁNOV",
+        "default": "TVORBA BEŽECKÝCH PLÁNOV",
+        "type": "text",
+        "max": 220,
+        "group": "Prehľad služieb"
+      },
+      {
+        "key": "services.p.3",
+        "label": "Text – Individuálny plán prispôsobený tvojej výkonnosti, cieľu a časovým",
+        "default": "Individuálny plán prispôsobený tvojej výkonnosti, cieľu a časovým možnostiam.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Prehľad služieb"
+      },
+      {
+        "key": "services.h3.4",
+        "label": "Podnadpis – TEST LAKTÁTOVEJ KRIVKY",
+        "default": "TEST LAKTÁTOVEJ KRIVKY",
+        "type": "text",
+        "max": 220,
+        "group": "Prehľad služieb"
+      },
+      {
+        "key": "services.p.4",
+        "label": "Text – Presná diagnostika aktuálnej kondície pre efektívnejšie nastaveni",
+        "default": "Presná diagnostika aktuálnej kondície pre efektívnejšie nastavenie tréningu a výkonu.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Prehľad služieb"
+      },
+      {
+        "key": "services.h2.0",
+        "label": "Nadpis – Urob prvý krok k lepšiemu pohybu, vyššiemu výkonu a zdravšiemu te",
+        "default": "Urob prvý krok k lepšiemu pohybu, vyššiemu výkonu a zdravšiemu telu.",
+        "type": "text",
+        "max": 220,
+        "group": "Výzva na kontakt"
+      },
+      {
+        "key": "services.p.5",
+        "label": "Text – Nezáleží na tom, či začínaš, vraciaš sa po zranení alebo chceš po",
+        "default": "Nezáleží na tom, či začínaš, vraciaš sa po zranení alebo chceš posunúť svoj výkon na vyššiu úroveň. Spoločne nájdeme riešenie, ktoré bude fungovať.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Výzva na kontakt"
+      },
+      {
+        "key": "services.a.0",
+        "label": "Text tlačidla – OBJEDNAŤ TRÉNING",
+        "default": "OBJEDNAŤ TRÉNING",
+        "type": "text",
+        "max": 220,
+        "group": "Výzva na kontakt"
+      },
+      {
+        "key": "services.a.1",
+        "label": "Text tlačidla – SPÄŤ NA DOMOV",
+        "default": "SPÄŤ NA DOMOV",
+        "type": "text",
+        "max": 220,
+        "group": "Výzva na kontakt"
+      }
+    ]
+  },
+  {
+    "id": "gallery",
+    "label": "Galéria",
+    "fields": [
+      {
+        "key": "seo.gallery.title",
+        "label": "Názov záložky prehliadača",
+        "default": "Galéria | StrengthofLife",
+        "type": "text",
+        "max": 160,
+        "group": "Vyhľadávanie a záložka"
+      },
+      {
+        "key": "seo.gallery.description",
+        "label": "Vyhľadávanie – krátky popis stránky",
+        "default": "Galéria fotografií z tréningov a športovej prípravy StrengthofLife v Rajci.",
+        "type": "textarea",
+        "max": 300,
+        "group": "Vyhľadávanie a záložka"
+      },
+      {
+        "key": "gallery.h1.0",
+        "label": "Hlavný nadpis – Skutočné výsledky. Skutoční ľudia.",
+        "default": "Skutočné výsledky.\nSkutoční ľudia.",
+        "type": "textarea",
+        "max": 220,
+        "group": "Galéria"
+      },
+      {
+        "key": "gallery.p.0",
+        "label": "Text – Pripravujeme galériu fotografií a videí z tréningov, klientskych ",
+        "default": "Pripravujeme galériu fotografií a videí z tréningov, klientskych premien a každodennej práce v StrengthofLife.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Galéria"
+      },
+      {
+        "key": "gallery.a.0",
+        "label": "Text tlačidla – Späť na hlavnú stránku",
+        "default": "Späť na hlavnú stránku",
+        "type": "text",
+        "max": 220,
+        "group": "Galéria"
+      }
+    ]
+  },
+  {
+    "id": "contact_page",
+    "label": "Kontakt",
+    "fields": [
+      {
+        "key": "seo.contact_page.title",
+        "label": "Názov záložky prehliadača",
+        "default": "Kontakt | StrengthofLife",
+        "type": "text",
+        "max": 160,
+        "group": "Vyhľadávanie a záložka"
+      },
+      {
+        "key": "seo.contact_page.description",
+        "label": "Vyhľadávanie – krátky popis stránky",
+        "default": "Kontaktujte StrengthofLife v Rajci a dohodnite si tréning, konzultáciu alebo športovú diagnostiku.",
+        "type": "textarea",
+        "max": 300,
+        "group": "Vyhľadávanie a záložka"
+      },
+      {
+        "key": "contact_page.h1.0",
+        "label": "Hlavný nadpis – Ozvite sa mi",
+        "default": "Ozvite sa mi",
+        "type": "text",
+        "max": 220,
+        "group": "Kontakt"
+      },
+      {
+        "key": "contact_page.p.0",
+        "label": "Text – Máte záujem o individuálne tréningy, športovú prípravu detí, reha",
+        "default": "Máte záujem o individuálne tréningy, športovú prípravu detí, rehabilitačné programy alebo laktátové testovanie? Napíšte mi alebo zavolajte.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Kontakt"
+      }
+    ]
+  },
+  {
+    "id": "strength",
+    "label": "Individuálny silový tréning",
+    "fields": [
+      {
+        "key": "seo.strength.title",
+        "label": "Názov záložky prehliadača",
+        "default": "Individuálny silový tréning | StrengthofLife",
+        "type": "text",
+        "max": 160,
+        "group": "Vyhľadávanie a záložka"
+      },
+      {
+        "key": "seo.strength.description",
+        "label": "Vyhľadávanie – krátky popis stránky",
+        "default": "Osobný silový tréning v Rajci prispôsobený vašej kondícii, cieľom a skúsenostiam. Zameranie na techniku, silu a postupný progres.",
+        "type": "textarea",
+        "max": 300,
+        "group": "Vyhľadávanie a záložka"
+      },
+      {
+        "key": "strength.h1.0",
+        "label": "Hlavný nadpis – Individuálny silový tréning",
+        "default": "Individuálny\nsilový tréning",
+        "type": "textarea",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "strength.p.0",
+        "label": "Text – Tréning je prispôsobený tvojej aktuálnej forme a možnostiam. Zame",
+        "default": "Tréning je prispôsobený tvojej aktuálnej forme a možnostiam. Zameriame sa na silu, kondíciu, techniku a efektívny progres pre dosiahnutie viditeľných výsledkov.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "strength.h3.0",
+        "label": "Podnadpis – Individuálne",
+        "default": "Individuálne",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "strength.p.1",
+        "label": "Text – Tréning na mieru, rýchlejšie výsledky a správna technika.",
+        "default": "Tréning na mieru, rýchlejšie výsledky a správna technika.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "strength.h3.1",
+        "label": "Podnadpis – Cieľavedomé",
+        "default": "Cieľavedomé",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "strength.p.2",
+        "label": "Text – Zameranie na silu, kondíciu, redukciu tuku a nárast svalov.",
+        "default": "Zameranie na silu, kondíciu, redukciu tuku a nárast svalov.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "strength.h3.2",
+        "label": "Podnadpis – Efektívne",
+        "default": "Efektívne",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "strength.p.3",
+        "label": "Text – Motivácia, vedenie a dlhodobý progres sú základom.",
+        "default": "Motivácia, vedenie a dlhodobý progres sú základom.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "strength.h3.3",
+        "label": "Podnadpis – Pre všetkých",
+        "default": "Pre všetkých",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "strength.p.4",
+        "label": "Text – Začiatočníci, pokročilí aj ľudia so sedavým zamestnaním!",
+        "default": "Začiatočníci, pokročilí aj ľudia so sedavým zamestnaním!",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "strength.strong.0",
+        "label": "Cena – 25€",
+        "default": "25€",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "strength.a.0",
+        "label": "Text tlačidla – REZERVOVAŤ TRÉNING",
+        "default": "REZERVOVAŤ TRÉNING",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      }
+    ]
+  },
+  {
+    "id": "rehab",
+    "label": "Rehabilitačné programy",
+    "fields": [
+      {
+        "key": "seo.rehab.title",
+        "label": "Názov záložky prehliadača",
+        "default": "Rehabilitačné programy | StrengthofLife",
+        "type": "text",
+        "max": 160,
+        "group": "Vyhľadávanie a záložka"
+      },
+      {
+        "key": "seo.rehab.description",
+        "label": "Vyhľadávanie – krátky popis stránky",
+        "default": "Individuálny návrat k pohybu po zranení alebo bolesti v Rajci, s postupným a bezpečným zaťažovaním.",
+        "type": "textarea",
+        "max": 300,
+        "group": "Vyhľadávanie a záložka"
+      },
+      {
+        "key": "rehab.h1.0",
+        "label": "Hlavný nadpis – Funkčná rehabilitácia & návrat k pohybu",
+        "default": "Funkčná rehabilitácia\n& návrat k pohybu",
+        "type": "textarea",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "rehab.p.0",
+        "label": "Text – Zbavte sa bolesti a posilnite svoje telo pod dohľadom odborníka. ",
+        "default": "Zbavte sa bolesti a posilnite svoje telo pod dohľadom odborníka. Zameriavame sa na dlhodobé výsledky a prevenciu budúcich zranení.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "rehab.h3.0",
+        "label": "Podnadpis – Individuálne",
+        "default": "Individuálne",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "rehab.p.1",
+        "label": "Text – Program prispôsobený vášmu stavu a aktuálnym potrebám.",
+        "default": "Program prispôsobený vášmu stavu a aktuálnym potrebám.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "rehab.h3.1",
+        "label": "Podnadpis – Prevencia",
+        "default": "Prevencia",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "rehab.p.2",
+        "label": "Text – Spevnenie oslabených častí a zvýšenie stability kĺbov.",
+        "default": "Spevnenie oslabených častí a zvýšenie stability kĺbov.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "rehab.h3.2",
+        "label": "Podnadpis – Výkon",
+        "default": "Výkon",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "rehab.p.3",
+        "label": "Text – Funkčná obnova pre bezpečný návrat k plnému zaťaženiu.",
+        "default": "Funkčná obnova pre bezpečný návrat k plnému zaťaženiu.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "rehab.h3.3",
+        "label": "Podnadpis – Lokácia",
+        "default": "Lokácia",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "rehab.p.4",
+        "label": "Text – Súkromné tréningové centrum v Rajci pre váš komfort.",
+        "default": "Súkromné tréningové centrum v Rajci pre váš komfort.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "rehab.strong.0",
+        "label": "Cena – 25€",
+        "default": "25€",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "rehab.a.0",
+        "label": "Text tlačidla – REZERVOVAŤ REHABILITÁCIU",
+        "default": "REZERVOVAŤ REHABILITÁCIU",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      }
+    ]
+  },
+  {
+    "id": "running",
+    "label": "Bežecké plány",
+    "fields": [
+      {
+        "key": "seo.running.title",
+        "label": "Názov záložky prehliadača",
+        "default": "Individuálny bežecký plán na mieru | StrengthofLife",
+        "type": "text",
+        "max": 160,
+        "group": "Vyhľadávanie a záložka"
+      },
+      {
+        "key": "seo.running.description",
+        "label": "Vyhľadávanie – krátky popis stránky",
+        "default": "Bežecký tréningový plán prispôsobený vašej aktuálnej kondícii, cieľu a časovým možnostiam.",
+        "type": "textarea",
+        "max": 300,
+        "group": "Vyhľadávanie a záložka"
+      },
+      {
+        "key": "running.h1.0",
+        "label": "Hlavný nadpis – Individuálny bežecký plán na mieru",
+        "default": "Individuálny\nbežecký plán na mieru",
+        "type": "textarea",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "running.p.0",
+        "label": "Text – Dosiahnite svoje ciele bezpečne a efektívne. Či už plánujete prvý",
+        "default": "Dosiahnite svoje ciele bezpečne a efektívne. Či už plánujete prvých 5 km alebo maratónsky debut, pripravím vám stratégiu, ktorá rešpektuje vašu aktuálnu formu a zdravý progres.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "running.h3.0",
+        "label": "Podnadpis – Všetky vzdialenosti",
+        "default": "Všetky vzdialenosti",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "running.p.1",
+        "label": "Text – Príprava na 5km, 10km, polmaratón aj kráľovský maratón.",
+        "default": "Príprava na 5km, 10km, polmaratón aj kráľovský maratón.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "running.h3.1",
+        "label": "Podnadpis – Zdravý progres",
+        "default": "Zdravý progres",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "running.p.2",
+        "label": "Text – Systematické zvyšovanie záťaže bez zbytočného rizika zranenia.",
+        "default": "Systematické zvyšovanie záťaže bez zbytočného rizika zranenia.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "running.h3.2",
+        "label": "Podnadpis – Funguje online",
+        "default": "Funguje online",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "running.p.3",
+        "label": "Text – Sprevádzam vás bez ohľadu na to, kde sa práve nachádzate.",
+        "default": "Sprevádzam vás bez ohľadu na to, kde sa práve nachádzate.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "running.h3.3",
+        "label": "Podnadpis – Aktívna podpora",
+        "default": "Aktívna podpora",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "running.p.4",
+        "label": "Text – Pravidelná komunikácia a flexibilné úpravy tréningu.",
+        "default": "Pravidelná komunikácia a flexibilné úpravy tréningu.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "running.strong.0",
+        "label": "Cena – od 100€",
+        "default": "od 100€",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "running.a.0",
+        "label": "Text tlačidla – OBJEDNAŤ PLÁN",
+        "default": "OBJEDNAŤ PLÁN",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      }
+    ]
+  },
+  {
+    "id": "lactate",
+    "label": "Laktátový test",
+    "fields": [
+      {
+        "key": "seo.lactate.title",
+        "label": "Názov záložky prehliadača",
+        "default": "Test laktátovej krivky | StrengthofLife",
+        "type": "text",
+        "max": 160,
+        "group": "Vyhľadávanie a záložka"
+      },
+      {
+        "key": "seo.lactate.description",
+        "label": "Vyhľadávanie – krátky popis stránky",
+        "default": "Laktátový test a diagnostika kondície pre presnejšie nastavenie bežeckého a vytrvalostného tréningu.",
+        "type": "textarea",
+        "max": 300,
+        "group": "Vyhľadávanie a záložka"
+      },
+      {
+        "key": "lactate.strong.0",
+        "label": "Zvýraznený text – cca 70 min",
+        "default": "cca 70 min",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "lactate.strong.1",
+        "label": "Zvýraznený text – Rajec / Terén",
+        "default": "Rajec / Terén",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "lactate.h1.0",
+        "label": "Hlavný nadpis – Test laktátovej krivky",
+        "default": "Test laktátovej\nkrivky",
+        "type": "textarea",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "lactate.p.0",
+        "label": "Text – Zistite presne, ako váš organizmus reaguje na záťaž. Vymeňte odha",
+        "default": "Zistite presne, ako váš organizmus reaguje na záťaž. Vymeňte odhady za exaktné fyziologické dáta a nastavte si tréningové zóny tak, aby ste napredovali maximálne efektívne.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "lactate.h3.0",
+        "label": "Podnadpis – Pre každého",
+        "default": "Pre každého",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "lactate.p.1",
+        "label": "Text – Pomáha profíkom aj rekreačným športovcom, ktorí chcú vidieť reáln",
+        "default": "Pomáha profíkom aj rekreačným športovcom, ktorí chcú vidieť reálny progres.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "lactate.h3.1",
+        "label": "Podnadpis – Kľúčové výsledky",
+        "default": "Kľúčové výsledky",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "lactate.p.2",
+        "label": "Text – Určenie aeróbneho a anaeróbneho prahu, tepových zón, temp a watto",
+        "default": "Určenie aeróbneho a anaeróbneho prahu, tepových zón, temp a wattov.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "lactate.h3.2",
+        "label": "Podnadpis – Priebeh merania",
+        "default": "Priebeh merania",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "lactate.p.3",
+        "label": "Text – Stupňovaná záťaž s odberom kapilárnej krvi a priebežným monitorin",
+        "default": "Stupňovaná záťaž s odberom kapilárnej krvi a priebežným monitoringom.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "lactate.h3.3",
+        "label": "Podnadpis – Odborný rozbor",
+        "default": "Odborný rozbor",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "lactate.p.4",
+        "label": "Text – Interpretácia nameraných dát a praktické odporúčania pre úpravu t",
+        "default": "Interpretácia nameraných dát a praktické odporúčania pre úpravu tréningu.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "lactate.h2.0",
+        "label": "Nadpis – Diagnostická technológia",
+        "default": "Diagnostická technológia",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "lactate.p.5",
+        "label": "Text – Počas testu využívame špičkové laboratórne senzory pre komplexný ",
+        "default": "Počas testu využívame špičkové laboratórne senzory pre komplexný obraz o vašom tele:",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "lactate.p.6",
+        "label": "Text – Presná analýza koncentrácie laktátu z kapilárnej vzorky.",
+        "default": "Presná analýza koncentrácie laktátu z kapilárnej vzorky.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "lactate.p.7",
+        "label": "Text – Svalový oxymeter meriaci saturáciu kyslíka (SmO2) v svale.",
+        "default": "Svalový oxymeter meriaci saturáciu kyslíka (SmO2) v svale.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "lactate.p.8",
+        "label": "Text – Meranie teploty telesného jadra pre analýzu termoregulácie.",
+        "default": "Meranie teploty telesného jadra pre analýzu termoregulácie.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "lactate.p.9",
+        "label": "Text – Analýza potu, dehydratácie a straty elektrolytov.",
+        "default": "Analýza potu, dehydratácie a straty elektrolytov.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "lactate.strong.2",
+        "label": "Cena – 120€",
+        "default": "120€",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "lactate.a.0",
+        "label": "Text tlačidla – OBJEDNAŤ SA NA TEST",
+        "default": "OBJEDNAŤ SA NA TEST",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      }
+    ]
+  },
+  {
+    "id": "kids",
+    "label": "Športová príprava detí",
+    "fields": [
+      {
+        "key": "seo.kids.title",
+        "label": "Názov záložky prehliadača",
+        "default": "Športová príprava detí v Rajci | Miroslav Hájek",
+        "type": "text",
+        "max": 160,
+        "group": "Vyhľadávanie a záložka"
+      },
+      {
+        "key": "seo.kids.description",
+        "label": "Vyhľadávanie – krátky popis stránky",
+        "default": "Športová príprava detí v Rajci s trénerom Miroslavom Hájekom. Skupiny pre deti 5–8 a 9–15 rokov, tréning 6 € za jednotku.",
+        "type": "textarea",
+        "max": 300,
+        "group": "Vyhľadávanie a záložka"
+      },
+      {
+        "key": "kids.h1.0",
+        "label": "Hlavný nadpis – Všeobecná športová príprava detí",
+        "default": "Všeobecná športová\npríprava detí",
+        "type": "textarea",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "kids.p.0",
+        "label": "Text – Silné, zdravé a sebavedomé deti. Komplexný pohybový rozvoj, ktorý",
+        "default": "Silné, zdravé a sebavedomé deti. Komplexný pohybový rozvoj, ktorý učí deti správne behať, skákať a hýbať sa bez bolesti — a pomáha im budovať lásku k športu na celý život.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "kids.h3.0",
+        "label": "Podnadpis – Mladší: 5–8 rokov",
+        "default": "Mladší: 5–8 rokov",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "kids.p.1",
+        "label": "Text – Pondelok a streda o 16:00. Hravá motorika, základné pohybové návy",
+        "default": "Pondelok a streda o 16:00. Hravá motorika, základné pohybové návyky a radosť z hry.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "kids.h3.1",
+        "label": "Podnadpis – Starší: 9–15 rokov",
+        "default": "Starší: 9–15 rokov",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "kids.p.2",
+        "label": "Text – Utorok a štvrtok o 16:00. Sila, technika behu, kondícia a tímová ",
+        "default": "Utorok a štvrtok o 16:00. Sila, technika behu, kondícia a tímová dynamika.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "kids.h3.2",
+        "label": "Podnadpis – Veľkosť skupiny",
+        "default": "Veľkosť skupiny",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "kids.p.3",
+        "label": "Text – Skupiny sú limitované na 10 až 15 detí, aby mal tréner čas venova",
+        "default": "Skupiny sú limitované na 10 až 15 detí, aby mal tréner čas venovať sa každému zverencovi.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "kids.h3.3",
+        "label": "Podnadpis – Miesto tréningov",
+        "default": "Miesto tréningov",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "kids.p.4",
+        "label": "Text – Športové centrum STRENGTHofLIFE, Fullova 1, Rajec.",
+        "default": "Športové centrum STRENGTHofLIFE, Fullova 1, Rajec.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "kids.strong.0",
+        "label": "Cena – 6 €",
+        "default": "6 €",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "kids.a.0",
+        "label": "Text tlačidla – PRIHLÁSIŤ DIEŤA",
+        "default": "PRIHLÁSIŤ DIEŤA",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "kids.p.5",
+        "label": "Text – Mesačné predplatné sa vypočíta podľa kalendára a počtu tréningov ",
+        "default": "Mesačné predplatné sa vypočíta podľa kalendára a počtu tréningov v danom mesiaci. Platí sa počas prvého týždňa v mesiaci.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Detail služby"
+      },
+      {
+        "key": "kids.strong.1",
+        "label": "Zvýraznený text – Tréner: Miroslav Hájek",
+        "default": "Tréner: Miroslav Hájek",
+        "type": "text",
+        "max": 220,
+        "group": "Detail služby"
+      },
+      {
+        "key": "kids.h2.0",
+        "label": "Nadpis – Výsledky, ktoré vidia rodičia doma",
+        "default": "Výsledky, ktoré vidia rodičia doma",
+        "type": "text",
+        "max": 220,
+        "group": "Referencie rodičov"
+      },
+      {
+        "key": "kids.cite.0",
+        "label": "Podpis referencie – Mamička 11-ročnej dcéry",
+        "default": "Mamička 11-ročnej dcéry",
+        "type": "text",
+        "max": 220,
+        "group": "Referencie rodičov"
+      },
+      {
+        "key": "kids.cite.1",
+        "label": "Podpis referencie – „Syn začal vnímať svoje telo úplne inak. Zlepšil sa v škole na te",
+        "default": "„Syn začal vnímať svoje telo úplne inak. Zlepšil sa v škole na telesnej, prestal sa hrbiť a na každý tréning chodí s obrovským nadšením.“ — Rodič 8-ročného chlapca",
+        "type": "text",
+        "max": 220,
+        "group": "Referencie rodičov"
+      },
+      {
+        "key": "kids.h2.1",
+        "label": "Nadpis – KAPACITA SKUPÍN JE OBMEDZENÁ PRE ZACHOVANIE KVALITY. REZERVUJTE S",
+        "default": "KAPACITA SKUPÍN JE OBMEDZENÁ PRE ZACHOVANIE KVALITY. REZERVUJTE SI MIESTO VČAS.",
+        "type": "text",
+        "max": 220,
+        "group": "Prihlásenie detí"
+      },
+      {
+        "key": "kids.h2.2",
+        "label": "Nadpis – PRIHLÁSIŤ DIEŤA DO SKUPINY",
+        "default": "PRIHLÁSIŤ DIEŤA DO SKUPINY",
+        "type": "text",
+        "max": 220,
+        "group": "Prihlásenie detí"
+      },
+      {
+        "key": "kids.group.0",
+        "label": "Výber skupiny v prihláške – Pondelok 16:00 — Mladší (5–8 rokov)",
+        "default": "Pondelok 16:00 — Mladší (5–8 rokov)",
+        "type": "text",
+        "max": 160,
+        "group": "Prihláška – názvy a časy skupín"
+      },
+      {
+        "key": "kids.group.1",
+        "label": "Výber skupiny v prihláške – Utorok 16:00 — Starší (9–15 rokov)",
+        "default": "Utorok 16:00 — Starší (9–15 rokov)",
+        "type": "text",
+        "max": 160,
+        "group": "Prihláška – názvy a časy skupín"
+      },
+      {
+        "key": "kids.group.2",
+        "label": "Výber skupiny v prihláške – Streda 16:00 — Mladší (5–8 rokov)",
+        "default": "Streda 16:00 — Mladší (5–8 rokov)",
+        "type": "text",
+        "max": 160,
+        "group": "Prihláška – názvy a časy skupín"
+      },
+      {
+        "key": "kids.group.3",
+        "label": "Výber skupiny v prihláške – Štvrtok 16:00 — Starší (9–15 rokov)",
+        "default": "Štvrtok 16:00 — Starší (9–15 rokov)",
+        "type": "text",
+        "max": 160,
+        "group": "Prihláška – názvy a časy skupín"
+      }
+    ]
+  }
+]

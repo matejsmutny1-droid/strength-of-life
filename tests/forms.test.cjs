@@ -25,7 +25,7 @@ function setup({ group = false, fetch = async () => ({ ok: true }) } = {}) {
     const calls = [];
     const timers = new Set();
     const context = {
-        document: { querySelectorAll: () => [form] },
+        document: { querySelectorAll: () => [form], querySelector: () => null },
         window: {
             location: { href: 'https://example.github.io/strength-of-life/contact.html', assign: (url) => redirects.push(url) },
             setTimeout: (callback) => { timers.add(callback); return callback; },

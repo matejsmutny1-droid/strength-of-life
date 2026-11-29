@@ -5,7 +5,8 @@ Statický web pre Miroslava Hájeka. Nasadenie cez GitHub Pages z vetvy `main`, 
 - Náhľad: https://matejsmutny1-droid.github.io/strength-of-life/
 - Produkčná doména po pripojení: https://strengthoflife.sk/
 - Lokálny náhľad: `python3 -m http.server 8765 --bind 127.0.0.1`
-- Kontroly bez odoslania e-mailov: `node --test tests/forms.test.cjs tests/offers.test.cjs`
+- Kontroly bez odoslania e-mailov: `node --test tests/forms.test.cjs tests/offers.test.cjs tests/content.test.cjs`
+- Kontrola lokálnych odkazov a súborov: `python3 tests/check_site.py`
 
 ## Formuláre
 
@@ -32,9 +33,23 @@ Po migrácii `klientsky-portal/supabase/migrations/002_site_offers.sql` je k dis
 3. Uložiť koncept a tlačidlom Zverejniť ho pridať na úvodnú stránku aj medzi služby.
 4. Jedným kliknutím ponuku skryť bez jej vymazania; pri ďalšej sezóne ju duplikovať a upraviť termíny.
 
+Tlačidlo Pozrieť koncept otvorí neverejný náhľad pre prihláseného trénera. Verejný návštevník ani klient bez roly trénera si skrytý koncept nezobrazí, ani keď dostane jeho adresu. Pred publikovaním skontrolujte aktuálne termíny a cenu.
+
 Zverejnenie a skrytie sa prejaví pri ďalšom načítaní stránky, bez Git commitu alebo nasadenia. Skryté ponuky nie sú čitateľné ani cez verejné API alebo priamy odkaz. Nahrané fotografie sú určené na verejné použitie a zostávajú dostupné cez svoju URL aj po skrytí ponuky; nevkladajte súkromné ani klientské materiály. Formát fotografie: JPG/PNG/WebP do 5 MB.
 
-Kmeňové stránky a dizajn sa cez túto administráciu nemenia. Pôvodná adresa `letny-kemp.html` otvára spravovanú ponuku; keď je skrytá, návštevník dostane informáciu, že práve nie je dostupná.
+Pôvodná adresa `letny-kemp.html` otvára spravovanú ponuku; keď je skrytá, návštevník dostane informáciu, že práve nie je dostupná.
+
+Databázové overenie v `tests/offers-rls.sql` kontroluje neprístupnosť konceptov a zápisu pre návštevníka/klienta aj ukladanie, zverejnenie a skrytie trénerom. Všetky skúšobné zmeny sa vrátia späť cez ROLLBACK. Test bol úspešne spustený na projekte 29. 11. 2026.
+
+## Texty, kontakty a ceny
+
+V administrácii vyberte **Texty a kontakty** a konkrétnu stránku. K dispozícii je 180 jednoduchých polí vrátane nadpisov, odsekov, cien, textov tlačidiel, názvov tréningových skupín, názvov záložiek a spoločných kontaktov/menu. Uloženie zachová existujúci dizajn. Pri zmene telefónu sa upravia aj odkazy na volanie a WhatsApp, pri zmene Instagramu odkaz na profil. Názov tréningovej skupiny sa zmení aj v odosielanej prihláške.
+
+E-mail zobrazený na webe je samostatný od príjemcu formulárov vo Formspree. Zmena verejného e-mailu nepresmeruje doručovanie formulárov; editor na to upozorňuje.
+
+Texty sa ukladajú cez migráciu `003_site_content.sql`; oprávnenia a atómové uloženie vynucuje databáza. Súbežne zmenené hodnoty neprepíše staršia otvorená verzia editora. Tlačidlo Obnoviť pôvodné texty odstráni iba úpravy vybranej stránky. Pri nedostupnej databáze verejný web stále zobrazí pôvodný statický obsah.
+
+`scripts/build_content_fields.py` udržiava značky a definície polí v `admin/content-fields.json` bez zmeny pôvodného rozloženia HTML. Spúšťajte ho pri vývojovej úprave predvolených textov. Ochranu prístupu, uloženie, konflikt verzií a obnovu overuje `tests/content-rls.sql`; testovacie zmeny sa vracajú cez ROLLBACK.
 
 ## Pripojenie domény
 

@@ -10,9 +10,9 @@
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
-    <link rel="stylesheet" href="css/base.css?v=20261129-2">
-    <link rel="stylesheet" href="css/header.css?v=20261129-2">
-    <link rel="stylesheet" href="css/footer.css?v=20261129-2">
+    <link rel="stylesheet" href="css/base.css?v=20261129-4">
+    <link rel="stylesheet" href="css/header.css?v=20261129-4">
+    <link rel="stylesheet" href="css/footer.css?v=20261129-4">
     <style>
         [hidden] { display: none !important; }
         .offer-page { background: #111; color: #fff; padding: 100px 20px; min-height: 65vh; }
@@ -23,6 +23,7 @@
         .offer-page h2 { font-size: 24px; margin-bottom: 14px; }
         .offer-label { color: #ff2a1a; font-size: 13px; letter-spacing: 2px; font-weight: 800; margin-bottom: 20px; }
         .offer-summary { font-size: 19px; color: #ccc; margin-bottom: 25px; }
+        .offer-preview { padding: 18px 22px; background: #302115; color: #ffd7b3; border: 1px solid #70502e; border-radius: 8px; margin-bottom: 35px; }
         .offer-facts { display: grid; gap: 18px; margin: 24px 0 30px; }
         .offer-facts dt { color: #aaa; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; }
         .offer-facts dd { margin: 4px 0 0; font-size: 20px; white-space: pre-line; overflow-wrap: anywhere; }
@@ -49,16 +50,17 @@
 
         <nav class="nav" id="nav-menu" aria-label="Hlavná navigácia">
             <ul>
-                <li><a href="index.html" >DOMOV</a></li>
-                <li><a href="about.html">O MNE</a></li>
-                <li><a href="services.html">SLUŽBY</a></li>
-                <li><a href="gallery.html">GALÉRIA</a></li>
-                <li><a href="contact.html">KONTAKT</a></li>
+                <li><a href="index.html"  data-content-key="navigation.home">DOMOV</a></li>
+                <li><a href="about.html" data-content-key="navigation.about">O MNE</a></li>
+                <li><a href="services.html" data-content-key="navigation.services">SLUŽBY</a></li>
+                <li><a href="gallery.html" data-content-key="navigation.gallery">GALÉRIA</a></li>
+                <li><a href="contact.html" data-content-key="navigation.contact">KONTAKT</a></li>
             </ul>
         </nav>
     </div>
 </header>
 <main class="offer-page">
+    <p class="offer-content offer-preview" id="offer-preview" hidden>Náhľad skrytej ponuky. Návštevníkom sa nezobrazuje. <a href="admin/">Späť do správy webu →</a></p>
     <p class="offer-content" id="offer-loading" role="status">Načítavam ponuku…</p>
     <section class="offer-content" data-offer-detail hidden>
         <div class="offer-top">
@@ -87,9 +89,9 @@
 <footer class="footer">
     <div class="footer-top">
         <div class="footer-cta">
-            <span class="footer-label">ZAČNI DNES</span>
-            <h2>Sila. Kondícia. Výsledky.</h2>
-            <p>Každý progres začína prvým krokom. Napíš mi a spoločne nastavíme plán, ktorý bude fungovať dlhodobo.</p>
+            <span class="footer-label" data-content-key="footer.label">ZAČNI DNES</span>
+            <h2 data-content-key="footer.title">Sila. Kondícia. Výsledky.</h2>
+            <p data-content-key="footer.text">Každý progres začína prvým krokom. Napíš mi a spoločne nastavíme plán, ktorý bude fungovať dlhodobo.</p>
             <div class="footer-buttons">
                 <a href="tel:+421910109147" class="footer-btn">Zavolať</a>
                 <a href="https://wa.me/421910109147" target="_blank" rel="noopener noreferrer" class="footer-btn red">WhatsApp</a>
@@ -110,7 +112,8 @@
         <a class="footer-privacy" href="ochrana-osobnych-udajov.html">Ochrana osobných údajov</a> · <a class="footer-privacy" href="admin/">Správa webu</a>
     </div>
 </footer>
-<script src="js/script.js?v=20261129-2"></script>
-<script type="module" src="js/offers.js?v=20261129-2"></script>
+<script src="js/script.js?v=20261129-4"></script>
+<script type="module" src="js/offers.js?v=20261129-4"></script>
+<script type="module" src="js/site-content.js?v=20261129-4"></script>
 </body>
 </html>

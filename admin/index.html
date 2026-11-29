@@ -9,8 +9,8 @@
     <link rel="icon" href="../favicon.svg" type="image/svg+xml">
     <link rel="icon" href="../favicon.ico" sizes="any">
     <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-    <link rel="stylesheet" href="styles.css?v=20261129-2">
-    <script type="module" src="app.js?v=20261129-2"></script>
+    <link rel="stylesheet" href="styles.css?v=20261129-4">
+    <script type="module" src="app.js?v=20261129-4"></script>
 </head>
 <body>
     <header class="admin-header">
@@ -37,12 +37,28 @@
                 <button type="button" class="button secondary" id="admin-logout">Odhlásiť sa</button>
             </div>
             <p id="workspace-status" class="status" role="status" aria-live="polite" tabindex="-1"></p>
+            <nav class="admin-tabs" aria-label="Časti administrácie">
+                <button type="button" class="active" data-admin-pane="offers">Ponuky a podujatia</button>
+                <button type="button" data-admin-pane="content">Texty a kontakty</button>
+            </nav>
+            <div id="offers-pane">
             <div class="toolbar">
                 <button type="button" class="button primary" id="new-offer">＋ Pridať ponuku</button>
                 <span class="muted" id="offer-count"></span>
             </div>
             <p class="hint">Skrytá ponuka zostane uložená. Keď sa uvoľní kapacita, tlačidlom <strong>Zverejniť</strong> ju vrátite na web. Pre ďalší ročník použite <strong>Duplikovať</strong>.</p>
             <div class="offer-list" id="offer-list"></div>
+            </div>
+            <section id="content-pane" hidden>
+                <h2>Texty stránok a kontakty</h2>
+                <p class="hint">Vyberte stránku a upravte jej texty. Dizajn a rozloženie zostanú zachované. Zmeny sa prejavia na webe po uložení.</p>
+                <label>Čo chcete upraviť?<select id="content-page"></select></label>
+                <form id="content-form">
+                    <div id="content-fields"></div>
+                    <p class="status" id="content-status" role="status" aria-live="polite" tabindex="-1"></p>
+                    <div class="content-actions"><button type="submit" class="button primary">Uložiť zmeny</button><button type="button" class="button secondary" id="reset-content">Obnoviť pôvodné texty tejto stránky</button></div>
+                </form>
+            </section>
         </section>
 
         <dialog id="offer-editor" aria-labelledby="editor-title">

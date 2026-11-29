@@ -1,4 +1,4 @@
-import { readPublishedOffers, offerURL, offerImageURL } from './offers-data.js';
+import { readPublishedOffers, readOfferPreview, offerURL, offerImageURL } from './offers-data.js?v=20261129-4';
 
 function serviceCard(offer) {
     const card = document.createElement('a');
@@ -43,8 +43,9 @@ if (detail) {
     const unavailable = document.getElementById('offer-unavailable');
     const loading = document.getElementById('offer-loading');
     try {
-        const slug = new URLSearchParams(location.search).get('ponuka');
-        const [offer] = slug ? await readPublishedOffers(slug) : [];
+        const parameters = new URLSearchParams(location.search);
+        const slug = parameters.get('ponuka');
+        const [offer] = slug ? await (parameters.get('nahlad') === '1' ? readOfferPreview(slug) : readPublishedOffers(slug)) : [];
         if (!offer) {
             unavailable.hidden = false;
         } else {
@@ -65,6 +66,7 @@ if (detail) {
             canonical.searchParams.set('ponuka', offer.slug);
             document.querySelector('link[rel="canonical"]').href = canonical.href;
             document.querySelector('meta[name="description"]').content = offer.summary;
+            document.getElementById('offer-preview').hidden = offer.is_published !== false;
             detail.hidden = false;
         }
     } catch (error) {

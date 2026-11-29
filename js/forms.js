@@ -44,11 +44,12 @@ document.querySelectorAll('form[data-async-form]').forEach((form) => {
             }
             window.location.assign(new URL('success.html', window.location.href).href);
         } catch (error) {
+            const fallbackPhone = document.querySelector('.footer-contact a[href^="tel:"]')?.textContent.trim() || '+421 910 109 147';
             const message = error.name === 'AbortError'
-                ? 'Potvrdenie odoslania trvá príliš dlho. Pred opakovaním chvíľu počkajte, prípadne zavolajte na +421 910 109 147.'
+                ? `Potvrdenie odoslania trvá príliš dlho. Pred opakovaním chvíľu počkajte, prípadne zavolajte na ${fallbackPhone}.`
                 : error.message === 'rate-limit'
-                    ? 'Formulár je dočasne vyťažený. Skúste to neskôr alebo zavolajte na +421 910 109 147.'
-                    : 'Odoslanie sa nepodarilo. Vaše údaje zostali vyplnené. Skúste to znova alebo zavolajte na +421 910 109 147.';
+                    ? `Formulár je dočasne vyťažený. Skúste to neskôr alebo zavolajte na ${fallbackPhone}.`
+                    : `Odoslanie sa nepodarilo. Vaše údaje zostali vyplnené. Skúste to znova alebo zavolajte na ${fallbackPhone}.`;
             setStatus(message, true);
             status.focus();
             sending = false;

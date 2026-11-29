@@ -58,3 +58,17 @@ export async function readPublishedOffers(slug = null) {
         clearTimeout(timer);
     }
 }
+
+export async function readOfferPreview(slug) {
+    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug || '') || slug.length > 100) return [];
+    const { createClient } = await import('https://esm.sh/@supabase/supabase-js@2');
+    const client = createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
+    const { data: session } = await client.auth.getSession();
+    if (!session.session?.user) return [];
+    // RLS permits draft reads only for trainers, even when this URL is shared.
+    const { data, error } = await client.from('site_offers')
+        .select('slug,title,summary,description,schedule,price,audience,location,image_path,is_published')
+        .eq('slug', slug).maybeSingle();
+    if (error) throw new Error('Náhľad ponuky sa nepodarilo načítať.');
+    return data ? [data] : [];
+}

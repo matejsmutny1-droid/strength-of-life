@@ -1,4 +1,5 @@
-import { SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY, offerURL, offerImageURL, slugify, validateOffer, imageBucket } from '../js/offers-data.js';
+import { SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY, offerURL, offerImageURL, slugify, validateOffer, imageBucket } from '../js/offers-data.js?v=20261129-4';
+import { initContentEditor } from './content-editor.js?v=20261129-4';
 
 const authScreen = document.getElementById('auth-screen');
 const loginForm = document.getElementById('admin-login');
@@ -14,6 +15,8 @@ let working = false;
 let dirty = false;
 let objectURL;
 let authVersion = 0;
+let contentEditor;
+let contentOwner;
 
 function message(id, value, error = false) {
     const target = document.getElementById(id);
@@ -104,15 +107,15 @@ function renderOffers() {
         const actions = document.createElement('div');
         actions.className = 'card-actions';
         actions.append(actionButton('Upraviť', 'edit', offer.id), actionButton(offer.is_published ? 'Skryť' : 'Zverejniť', 'toggle', offer.id, !offer.is_published), actionButton('Duplikovať', 'duplicate', offer.id));
-        if (offer.is_published) {
-            const link = document.createElement('a');
-            link.href = offerURL(offer.slug);
-            link.target = '_blank';
-            link.rel = 'noopener noreferrer';
-            link.className = 'button secondary';
-            link.textContent = 'Pozrieť na webe ↗';
-            actions.append(link);
-        }
+        const link = document.createElement('a');
+        const preview = new URL(offerURL(offer.slug));
+        if (!offer.is_published) preview.searchParams.set('nahlad', '1');
+        link.href = preview.href;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.className = 'button secondary';
+        link.textContent = offer.is_published ? 'Pozrieť na webe ↗' : 'Pozrieť koncept ↗';
+        actions.append(link);
         content.append(badge, title, summary, actions);
         card.append(image, content);
         list.append(card);
@@ -153,6 +156,10 @@ async function enterAdmin(session) {
         authScreen.hidden = true;
         workspace.hidden = false;
         await loadOffers();
+        if (!contentEditor || contentOwner !== user.id) {
+            try { contentEditor = await initContentEditor(client); contentOwner = user.id; }
+            catch (error) { message('content-status', error.message, true); }
+        }
     } catch (error) {
         if (version === authVersion) showLogin('Overenie prístupu sa nepodarilo. Skontrolujte pripojenie a skúste to znova.');
     }
@@ -217,7 +224,13 @@ async function toggleOffer(offer, button) {
 document.getElementById('new-offer').addEventListener('click', () => openEditor());
 document.querySelectorAll('[data-close-editor]').forEach((button) => button.addEventListener('click', closeEditor));
 dialog.addEventListener('cancel', (event) => { event.preventDefault(); closeEditor(); });
-window.addEventListener('beforeunload', (event) => { if (dirty || working) { event.preventDefault(); event.returnValue = ''; } });
+window.addEventListener('beforeunload', (event) => { if (dirty || working || contentEditor?.dirty) { event.preventDefault(); event.returnValue = ''; } });
+document.querySelectorAll('[data-admin-pane]').forEach((button) => button.addEventListener('click', () => {
+    const content = button.dataset.adminPane === 'content';
+    document.getElementById('content-pane').hidden = !content;
+    document.getElementById('offers-pane').hidden = content;
+    document.querySelectorAll('[data-admin-pane]').forEach((tab) => tab.classList.toggle('active', tab === button));
+}));
 form.addEventListener('input', () => { dirty = true; });
 fields.namedItem('title').addEventListener('input', () => {
     if (!editing && !fields.namedItem('slug').dataset.manual) fields.namedItem('slug').value = slugify(fields.namedItem('title').value);
@@ -265,6 +278,8 @@ loginForm.addEventListener('submit', async (event) => {
 });
 document.getElementById('admin-logout').addEventListener('click', async () => {
     if (working) return;
+    if (contentEditor?.dirty && !window.confirm('Odhlásiť sa a zahodiť neuložené texty?')) return;
+    contentEditor?.discard();
     const { error } = await client.auth.signOut();
     if (error) message('workspace-status', 'Odhlásenie sa nepodarilo. Skúste to znova.', true);
 });

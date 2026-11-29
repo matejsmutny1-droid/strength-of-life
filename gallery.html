@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Galéria | StrengthofLife</title>
-    <meta name="description" content="Galéria fotografií z tréningov a športovej prípravy StrengthofLife v Rajci.">
+    <title data-content-key="seo.gallery.title">Galéria | StrengthofLife</title>
+    <meta name="description" content="Galéria fotografií z tréningov a športovej prípravy StrengthofLife v Rajci." data-content-key="seo.gallery.description">
     <meta property="og:title" content="Galéria | StrengthofLife Rajec">
     <meta property="og:description" content="Galéria fotografií z tréningov a športovej prípravy StrengthofLife v Rajci.">
     <link rel="canonical" href="https://strengthoflife.sk/gallery.html">
@@ -18,9 +18,9 @@
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
-    <link rel="stylesheet" href="css/base.css?v=20261129-2">
-    <link rel="stylesheet" href="css/header.css?v=20261129-2">
-    <link rel="stylesheet" href="css/gallery.css?v=20261129-2">
+    <link rel="stylesheet" href="css/base.css?v=20261129-4">
+    <link rel="stylesheet" href="css/header.css?v=20261129-4">
+    <link rel="stylesheet" href="css/gallery.css?v=20261129-4">
 </head>
 
 <body style="background:#000;color:#fff;">
@@ -39,11 +39,11 @@
 
         <nav class="nav" id="nav-menu" aria-label="Hlavná navigácia">
             <ul>
-                <li><a href="index.html">DOMOV</a></li>
-                <li><a href="about.html">O MNE</a></li>
-                <li><a href="services.html">SLUŽBY</a></li>
-                <li><a href="gallery.html" class="active" aria-current="page">GALÉRIA</a></li>
-                <li><a href="contact.html">KONTAKT</a></li>
+                <li><a href="index.html" data-content-key="navigation.home">DOMOV</a></li>
+                <li><a href="about.html" data-content-key="navigation.about">O MNE</a></li>
+                <li><a href="services.html" data-content-key="navigation.services">SLUŽBY</a></li>
+                <li><a href="gallery.html" class="active" aria-current="page" data-content-key="navigation.gallery">GALÉRIA</a></li>
+                <li><a href="contact.html" data-content-key="navigation.contact">KONTAKT</a></li>
             </ul>
         </nav>
     </div>
@@ -55,22 +55,23 @@
     <div class="gallery-content">
         <span class="gallery-label">GALÉRIA</span>
 
-        <h1>
+        <h1 data-content-key="gallery.h1.0">
             Skutočné výsledky.<br>
             Skutoční ľudia.
         </h1>
 
-        <p>
+        <p data-content-key="gallery.p.0">
             Pripravujeme galériu fotografií a videí z tréningov,
             klientskych premien a každodennej práce v StrengthofLife.
         </p>
 
-        <a href="index.html" class="gallery-btn">
+        <a href="index.html" class="gallery-btn" data-content-key="gallery.a.0">
             Späť na hlavnú stránku
         </a>
     </div>
 </section>
 
-<script src="js/script.js?v=20261129-2"></script>
+<script src="js/script.js?v=20261129-4"></script>
+<script type="module" src="js/site-content.js?v=20261129-4"></script>
 </body>
 </html>
