@@ -8,8 +8,8 @@ ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = 'https://strengthoflife.sk/'
 MAP = 'https://www.google.com/maps?cid=' + str(int('317639a6cbc7cd71', 16))
 PAGES = {
-    'index.html': ('Miroslav Hájek | Kondičný tréner Rajec – StrengthofLife', 'Miroslav Hájek, osobný a kondičný tréner v Rajci. Individuálny silový tréning, športová príprava detí, bežecké plány a laktátové testovanie.', 'Domov'),
-    'about.html': ('Miroslav Hájek – osobný a kondičný tréner v Rajci', 'Spoznajte Miroslava Hájeka, kondičného a osobného trénera v Rajci. Silový tréning, pohybový rozvoj detí a skúsenosti z futbalu a triatlonu.', 'Miroslav Hájek'),
+    'index.html': ('Miroslav Hájek – StrengthofLife | Kondičný tréner Rajec', 'Miroslav Hájek, osobný a kondičný tréner v Rajci. StrengthofLife: individuálny silový tréning, športová príprava detí, bežecké plány a laktátové testovanie.', 'Domov'),
+    'about.html': ('Miroslav Hájek – tréner Rajec | StrengthofLife', 'Miroslav Hájek zo StrengthofLife je osobný a kondičný tréner v Rajci. Spoznajte jeho prístup k silovému tréningu, príprave detí a vytrvalostnému športu.', 'Miroslav Hájek'),
     'services.html': ('Osobný a kondičný tréning Rajec | Miroslav Hájek', 'Tréningové služby Miroslava Hájeka v Rajci: osobný silový tréning, športová príprava detí, bežecké plány, návrat k pohybu a laktátové testy.', 'Služby'),
     'contact.html': ('Kontakt – Miroslav Hájek, kondičný tréner Rajec', 'Kontaktujte Miroslava Hájeka, kondičného a osobného trénera v Rajci. Dohodnite si tréning alebo konzultáciu. Telefón, e-mail a mapa tréningového centra.', 'Kontakt'),
     'individualny-silovy-trening.html': ('Osobný silový tréning Rajec | Miroslav Hájek', 'Individuálny silový tréning v Rajci s Miroslavom Hájekom. Osobný tréner, správna technika, rozvoj sily a kondície podľa vašich cieľov.', 'Individuálny silový tréning'),
@@ -38,7 +38,7 @@ for filename, (title, description, label) in PAGES.items():
     url = ORIGIN + ('' if filename == 'index.html' else filename)
     business = {
         '@type': 'LocalBusiness', '@id': ORIGIN + '#business', 'name': 'Strengthoflife',
-        'alternateName': 'Strength of Life', 'url': ORIGIN,
+        'alternateName': ['Strength of Life', 'StrengthofLife – Miroslav Hájek'], 'url': ORIGIN,
         'description': 'Osobný a kondičný tréning s Miroslavom Hájekom v Rajci.',
         'image': ORIGIN + 'images/hero.avif', 'logo': ORIGIN + 'images/logo.svg',
         'telephone': '+421910109147', 'email': 'miroslavhajek5@gmail.com',
@@ -49,14 +49,18 @@ for filename, (title, description, label) in PAGES.items():
     }
     person = {
         '@type': 'Person', '@id': ORIGIN + '#miroslav-hajek', 'name': 'Miroslav Hájek',
+        'alternateName': 'Miroslav Hajek',
+        'description': 'Miroslav Hájek, osobný a kondičný tréner v Rajci, pôsobiaci pod značkou StrengthofLife.',
         'url': ORIGIN + 'about.html', 'image': ORIGIN + 'images/hero.avif',
         'jobTitle': 'Kondičný a osobný tréner', 'worksFor': {'@id': business['@id']},
     }
-    page = {'@type': 'AboutPage' if filename == 'about.html' else 'ContactPage' if filename == 'contact.html' else 'CollectionPage' if filename == 'services.html' else 'WebPage',
+    page = {'@type': 'ProfilePage' if filename == 'about.html' else 'ContactPage' if filename == 'contact.html' else 'CollectionPage' if filename == 'services.html' else 'WebPage',
             '@id': url + '#webpage', 'url': url, 'name': title, 'description': description, 'inLanguage': 'sk-SK',
             'isPartOf': {'@id': ORIGIN + '#website'}, 'about': {'@id': business['@id']}}
-    graph = [business, person, {'@type': 'WebSite', '@id': ORIGIN + '#website', 'url': ORIGIN, 'name': 'StrengthofLife', 'inLanguage': 'sk-SK', 'publisher': {'@id': business['@id']}}, page]
-    if filename == 'about.html':
+    graph = [business, person, {'@type': 'WebSite', '@id': ORIGIN + '#website', 'url': ORIGIN, 'name': 'StrengthofLife',
+                              'alternateName': ['Strength of Life', 'Strengthoflife', 'Miroslav Hájek – StrengthofLife'],
+                              'about': {'@id': person['@id']}, 'inLanguage': 'sk-SK', 'publisher': {'@id': business['@id']}}, page]
+    if filename in ('index.html', 'about.html'):
         page['mainEntity'] = {'@id': person['@id']}
     if filename in SERVICES:
         key = {'individualny-silovy-trening.html': 'strength', 'sportova-priprava-deti.html': 'kids', 'bezecke-plany.html': 'running', 'laktatovy-test.html': 'lactate', 'rehabilitacne-programy.html': 'rehab'}[filename]
@@ -85,4 +89,20 @@ for filename, (title, description, label) in PAGES.items():
 urls = [ORIGIN + ('' if name == 'index.html' else name) for name in PAGES if name != 'gallery.html']
 urls.append(ORIGIN + 'ochrana-osobnych-udajov.html')
 (ROOT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join('  <url><loc>' + url + '</loc></url>\n' for url in urls) + '</urlset>\n')
+
+# Google supports raster favicon formats; keep an explicit square PNG after SVG.
+for path in ROOT.rglob('*.html'):
+    if any(part in ('.git', 'node_modules') for part in path.parts) or path.name == 'index-old.html':
+        continue
+    source = path.read_text()
+    if '</head>' not in source or not re.search(r'<link\s+rel="icon"', source):
+        continue
+    prefix = '../' * (len(path.relative_to(ROOT).parts) - 1)
+    icons = (f'    <link rel="icon" href="{prefix}favicon.svg" type="image/svg+xml">\n'
+             f'    <link rel="icon" href="{prefix}favicon.ico" sizes="16x16 32x32 48x48 64x64" type="image/x-icon">\n'
+             f'    <link rel="icon" href="{prefix}favicon.png" sizes="192x192" type="image/png">\n')
+    source = re.sub(r'^[ \t]*<link rel="(?:shortcut )?icon"[^>]*>\n?', '', source, flags=re.M)
+    apple = '    <link rel="apple-touch-icon"'
+    source = source.replace(apple, icons + apple) if apple in source else source.replace('</head>', icons + '</head>')
+    path.write_text(source)
 print('Updated search metadata and structured data:', len(PAGES), 'pages')

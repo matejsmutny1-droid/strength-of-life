@@ -97,7 +97,7 @@
       {
         "key": "seo.home.title",
         "label": "Názov záložky prehliadača",
-        "default": "Miroslav Hájek | Kondičný tréner Rajec – StrengthofLife",
+        "default": "Miroslav Hájek – StrengthofLife | Kondičný tréner Rajec",
         "type": "text",
         "max": 160,
         "group": "Vyhľadávanie a záložka"
@@ -105,7 +105,7 @@
       {
         "key": "seo.home.description",
         "label": "Vyhľadávanie – krátky popis stránky",
-        "default": "Miroslav Hájek, osobný a kondičný tréner v Rajci. Individuálny silový tréning, športová príprava detí, bežecké plány a laktátové testovanie.",
+        "default": "Miroslav Hájek, osobný a kondičný tréner v Rajci. StrengthofLife: individuálny silový tréning, športová príprava detí, bežecké plány a laktátové testovanie.",
         "type": "textarea",
         "max": 300,
         "group": "Vyhľadávanie a záložka"
@@ -287,7 +287,7 @@
       {
         "key": "seo.about.title",
         "label": "Názov záložky prehliadača",
-        "default": "Miroslav Hájek – osobný a kondičný tréner v Rajci",
+        "default": "Miroslav Hájek – tréner Rajec | StrengthofLife",
         "type": "text",
         "max": 160,
         "group": "Vyhľadávanie a záložka"
@@ -295,7 +295,7 @@
       {
         "key": "seo.about.description",
         "label": "Vyhľadávanie – krátky popis stránky",
-        "default": "Spoznajte Miroslava Hájeka, kondičného a osobného trénera v Rajci. Silový tréning, pohybový rozvoj detí a skúsenosti z futbalu a triatlonu.",
+        "default": "Miroslav Hájek zo StrengthofLife je osobný a kondičný tréner v Rajci. Spoznajte jeho prístup k silovému tréningu, príprave detí a vytrvalostnému športu.",
         "type": "textarea",
         "max": 300,
         "group": "Vyhľadávanie a záložka"
