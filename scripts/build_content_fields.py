@@ -71,7 +71,7 @@ class Source(HTMLParser):
 
 schema = [{'id': 'global', 'label': 'Spoločné kontakty a menu', 'fields': [
     {'key': 'contact.phone', 'label': 'Telefón', 'default': '+421 910 109 147', 'type': 'tel', 'max': 30},
-    {'key': 'contact.email', 'label': 'Kontaktný e-mail na webe', 'default': 'miroslavhajek5@gmail.com', 'type': 'email', 'max': 254,
+    {'key': 'contact.email', 'label': 'Kontaktný e-mail na webe', 'default': 'hello@strengthoflife.sk', 'type': 'email', 'max': 254,
      'help': 'Zmena tejto adresy nepresmeruje správy z formulárov. Tie naďalej chodia na miroslavhajek5@gmail.com.'},
     {'key': 'contact.instagram', 'label': 'Instagram – používateľské meno', 'default': 'strength_of_life_', 'type': 'instagram', 'max': 30},
     {'key': 'contact.address', 'label': 'Adresa tréningov', 'default': 'Fullova 1\nRajec, Slovensko', 'type': 'textarea', 'max': 500},

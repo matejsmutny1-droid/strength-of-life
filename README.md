@@ -62,7 +62,7 @@ Overenie 29. 11. 2026: hlavná doména má platný HTTPS certifikát. Cez HTTPS 
 
 Enforce HTTPS bolo po vydaní prvého certifikátu úspešne zapnuté a presmerovania overené. Pri obnove certifikátu pre `www` ho GitHub znovu vypol a API momentálne odmieta zapnutie hlásením „The certificate has not finished being issued“. Po dokončení obnovy treba znovu zapnúť Enforce HTTPS a overiť HTTP aj HTTPS na oboch adresách. Reset pripojenia domény podľa návodu GitHubu zatiaľ neprebehol: automatická kontrola ho odmietla pre možný krátky výpadok a vyžaduje výslovné potvrdenie používateľa.
 
-Verejný kontaktný e-mail je zatiaľ potvrdený Gmail. `hello@strengthoflife.sk` nahraďte až po vytvorení a overení schránky. Canonical adresy a sitemap už smerujú na finálnu doménu.
+Od 3. 12. 2026 je verejný kontaktný e-mail na webe `hello@strengthoflife.sk`, vrátane kontaktných odkazov, informácií o ochrane údajov, SEO údajov a predvolenej hodnoty administrácie. Používateľ nastavuje prijímanie cez ImprovMX; doručenie na novú adresu treba následne overiť. `miro@strengthoflife.sk` je Mirova osobná adresa; verejný kontakt je `hello@strengthoflife.sk`. Formuláre naďalej doručujú priamo na `miroslavhajek5@gmail.com` cez Formspree. Canonical adresy a sitemap smerujú na finálnu doménu.
 
 ## Obsah ponechaný na neskoršie doplnenie
 

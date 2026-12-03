@@ -41,7 +41,7 @@ for filename, (title, description, label) in PAGES.items():
         'alternateName': ['Strength of Life', 'StrengthofLife – Miroslav Hájek'], 'url': ORIGIN,
         'description': 'Osobný a kondičný tréning s Miroslavom Hájekom v Rajci.',
         'image': ORIGIN + 'images/hero.avif', 'logo': ORIGIN + 'images/logo.svg',
-        'telephone': '+421910109147', 'email': 'miroslavhajek5@gmail.com',
+        'telephone': '+421910109147', 'email': 'hello@strengthoflife.sk',
         'address': {'@type': 'PostalAddress', 'streetAddress': 'Fullova 1', 'addressLocality': 'Rajec', 'postalCode': '015 01', 'addressCountry': 'SK'},
         'geo': {'@type': 'GeoCoordinates', 'latitude': 49.0812181, 'longitude': 18.6334106},
         'hasMap': MAP, 'areaServed': {'@type': 'City', 'name': 'Rajec'},

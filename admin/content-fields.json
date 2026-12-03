@@ -13,7 +13,7 @@
       {
         "key": "contact.email",
         "label": "Kontaktný e-mail na webe",
-        "default": "miroslavhajek5@gmail.com",
+        "default": "hello@strengthoflife.sk",
         "type": "email",
         "max": 254,
         "help": "Zmena tejto adresy nepresmeruje správy z formulárov. Tie naďalej chodia na miroslavhajek5@gmail.com."
