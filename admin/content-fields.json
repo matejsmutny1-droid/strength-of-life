@@ -97,7 +97,7 @@
       {
         "key": "seo.home.title",
         "label": "Názov záložky prehliadača",
-        "default": "Miroslav Hájek – StrengthofLife | Kondičný tréner Rajec",
+        "default": "Tréner Rajec – Miroslav Hájek | StrengthofLife",
         "type": "text",
         "max": 160,
         "group": "Vyhľadávanie a záložka"
@@ -105,7 +105,7 @@
       {
         "key": "seo.home.description",
         "label": "Vyhľadávanie – krátky popis stránky",
-        "default": "Miroslav Hájek, osobný a kondičný tréner v Rajci. StrengthofLife: individuálny silový tréning, športová príprava detí, bežecké plány a laktátové testovanie.",
+        "default": "Hľadáte trénera v Rajci? Miroslav Hájek zo StrengthofLife ponúka osobný a kondičný tréning, športovú prípravu detí, bežecké plány a laktátové testovanie.",
         "type": "textarea",
         "max": 300,
         "group": "Vyhľadávanie a záložka"
@@ -128,16 +128,16 @@
       },
       {
         "key": "home.h2.0",
-        "label": "Nadpis – Kondičný tréner v Rajci",
-        "default": "Kondičný tréner v Rajci",
+        "label": "Nadpis – Osobný a kondičný tréner v Rajci",
+        "default": "Osobný a kondičný tréner v Rajci",
         "type": "text",
         "max": 220,
         "group": "Úvod"
       },
       {
         "key": "home.p.1",
-        "label": "Text – Som Miroslav Hájek, osobný a kondičný tréner v Rajci. Pomôžem vám",
-        "default": "Som Miroslav Hájek, osobný a kondičný tréner v Rajci. Pomôžem vám zlepšiť silu, kondíciu a pohyb cez individuálny tréning.",
+        "label": "Text – Hľadáte trénera v Rajci? Som Miroslav Hájek. Osobný a kondičný tr",
+        "default": "Hľadáte trénera v Rajci? Som Miroslav Hájek. Osobný a kondičný tréning prispôsobím vašim cieľom - od správnej techniky po silu, vytrvalosť a lepší pohyb.",
         "type": "textarea",
         "max": 3000,
         "group": "Úvod"
@@ -240,19 +240,51 @@
       },
       {
         "key": "home.h2.2",
-        "label": "Nadpis – Osobný prístup. Tréning s jasným plánom.",
-        "default": "Osobný prístup. Tréning s jasným plánom.",
-        "type": "text",
+        "label": "Nadpis – Váš tréning. Váš názor.",
+        "default": "Váš tréning.\nVáš názor.",
+        "type": "textarea",
         "max": 220,
-        "group": "Osobný prístup"
+        "group": "Recenzie Google"
       },
       {
         "key": "home.p.7",
-        "label": "Text – Hľadáte osobného trénera v Rajci a okolí? Som Miroslav Hájek a tr",
-        "default": "Hľadáte osobného trénera v Rajci a okolí? Som Miroslav Hájek a tréning prispôsobím vašim cieľom, skúsenostiam a možnostiam. Venujem sa silovému tréningu, kondičnej príprave, bežeckým plánom a pohybovému rozvoju detí. Ozvite sa a spoločne vyberieme vhodnú službu.",
+        "label": "Text – Každý tréning má svoj príbeh. Podeľte sa o svoju skúsenosť s Miro",
+        "default": "Každý tréning má svoj príbeh. Podeľte sa o svoju skúsenosť s Mirom a pomôžte ďalším ľuďom vybrať si trénera v Rajci.",
         "type": "textarea",
         "max": 3000,
-        "group": "Osobný prístup"
+        "group": "Recenzie Google"
+      },
+      {
+        "key": "home.reviews.note",
+        "label": "Text – Ďakujeme za váš čas a úprimný názor.",
+        "default": "Ďakujeme za váš čas a úprimný názor.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Recenzie Google"
+      },
+      {
+        "key": "home.reviews.scan",
+        "label": "Text – Naskenujte. Ohodnoťte. Inšpirujte ďalších.",
+        "default": "Naskenujte. Ohodnoťte.\nInšpirujte ďalších.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Recenzie Google"
+      },
+      {
+        "key": "home.reviews.scan_note",
+        "label": "Text – Fotoaparát v mobile vás prenesie priamo na napísanie recenzie na ",
+        "default": "Fotoaparát v mobile vás prenesie priamo na napísanie recenzie na Google.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Recenzie Google"
+      },
+      {
+        "key": "home.p.11",
+        "label": "Text – Najviac 5 recenzií zoradených Googlom podľa relevantnosti. Všetky",
+        "default": "Najviac 5 recenzií zoradených Googlom podľa relevantnosti. Všetky hodnotenia nájdete na našom profile. Zdroj: Google Maps.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Recenzie Google"
       },
       {
         "key": "home.h2.3",
@@ -721,7 +753,7 @@
       {
         "key": "seo.contact_page.title",
         "label": "Názov záložky prehliadača",
-        "default": "Kontakt – Miroslav Hájek, kondičný tréner Rajec",
+        "default": "Tréner Rajec – kontakt | Miroslav Hájek",
         "type": "text",
         "max": 160,
         "group": "Vyhľadávanie a záložka"
@@ -759,7 +791,7 @@
       {
         "key": "seo.strength.title",
         "label": "Názov záložky prehliadača",
-        "default": "Osobný silový tréning Rajec | Miroslav Hájek",
+        "default": "Osobný tréner Rajec – silový tréning | Miroslav Hájek",
         "type": "text",
         "max": 160,
         "group": "Vyhľadávanie a záložka"

@@ -16,7 +16,7 @@ pages = {
     'laktatovy-test.html': ('lactate', 'Laktátový test'),
     'sportova-priprava-deti.html': ('kids', 'Športová príprava detí'),
 }
-sections = {'hero': 'Úvod', 'services': 'Služby', 'testimonials': 'Osobný prístup',
+sections = {'hero': 'Úvod', 'services': 'Služby', 'testimonials': 'Osobný prístup', 'reviews-section': 'Recenzie Google',
             'cta-section': 'Výzva na kontakt', 'about-hero': 'O mne – úvod',
             'about-story': 'Môj príbeh', 'philosophy': 'Filozofia', 'collab': 'Spolupráca',
             'service-detail': 'Detail služby', 'parent-feedback': 'Referencie rodičov',

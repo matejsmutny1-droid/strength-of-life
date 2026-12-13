@@ -8,11 +8,11 @@ ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = 'https://strengthoflife.sk/'
 MAP = 'https://www.google.com/maps?cid=' + str(int('317639a6cbc7cd71', 16))
 PAGES = {
-    'index.html': ('Miroslav Hájek – StrengthofLife | Kondičný tréner Rajec', 'Miroslav Hájek, osobný a kondičný tréner v Rajci. StrengthofLife: individuálny silový tréning, športová príprava detí, bežecké plány a laktátové testovanie.', 'Domov'),
+    'index.html': ('Tréner Rajec – Miroslav Hájek | StrengthofLife', 'Hľadáte trénera v Rajci? Miroslav Hájek zo StrengthofLife ponúka osobný a kondičný tréning, športovú prípravu detí, bežecké plány a laktátové testovanie.', 'Domov'),
     'about.html': ('Miroslav Hájek – tréner Rajec | StrengthofLife', 'Miroslav Hájek zo StrengthofLife je osobný a kondičný tréner v Rajci. Spoznajte jeho prístup k silovému tréningu, príprave detí a vytrvalostnému športu.', 'Miroslav Hájek'),
     'services.html': ('Osobný a kondičný tréning Rajec | Miroslav Hájek', 'Tréningové služby Miroslava Hájeka v Rajci: osobný silový tréning, športová príprava detí, bežecké plány, návrat k pohybu a laktátové testy.', 'Služby'),
-    'contact.html': ('Kontakt – Miroslav Hájek, kondičný tréner Rajec', 'Kontaktujte Miroslava Hájeka, kondičného a osobného trénera v Rajci. Dohodnite si tréning alebo konzultáciu. Telefón, e-mail a mapa tréningového centra.', 'Kontakt'),
-    'individualny-silovy-trening.html': ('Osobný silový tréning Rajec | Miroslav Hájek', 'Individuálny silový tréning v Rajci s Miroslavom Hájekom. Osobný tréner, správna technika, rozvoj sily a kondície podľa vašich cieľov.', 'Individuálny silový tréning'),
+    'contact.html': ('Tréner Rajec – kontakt | Miroslav Hájek', 'Kontaktujte Miroslava Hájeka, kondičného a osobného trénera v Rajci. Dohodnite si tréning alebo konzultáciu. Telefón, e-mail a mapa tréningového centra.', 'Kontakt'),
+    'individualny-silovy-trening.html': ('Osobný tréner Rajec – silový tréning | Miroslav Hájek', 'Individuálny silový tréning v Rajci s Miroslavom Hájekom. Osobný tréner, správna technika, rozvoj sily a kondície podľa vašich cieľov.', 'Individuálny silový tréning'),
     'sportova-priprava-deti.html': ('Športová príprava detí Rajec | Miroslav Hájek', 'Športová príprava detí v Rajci s Miroslavom Hájekom. Hravý rozvoj koordinácie, kondície a pohybových návykov pre deti od 5 do 15 rokov.', 'Športová príprava detí'),
     'bezecke-plany.html': ('Bežecký plán na mieru – tréner Rajec | Miroslav Hájek', 'Bežecké plány od Miroslava Hájeka, kondičného trénera z Rajca. Individuálna príprava na 5 km, 10 km, polmaratón a maratón podľa vašich možností.', 'Bežecké plány'),
     'laktatovy-test.html': ('Laktátový test Rajec – tréningové zóny | Miroslav Hájek', 'Laktátové testovanie v Rajci s Miroslavom Hájekom. Test laktátovej krivky a nastavenie tréningových zón pre beh a vytrvalostnú prípravu.', 'Laktátový test'),

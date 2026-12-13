@@ -6,7 +6,7 @@ Statický web pre Miroslava Hájeka. Nasadenie cez GitHub Pages z vetvy `main`, 
 - Produkčná doména: https://strengthoflife.sk/
 - Administrácia obsahu: https://strengthoflife.sk/admin/
 - Lokálny náhľad: `python3 -m http.server 8765 --bind 127.0.0.1`
-- Kontroly bez odoslania e-mailov: `node --test tests/forms.test.cjs tests/offers.test.cjs tests/content.test.cjs`
+- Kontroly bez odoslania e-mailov: `node --test tests/forms.test.cjs tests/offers.test.cjs tests/content.test.cjs tests/reviews.test.cjs`
 - Kontrola lokálnych odkazov a súborov: `python3 tests/check_site.py`
 
 ## Formuláre
@@ -44,7 +44,7 @@ Databázové overenie v `tests/offers-rls.sql` kontroluje neprístupnosť koncep
 
 ## Texty, kontakty a ceny
 
-V administrácii vyberte **Texty a kontakty** a konkrétnu stránku. K dispozícii je 180 jednoduchých polí vrátane nadpisov, odsekov, cien, textov tlačidiel, názvov tréningových skupín, názvov záložiek a spoločných kontaktov/menu. Uloženie zachová existujúci dizajn. Pri zmene telefónu sa upravia aj odkazy na volanie a WhatsApp, pri zmene Instagramu odkaz na profil. Názov tréningovej skupiny sa zmení aj v odosielanej prihláške.
+V administrácii vyberte **Texty a kontakty** a konkrétnu stránku. K dispozícii je 184 jednoduchých polí vrátane nadpisov, odsekov, cien, textov tlačidiel, názvov tréningových skupín, názvov záložiek a spoločných kontaktov/menu. Uloženie zachová existujúci dizajn. Pri zmene telefónu sa upravia aj odkazy na volanie a WhatsApp, pri zmene Instagramu odkaz na profil. Názov tréningovej skupiny sa zmení aj v odosielanej prihláške.
 
 E-mail zobrazený na webe je samostatný od príjemcu formulárov vo Formspree. Zmena verejného e-mailu nepresmeruje doručovanie formulárov; editor na to upozorňuje.
 
@@ -85,6 +85,12 @@ Kontrola 30. 11. 2026 po nasadení: Search Console potvrdila úvod aj `about.htm
 Starý Wix web a jeho verejné sitemap boli dostupné. Návrh mapovania starých adries je v `docs/old-domain-redirects.csv`; presmerovania na starej doméne **nie sú nasadené**. Ciele nejednoznačných portfolio stránok treba potvrdiť vo Wixe. Po získaní správy starej domény nastaviť trvalé presmerovania jednotlivých adries, overiť obe domény v Search Console, odoslať sitemap novej domény a podľa podmienok Googlu oznámiť zmenu adresy. Starú doménu ponechať zaregistrovanú a presmerovania udržiavať aspoň rok podľa [návodu na presun webu](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes).
 
 Pozíciu vo vyhľadávaní nemožno zaručiť. Ďalšie kroky pre miestne výsledky sú aktuálny a overený firemný profil, pravé recenzie od klientov a vlastné fotografie, podľa [odporúčaní Google pre miestne vyhľadávanie](https://support.google.com/business/answer/7091?hl=sk).
+
+Aktualizácia 13. 12. 2026: úvod má titulok „Tréner Rajec – Miroslav Hájek | StrengthofLife“, prirodzené zmienky trénera v Rajci v úvodnom texte a samostatné titulky kontaktu a individuálneho tréningu. Profil Google už odkazuje na novú `.sk` doménu. Na výslovný pokyn vlastníka bol starý Wix web odpublikovaný; Wix potvrdil „Site is unpublished“ a `https://strengthoflife.net` vracia HTTP 404. Doména ani účet neboli zmazané, predplatné sa neobnovovalo. Toto vypnutie **nevytvorilo presmerovania 301**; mapovanie v `docs/old-domain-redirects.csv` zostáva návrhom. Staré výsledky Google nezmiznú okamžite a prípadný prenos signálov zo starej domény ešte vyžaduje presmerovanie.
+
+## Recenzie a QR na recepciu
+
+Úvod obsahuje novú sekciu s priamym odkazom na pridanie Google recenzie a značkovým QR kódom. Hotové tlačové podklady A4/A5 sú v `output/pdf/`, samostatný QR v `output/images/`. Pri kontrole 13. 12. 2026 profil nemal verejné recenzie. Rozhranie pre reálne karty je pripravené, **automatické načítanie zatiaľ nie je aktivované**: vyžaduje serverový Google Places API kľúč, nastavenie kvóty/fakturácie a zverejnenie požadovaných informácií Google Maps Platform. Presný stav, aktivácia a regenerovanie tlače sú v [návode na recenzie](docs/google-reviews.md).
 
 ## Klientsky portál
 
