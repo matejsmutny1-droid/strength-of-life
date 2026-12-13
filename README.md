@@ -44,7 +44,7 @@ Databázové overenie v `tests/offers-rls.sql` kontroluje neprístupnosť koncep
 
 ## Texty, kontakty a ceny
 
-V administrácii vyberte **Texty a kontakty** a konkrétnu stránku. K dispozícii je 184 jednoduchých polí vrátane nadpisov, odsekov, cien, textov tlačidiel, názvov tréningových skupín, názvov záložiek a spoločných kontaktov/menu. Uloženie zachová existujúci dizajn. Pri zmene telefónu sa upravia aj odkazy na volanie a WhatsApp, pri zmene Instagramu odkaz na profil. Názov tréningovej skupiny sa zmení aj v odosielanej prihláške.
+V administrácii vyberte **Texty a kontakty** a konkrétnu stránku. K dispozícii je 178 jednoduchých polí vrátane nadpisov, odsekov, cien, textov tlačidiel, názvov tréningových skupín, názvov záložiek a spoločných kontaktov/menu. Uloženie zachová existujúci dizajn. Pri zmene telefónu sa upravia aj odkazy na volanie a WhatsApp, pri zmene Instagramu odkaz na profil. Názov tréningovej skupiny sa zmení aj v odosielanej prihláške.
 
 E-mail zobrazený na webe je samostatný od príjemcu formulárov vo Formspree. Zmena verejného e-mailu nepresmeruje doručovanie formulárov; editor na to upozorňuje.
 
@@ -90,7 +90,7 @@ Aktualizácia 13. 12. 2026: úvod má titulok „Tréner Rajec – Miroslav Háj
 
 ## Recenzie a QR na recepciu
 
-Úvod obsahuje novú sekciu s priamym odkazom na pridanie Google recenzie a značkovým QR kódom. Hotové tlačové podklady A4/A5 sú v `output/pdf/`, samostatný QR v `output/images/`. Pri kontrole 13. 12. 2026 profil nemal verejné recenzie. Rozhranie pre reálne karty je pripravené, **automatické načítanie zatiaľ nie je aktivované**: vyžaduje serverový Google Places API kľúč, nastavenie kvóty/fakturácie a zverejnenie požadovaných informácií Google Maps Platform. Presný stav, aktivácia a regenerovanie tlače sú v [návode na recenzie](docs/google-reviews.md).
+Na výslovný pokyn vlastníka bola sekcia recenzií s QR a výzvou 13. 12. 2026 odstránená z verejného úvodu. Návrh budúceho zobrazenia recenzií sa pripravuje iba lokálne mimo publikovaného repozitára. Hotové tlačové podklady A4/A5 sú v `output/pdf/`, samostatný QR v `output/images/`. Pri kontrole 13. 12. 2026 profil nemal verejné recenzie. Rozhranie pre reálne karty je pripravené, **automatické načítanie zatiaľ nie je aktivované**: vyžaduje serverový Google Places API kľúč, nastavenie kvóty/fakturácie a zverejnenie požadovaných informácií Google Maps Platform. Presný stav, aktivácia a regenerovanie tlače sú v [návode na recenzie](docs/google-reviews.md).
 
 ## Klientsky portál
 

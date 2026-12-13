@@ -239,54 +239,6 @@
         "group": "Služby"
       },
       {
-        "key": "home.h2.2",
-        "label": "Nadpis – Váš tréning. Váš názor.",
-        "default": "Váš tréning.\nVáš názor.",
-        "type": "textarea",
-        "max": 220,
-        "group": "Recenzie Google"
-      },
-      {
-        "key": "home.p.7",
-        "label": "Text – Každý tréning má svoj príbeh. Podeľte sa o svoju skúsenosť s Miro",
-        "default": "Každý tréning má svoj príbeh. Podeľte sa o svoju skúsenosť s Mirom a pomôžte ďalším ľuďom vybrať si trénera v Rajci.",
-        "type": "textarea",
-        "max": 3000,
-        "group": "Recenzie Google"
-      },
-      {
-        "key": "home.reviews.note",
-        "label": "Text – Ďakujeme za váš čas a úprimný názor.",
-        "default": "Ďakujeme za váš čas a úprimný názor.",
-        "type": "textarea",
-        "max": 3000,
-        "group": "Recenzie Google"
-      },
-      {
-        "key": "home.reviews.scan",
-        "label": "Text – Naskenujte. Ohodnoťte. Inšpirujte ďalších.",
-        "default": "Naskenujte. Ohodnoťte.\nInšpirujte ďalších.",
-        "type": "textarea",
-        "max": 3000,
-        "group": "Recenzie Google"
-      },
-      {
-        "key": "home.reviews.scan_note",
-        "label": "Text – Fotoaparát v mobile vás prenesie priamo na napísanie recenzie na ",
-        "default": "Fotoaparát v mobile vás prenesie priamo na napísanie recenzie na Google.",
-        "type": "textarea",
-        "max": 3000,
-        "group": "Recenzie Google"
-      },
-      {
-        "key": "home.p.11",
-        "label": "Text – Najviac 5 recenzií zoradených Googlom podľa relevantnosti. Všetky",
-        "default": "Najviac 5 recenzií zoradených Googlom podľa relevantnosti. Všetky hodnotenia nájdete na našom profile. Zdroj: Google Maps.",
-        "type": "textarea",
-        "max": 3000,
-        "group": "Recenzie Google"
-      },
-      {
         "key": "home.h2.3",
         "label": "Nadpis – Začnite ešte dnes",
         "default": "Začnite ešte dnes",

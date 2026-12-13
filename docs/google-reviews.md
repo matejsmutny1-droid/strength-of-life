@@ -2,7 +2,7 @@
 
 Overené 13. 12. 2026: profil **Strengthoflife**, Fullova 1, Rajec, otvára formulár na pridanie recenzie cez adresu v `data/google-reviews.json`. V čase kontroly profil zobrazoval „Žiadne recenzie“. Webový odkaz v profile už smeruje na `strengthoflife.sk`.
 
-Sekcia `/index.html#recenzie` používa existujúcu čierno-červenú identitu. Tlačidlo a QR fungujú okamžite. Hodnotenie, počet a citácie sa zobrazia iba po úspešnom načítaní skutočných údajov pre overený Place ID. Recenzie sa nefiltrujú podľa počtu hviezdičiek a nevkladajú sa do vlastného LocalBusiness aggregateRating. Texty úvodnej výzvy sa dajú meniť aj cez existujúcu administráciu.
+Na pokyn vlastníka bola verejná sekcia s QR a výzvou odstránená. Homepage teraz nezobrazuje žiadnu sekciu recenzií a nenačítava `js/reviews.js` ani `css/reviews.css`. Dizajn budúcich kariet sa ukazuje iba v lokálnom náhľade mimo publikovaného repozitára. Tlačové QR podklady pre recepciu zostávajú samostatné. Pripravený kód pre skutočné Google údaje sa nepoužíva na verejnej stránke.
 
 ## Stav automatického načítania
 
