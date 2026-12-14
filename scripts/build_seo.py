@@ -50,6 +50,7 @@ for filename, (title, description, label) in PAGES.items():
     person = {
         '@type': 'Person', '@id': ORIGIN + '#miroslav-hajek', 'name': 'Miroslav Hájek',
         'alternateName': 'Miroslav Hajek',
+        'sameAs': ['https://www.instagram.com/miroslav_hajek_tri/'],
         'description': 'Miroslav Hájek, osobný a kondičný tréner v Rajci, pôsobiaci pod značkou StrengthofLife.',
         'url': ORIGIN + 'about.html', 'image': ORIGIN + 'images/hero.avif',
         'jobTitle': 'Kondičný a osobný tréner', 'worksFor': {'@id': business['@id']},

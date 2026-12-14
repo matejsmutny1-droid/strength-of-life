@@ -26,6 +26,13 @@
         "max": 30
       },
       {
+        "key": "contact.personal_instagram",
+        "label": "Osobný Instagram Miroslava Hájeka – používateľské meno",
+        "default": "miroslav_hajek_tri",
+        "type": "instagram",
+        "max": 30
+      },
+      {
         "key": "contact.address",
         "label": "Adresa tréningov",
         "default": "Fullova 1\nRajec, Slovensko",

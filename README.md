@@ -44,9 +44,11 @@ Databázové overenie v `tests/offers-rls.sql` kontroluje neprístupnosť koncep
 
 ## Texty, kontakty a ceny
 
-V administrácii vyberte **Texty a kontakty** a konkrétnu stránku. K dispozícii je 312 jednoduchých polí vrátane nadpisov, odsekov, cien, textov tlačidiel, názvov tréningových skupín, názvov záložiek a spoločných kontaktov/menu. Uloženie zachová existujúci dizajn. Pri zmene telefónu sa upravia aj odkazy na volanie a WhatsApp, pri zmene Instagramu odkaz na profil. Názov tréningovej skupiny sa zmení aj v odosielanej prihláške.
+V administrácii vyberte **Texty a kontakty** a konkrétnu stránku. K dispozícii je 313 jednoduchých polí vrátane nadpisov, odsekov, cien, textov tlačidiel, názvov tréningových skupín, názvov záložiek a spoločných kontaktov/menu. Uloženie zachová existujúci dizajn. Pri zmene telefónu sa upravia aj odkazy na volanie a WhatsApp, pri zmene Instagramu odkaz na profil. Názov tréningovej skupiny sa zmení aj v odosielanej prihláške.
 
 E-mail zobrazený na webe je samostatný od príjemcu formulárov vo Formspree. Zmena verejného e-mailu nepresmeruje doručovanie formulárov; editor na to upozorňuje.
+
+Osobný Instagram Miroslava Hájeka `@miroslav_hajek_tri` je od 14. 12. 2026 uvedený popri firemnom profile na kontaktnej stránke a v spoločnej pätičke. V administrácii sa upravuje samostatným poľom Osobný Instagram; jeho odkaz sa nepremení na firemný pri úprave kontaktov. V SEO je osobný profil prepojený s osobou trénera.
 
 Texty sa ukladajú cez migráciu `003_site_content.sql`; oprávnenia a atómové uloženie vynucuje databáza. Súbežne zmenené hodnoty neprepíše staršia otvorená verzia editora. Tlačidlo Obnoviť pôvodné texty odstráni iba úpravy vybranej stránky. Pri nedostupnej databáze verejný web stále zobrazí pôvodný statický obsah.
 

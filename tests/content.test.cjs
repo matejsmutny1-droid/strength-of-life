@@ -42,19 +42,23 @@ test('structured data follows edited contacts and removes stale map coordinates'
     const script = { textContent: JSON.stringify({ '@graph': [
         { '@id': 'https://strengthoflife.sk/#business', telephone: 'old', email: 'old', geo: { latitude: 49 }, hasMap: 'old map' },
         { '@id': 'https://strengthoflife.sk/about.html#webpage', name: 'old', description: 'old' },
+        { '@id': 'https://strengthoflife.sk/#miroslav-hajek', sameAs: ['old personal'] },
     ] }) };
     await withDocument({ '#site-structured-data': [script], 'meta[name="description"]': [{ content: 'Nový popis' }] }, ({ syncStructuredData }) => {
         syncStructuredData(new Map([
             ['contact.phone', '+421 900 123 456'], ['contact.email', 'trener@example.com'],
             ['contact.instagram', '@strength_of_life_'], ['contact.address', 'Nová 2\n010 01 Žilina, Slovensko'],
+            ['contact.personal_instagram', '@miroslav_hajek_tri'],
         ]));
-        const [business, page] = JSON.parse(script.textContent)['@graph'];
+        const [business, page, person] = JSON.parse(script.textContent)['@graph'];
         assert.equal(business.telephone, '+421900123456');
         assert.equal(business.email, 'trener@example.com');
         assert.equal(business.address.addressLocality, 'Žilina');
         assert.equal(business.address.postalCode, '010 01');
         assert.equal(business.geo, undefined);
         assert.equal(business.hasMap, undefined);
+        assert.deepEqual(business.sameAs, ['https://www.instagram.com/strength_of_life_/']);
+        assert.deepEqual(person.sameAs, ['https://www.instagram.com/miroslav_hajek_tri/']);
         assert.equal(page.name, 'Upravená stránka');
         assert.equal(page.description, 'Nový popis');
     });
@@ -75,9 +79,10 @@ test('contact edits also update telephone, WhatsApp, e-mail and Instagram links'
     const phone = node('A');
     const callButton = node('A'); callButton.classList.contains = () => true; callButton.textContent = 'Zavolať';
     const email = node('A'); const instagram = node('A'); const whatsapp = node('A');
+    const personal = node('A'); personal.dataset.instagram = 'personal'; personal.href = 'https://www.instagram.com/miroslav_hajek_tri/';
     await withDocument({
         'a[href^="tel:"]': [phone, callButton], 'a[href^="https://wa.me/"]': [whatsapp],
-        'a[href^="mailto:"]': [email], 'a[href^="https://www.instagram.com/"]': [instagram],
+        'a[href^="mailto:"]': [email], 'a[href^="https://www.instagram.com/"]': [instagram, personal],
     }, ({ applyContent }) => {
         applyContent([
             { key: 'contact.phone', value: '+421 900 123 456' },
@@ -90,6 +95,10 @@ test('contact edits also update telephone, WhatsApp, e-mail and Instagram links'
         assert.equal(email.textContent, 'trener@example.com');
         assert.equal(callButton.textContent, 'Zavolať');
         assert.equal(instagram.href, 'https://www.instagram.com/strength_of_life_/');
+        assert.equal(personal.href, 'https://www.instagram.com/miroslav_hajek_tri/');
+        applyContent([{ key: 'contact.personal_instagram', value: 'miroslav_hajek_tri' }]);
+        assert.equal(instagram.href, 'https://www.instagram.com/strength_of_life_/');
+        assert.equal(personal.textContent, 'Osobný IG: @miroslav_hajek_tri');
     });
 });
 

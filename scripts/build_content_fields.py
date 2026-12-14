@@ -74,6 +74,7 @@ schema = [{'id': 'global', 'label': 'Spoločné kontakty a menu', 'fields': [
     {'key': 'contact.email', 'label': 'Kontaktný e-mail na webe', 'default': 'hello@strengthoflife.sk', 'type': 'email', 'max': 254,
      'help': 'Zmena tejto adresy nepresmeruje správy z formulárov. Tie naďalej chodia na miroslavhajek5@gmail.com.'},
     {'key': 'contact.instagram', 'label': 'Instagram – používateľské meno', 'default': 'strength_of_life_', 'type': 'instagram', 'max': 30},
+    {'key': 'contact.personal_instagram', 'label': 'Osobný Instagram Miroslava Hájeka – používateľské meno', 'default': 'miroslav_hajek_tri', 'type': 'instagram', 'max': 30},
     {'key': 'contact.address', 'label': 'Adresa tréningov', 'default': 'Fullova 1\nRajec, Slovensko', 'type': 'textarea', 'max': 500},
 ]}]
 nav = {'index.html': ('home', 'DOMOV'), 'about.html': ('about', 'O MNE'), 'services.html': ('services', 'SLUŽBY'),

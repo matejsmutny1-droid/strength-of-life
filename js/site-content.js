@@ -29,15 +29,15 @@ function applyContacts(values) {
             (link.querySelector('.info-card-text p') || link).textContent = email;
         });
     }
-    const instagram = values.get('contact.instagram')?.replace(/^@/, '');
-    if (instagram && /^[A-Za-z0-9._]{1,30}$/.test(instagram)) {
-        document.querySelectorAll('a[href^="https://www.instagram.com/"]').forEach((link) => {
-            link.href = `https://www.instagram.com/${instagram}/`;
-            const card = link.querySelector('.info-card-text p');
-            if (card) card.textContent = '@' + instagram;
-            else link.textContent = 'IG: @' + instagram;
-        });
-    }
+    document.querySelectorAll('a[href^="https://www.instagram.com/"]').forEach((link) => {
+        const personal = link.dataset.instagram === 'personal';
+        const instagram = values.get(personal ? 'contact.personal_instagram' : 'contact.instagram')?.replace(/^@/, '');
+        if (!instagram || !/^[A-Za-z0-9._]{1,30}$/.test(instagram)) return;
+        link.href = `https://www.instagram.com/${instagram}/`;
+        const card = link.querySelector('.info-card-text p');
+        if (card) card.textContent = '@' + instagram;
+        else link.textContent = `${personal ? 'Osobný IG' : 'IG'}: @${instagram}`;
+    });
     const address = values.get('contact.address');
     if (address) {
         document.querySelectorAll('[data-contact-address], .footer-contact > p').forEach((target) => replaceText(target, address));
@@ -58,6 +58,10 @@ export function syncStructuredData(values) {
             if (node['@id']?.endsWith('#webpage')) {
                 node.name = document.title;
                 node.description = document.querySelector('meta[name="description"]')?.content || node.description;
+            }
+            if (node['@id']?.endsWith('#miroslav-hajek')) {
+                const personal = values.get('contact.personal_instagram')?.replace(/^@/, '');
+                if (personal && /^[A-Za-z0-9._]{1,30}$/.test(personal)) node.sameAs = [`https://www.instagram.com/${personal}/`];
             }
             if (!node['@id']?.endsWith('#business')) continue;
             const phone = values.get('contact.phone');
