@@ -6,7 +6,7 @@ Statický web pre Miroslava Hájeka. Nasadenie cez GitHub Pages z vetvy `main`, 
 - Produkčná doména: https://strengthoflife.sk/
 - Administrácia obsahu: https://strengthoflife.sk/admin/
 - Lokálny náhľad: `python3 -m http.server 8765 --bind 127.0.0.1`
-- Kontroly bez odoslania e-mailov: `node --test tests/forms.test.cjs tests/offers.test.cjs tests/content.test.cjs tests/reviews.test.cjs`
+- Kontroly bez odoslania e-mailov: `node --test tests/forms.test.cjs tests/offers.test.cjs tests/content.test.cjs tests/reviews.test.cjs tests/reviews-manual.test.cjs`
 - Kontrola lokálnych odkazov a súborov: `python3 tests/check_site.py`
 
 ## Formuláre
@@ -44,7 +44,7 @@ Databázové overenie v `tests/offers-rls.sql` kontroluje neprístupnosť koncep
 
 ## Texty, kontakty a ceny
 
-V administrácii vyberte **Texty a kontakty** a konkrétnu stránku. K dispozícii je 178 jednoduchých polí vrátane nadpisov, odsekov, cien, textov tlačidiel, názvov tréningových skupín, názvov záložiek a spoločných kontaktov/menu. Uloženie zachová existujúci dizajn. Pri zmene telefónu sa upravia aj odkazy na volanie a WhatsApp, pri zmene Instagramu odkaz na profil. Názov tréningovej skupiny sa zmení aj v odosielanej prihláške.
+V administrácii vyberte **Texty a kontakty** a konkrétnu stránku. K dispozícii je 312 jednoduchých polí vrátane nadpisov, odsekov, cien, textov tlačidiel, názvov tréningových skupín, názvov záložiek a spoločných kontaktov/menu. Uloženie zachová existujúci dizajn. Pri zmene telefónu sa upravia aj odkazy na volanie a WhatsApp, pri zmene Instagramu odkaz na profil. Názov tréningovej skupiny sa zmení aj v odosielanej prihláške.
 
 E-mail zobrazený na webe je samostatný od príjemcu formulárov vo Formspree. Zmena verejného e-mailu nepresmeruje doručovanie formulárov; editor na to upozorňuje.
 
@@ -90,7 +90,9 @@ Aktualizácia 13. 12. 2026: úvod má titulok „Tréner Rajec – Miroslav Háj
 
 ## Recenzie a QR na recepciu
 
-Na výslovný pokyn vlastníka bola sekcia recenzií s QR a výzvou 13. 12. 2026 odstránená z verejného úvodu. Návrh budúceho zobrazenia recenzií sa pripravuje iba lokálne mimo publikovaného repozitára. Hotové tlačové podklady A4/A5 sú v `output/pdf/`, samostatný QR v `output/images/`. Pri kontrole 13. 12. 2026 profil nemal verejné recenzie. Rozhranie pre reálne karty je pripravené, **automatické načítanie zatiaľ nie je aktivované**: vyžaduje serverový Google Places API kľúč, nastavenie kvóty/fakturácie a zverejnenie požadovaných informácií Google Maps Platform. Presný stav, aktivácia a regenerovanie tlače sú v [návode na recenzie](docs/google-reviews.md).
+Od 14. 12. 2026 je na úvode výber skutočných recenzií spravovaný ručne bez plateného API. Počiatočné tri krátke úryvky sú overené na profile firmy; celkové hodnotenie pri kontrole bolo 5,0 zo 6 hodnotení. Pridávanie, úprava, poradie a skrývanie sú v administrácii v záložke **Recenzie**. Celkové hodnotenie a dátum sa aktualizujú osobitne podľa Googlu. Nové recenzie sa z Google neprenášajú automaticky. QR na homepage nie je; tlačové podklady pre recepciu zostávajú samostatné. Bezplatná automatika cez Business Profile API vyžaduje schválenie Googlom a prístup správcu firmy. Podrobnosti sú v [návode na recenzie](docs/google-reviews.md).
+
+Podstránky piatich služieb boli rozšírené o vysvetlenie prínosu, priebeh spolupráce a praktické otázky. Laktátové testovanie má podrobný postup, vysvetlenie zón, senzorov a rozdielu oproti priamemu meraniu VO₂max. Nové texty a otázky možno upravovať cez existujúcu správu obsahu; ceny a termíny sa nemenili. Fyziologické vysvetlenie vychádza z [UC Davis Sports Medicine](https://health.ucdavis.edu/sports-medicine/resources/lactate) a [odborného prehľadu metabolizmu laktátu](https://pubmed.ncbi.nlm.nih.gov/32113910/); parametre Moxy, CORE a hDrop z dokumentácie výrobcov.
 
 ## Klientsky portál
 

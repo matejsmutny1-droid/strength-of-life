@@ -1,4 +1,5 @@
 import { SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY } from '../klientsky-portal/supabase-config.js';
+import { manualReviewSnapshot } from './reviews-data.js?v=20261214-1';
 
 export function googleURL(value) {
     try {
@@ -52,6 +53,8 @@ export function renderReviews(snapshot, config) {
     const note = document.getElementById('reviews-list-note');
     if (!list || !summary || !note) return;
     list.replaceChildren(); summary.replaceChildren();
+    const section = document.getElementById('recenzie');
+    if (section) section.hidden = snapshot.reviews.length === 0;
     if (snapshot.rating && snapshot.count) {
         summary.append(element('strong', '', new Intl.NumberFormat('sk-SK', { maximumFractionDigits: 1, minimumFractionDigits: 1 }).format(snapshot.rating)),
             externalLink(config.mapsUrl, '', `${snapshot.count} ${snapshot.count === 1 ? 'hodnotenie' : snapshot.count < 5 ? 'hodnotenia' : 'hodnotení'}`));
@@ -59,8 +62,13 @@ export function renderReviews(snapshot, config) {
         attribution.setAttribute('translate', 'no'); summary.append(attribution);
     }
     summary.hidden = !snapshot.rating;
-    for (const review of snapshot.reviews) {
+    for (const [index, review] of snapshot.reviews.entries()) {
         const card = element('article', 'review-card');
+        if (index === 0) card.classList.add('review-card-featured');
+        const top = element('div', 'review-card-top');
+        const quote = element('span', 'review-quote', '“'); quote.setAttribute('aria-hidden', 'true');
+        const stars = element('span', 'reviews-stars', '★'.repeat(review.rating) + '☆'.repeat(5 - review.rating));
+        stars.setAttribute('aria-label', `${review.rating} z 5 hviezdičiek`); top.append(quote, stars); card.append(top);
         const header = element('div', 'review-card-header');
         if (review.avatar) {
             const image = element('img', 'review-avatar'); image.src = review.avatar; image.alt = review.name;
@@ -73,10 +81,8 @@ export function renderReviews(snapshot, config) {
         const author = element('div');
         author.append(review.authorURL ? externalLink(review.authorURL, 'review-author', review.name) : element('span', 'review-author', review.name));
         if (review.date) author.append(element('span', 'review-date', review.date));
-        header.append(author); card.append(header);
-        const stars = element('span', 'reviews-stars', '★'.repeat(review.rating) + '☆'.repeat(5 - review.rating));
-        stars.setAttribute('aria-label', `${review.rating} z 5 hviezdičiek`); card.append(stars);
-        const body = element(review.text ? 'blockquote' : 'p', 'review-body', review.text || 'Hodnotenie bez textového komentára.');
+        header.append(author);
+        const body = element(review.text ? 'blockquote' : 'p', 'review-body', review.text ? `${review.excerpt ? '…' : ''}${review.text}${review.excerpt ? '…' : ''}` : 'Hodnotenie bez textového komentára.');
         card.append(body);
         if (review.text.length > 260) {
             body.classList.add('is-collapsed');
@@ -89,14 +95,20 @@ export function renderReviews(snapshot, config) {
             });
             card.append(expand);
         }
-        card.append(externalLink(review.source, 'review-original', 'Pôvodná recenzia na Google Maps ↗'));
+        if (review.excerpt) card.append(element('p', 'review-excerpt-note', 'Úryvok recenzie'));
+        header.append(externalLink(review.source, 'review-original', 'Google Maps ↗')); card.append(header);
         list.append(card);
     }
     list.hidden = snapshot.reviews.length === 0;
     note.hidden = snapshot.reviews.length === 0;
+    if (snapshot.checkedAt && config.mode === 'manual') {
+        const date = new Intl.DateTimeFormat('sk-SK', { dateStyle: 'medium', timeZone: 'UTC' }).format(new Date(snapshot.checkedAt));
+        note.textContent = `Vybrané recenzie z Google Maps. Skrátené texty sú označené ako úryvky; celé hodnotenia nájdete na profile. Stav celkového hodnotenia k ${date}.`;
+    }
+    if (section && snapshot.reviews.length && typeof location !== 'undefined' && location.hash === '#recenzie') section.scrollIntoView({ block: 'start' });
 }
 
-async function initialize() {
+export async function initializeReviews() {
     if (!document.getElementById('reviews-list')) return;
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), 9000);
@@ -104,6 +116,20 @@ async function initialize() {
         const response = await fetch(new URL('../data/google-reviews.json', import.meta.url), { cache: 'no-store', signal: controller.signal });
         if (!response.ok) return;
         const config = await response.json();
+        if (config.mode === 'manual') {
+            const seedResponse = await fetch(new URL('../data/reviews-manual.json', import.meta.url), { cache: 'no-store', signal: controller.signal });
+            if (!seedResponse.ok) return;
+            const seed = await seedResponse.json();
+            let rows = [];
+            try {
+                const url = new URL(`${SUPABASE_URL}/rest/v1/site_content`);
+                url.searchParams.set('select', 'key,value'); url.searchParams.set('key', 'like.reviews.%');
+                const stored = await fetch(url, { headers: { apikey: SUPABASE_PUBLISHABLE_KEY }, cache: 'no-store', signal: controller.signal });
+                if (stored.ok) rows = await stored.json();
+            } catch { /* The verified initial selection remains available during an outage. */ }
+            renderReviews(manualReviewSnapshot(seed, rows), config);
+            return;
+        }
         // Enabling the data connection is an explicit deployment step after
         // credentials, quota, Google attribution and public terms are configured.
         if (!config.endpoint) return;
@@ -113,8 +139,8 @@ async function initialize() {
         if (!result.ok) return;
         renderReviews(normalizeReviews(await result.json(), config.placeId), config);
     } catch {
-        // The review link and printable QR stay usable if Google is unavailable.
+        // Keep the entire section hidden when no valid source can be displayed.
     } finally { clearTimeout(timer); }
 }
 
-if (typeof document !== 'undefined') initialize();
+if (typeof document !== 'undefined') initializeReviews();

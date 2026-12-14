@@ -1,0 +1,8 @@
+{
+  "summary": { "rating": 5, "count": 6, "checkedAt": "2026-12-14" },
+  "reviews": [
+    { "key": "reviews.item.vladimir-bucha", "value": { "author": "Vladimír Bucha", "rating": 5, "text": "Na jeho tréningoch oceňujem najmä to, že sú premyslené", "date": "", "source": "https://www.google.com/maps?cid=3564099543656549745", "excerpt": true, "published": true, "order": 10 } },
+    { "key": "reviews.item.patrik-klimek", "value": { "author": "Patrik Klimek", "rating": 5, "text": "Oceňujem najmä jeho profesionálny, ale zároveň ľudský prístup", "date": "", "source": "https://www.google.com/maps?cid=3564099543656549745", "excerpt": true, "published": true, "order": 20 } },
+    { "key": "reviews.item.dani-aug", "value": { "author": "dani aug", "rating": 5, "text": "Tréningy prebiehajú v príjemnej atmosfére", "date": "", "source": "https://www.google.com/maps?cid=3564099543656549745", "excerpt": true, "published": true, "order": 30 } }
+  ]
+}

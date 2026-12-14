@@ -16,7 +16,7 @@ pages = {
     'laktatovy-test.html': ('lactate', 'Laktátový test'),
     'sportova-priprava-deti.html': ('kids', 'Športová príprava detí'),
 }
-sections = {'hero': 'Úvod', 'services': 'Služby', 'testimonials': 'Osobný prístup', 'reviews-section': 'Recenzie Google',
+sections = {'hero': 'Úvod', 'services': 'Služby', 'testimonials': 'Osobný prístup', 'reviews-section': 'Recenzie Google', 'service-guide': 'Vysvetlenie služby',
             'cta-section': 'Výzva na kontakt', 'about-hero': 'O mne – úvod',
             'about-story': 'Môj príbeh', 'philosophy': 'Filozofia', 'collab': 'Spolupráca',
             'service-detail': 'Detail služby', 'parent-feedback': 'Referencie rodičov',
@@ -117,7 +117,7 @@ for filename in [*pages, 'ochrana-osobnych-udajov.html', 'podujatie.html']:
             key = f'seo.{page_id}.title'
             field = {'key': key, 'label': 'Názov záložky prehliadača', 'default': value, 'type': 'text', 'max': 160, 'group': 'Vyhľadávanie a záložka'}
         elif page_id and not ancestor_tags.intersection({'nav', 'header', 'footer', 'form', 'script', 'style'}):
-            allowed = tag in ('h1', 'h2', 'h3', 'p', 'cite', 'strong')
+            allowed = tag in ('h1', 'h2', 'h3', 'p', 'cite', 'strong', 'summary')
             allowed = allowed or (tag == 'a' and bool(set(classes).intersection({'hero-button', 'cta-button', 'cta-primary', 'cta-secondary', 'btn-reserve', 'gallery-btn'})))
             skip = bool(set(parent_classes + classes).intersection({'info-card-item', 'map-section', 'form-container-card', 'form-status', 'form-privacy', 'service-action'}))
             if allowed and not skip and len(value) >= 3 and not re.search(r'<(?!br\b)[^>]+>', inner, re.I):
@@ -126,7 +126,7 @@ for filename in [*pages, 'ochrana-osobnych-udajov.html', 'podujatie.html']:
                 key = attrs.get('data-content-key') or f'{page_id}.{tag}.{count}'
                 section = next((p for p in reversed(parents) if p['tag'] in ('section', 'main')), None)
                 group = next((sections[c] for c in section['attrs'].get('class', '').split() if c in sections), 'Texty stránky') if section else 'Texty stránky'
-                names = {'h1': 'Hlavný nadpis', 'h2': 'Nadpis', 'h3': 'Podnadpis', 'p': 'Text', 'cite': 'Podpis referencie', 'strong': 'Zvýraznený text', 'a': 'Text tlačidla'}
+                names = {'h1': 'Hlavný nadpis', 'h2': 'Nadpis', 'h3': 'Podnadpis', 'p': 'Text', 'cite': 'Podpis referencie', 'strong': 'Zvýraznený text', 'a': 'Text tlačidla', 'summary': 'Otázka'}
                 name = 'Cena' if 'price-tag' in parent_classes and tag == 'strong' else names[tag]
                 field = {'key': key, 'label': name + ' – ' + value.replace('\n', ' ')[:65], 'default': value,
                          'type': 'textarea' if tag == 'p' or '\n' in value else 'text', 'max': 3000 if tag == 'p' else 220, 'group': group}

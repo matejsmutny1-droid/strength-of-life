@@ -239,6 +239,14 @@
         "group": "Služby"
       },
       {
+        "key": "home.reviews.intro",
+        "label": "Text – Skúsenosti ľudí, ktorí trénujú s Mirom. Ich slová, ich progres a ",
+        "default": "Skúsenosti ľudí, ktorí trénujú s Mirom. Ich slová, ich progres a ich pohľad na tréning.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Recenzie Google"
+      },
+      {
         "key": "home.h2.3",
         "label": "Nadpis – Začnite ešte dnes",
         "default": "Začnite ešte dnes",
@@ -851,6 +859,206 @@
         "type": "text",
         "max": 220,
         "group": "Detail služby"
+      },
+      {
+        "key": "strength.guide.title",
+        "label": "Nadpis – Sila, ktorú využijete aj mimo tréningu.",
+        "default": "Sila, ktorú využijete aj mimo tréningu.",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "strength.guide.lead",
+        "label": "Text – Individuálny silový tréning je vedená spolupráca s jasným cieľom.",
+        "default": "Individuálny silový tréning je vedená spolupráca s jasným cieľom. Začíname vašimi skúsenosťami, pohybovými možnosťami a tým, čo chcete zlepšiť. Miro vyberá cviky, vysvetľuje techniku a prispôsobuje záťaž tak, aby mal tréning nadväznosť a dal sa dlhodobo zvládať.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "strength.guide.benefit.0.title",
+        "label": "Podnadpis – Pevné základy",
+        "default": "Pevné základy",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "strength.guide.benefit.0.text",
+        "label": "Text – Naučíte sa pracovať so základnými pohybmi, ako sú drep, predklon,",
+        "default": "Naučíte sa pracovať so základnými pohybmi, ako sú drep, predklon, tlak a ťah. Ich podobu a náročnosť prispôsobíme tomu, čo aktuálne zvládate. Správne nastavenie cviku má prednosť pred pridávaním váhy.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "strength.guide.benefit.1.title",
+        "label": "Podnadpis – Postupný progres",
+        "default": "Postupný progres",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "strength.guide.benefit.1.text",
+        "label": "Text – Tréning smeruje k vášmu cieľu: väčšej sile, lepšej kondícii alebo",
+        "default": "Tréning smeruje k vášmu cieľu: väčšej sile, lepšej kondícii alebo podpore športového výkonu. Náročnosť meníme postupne podľa zvládnutej techniky, regenerácie a reakcie na predchádzajúce tréningy.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "strength.guide.benefit.2.title",
+        "label": "Podnadpis – Priestor pre vaše otázky",
+        "default": "Priestor pre vaše otázky",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "strength.guide.benefit.2.text",
+        "label": "Text – Počas individuálneho tréningu máte trénera pri sebe. Dostanete sp",
+        "default": "Počas individuálneho tréningu máte trénera pri sebe. Dostanete spätnú väzbu, vysvetlenie cvikov a úpravy podľa aktuálneho dňa. To ocenia začiatočníci aj ľudia, ktorí sa chcú po dlhšej prestávke vrátiť k pravidelnému pohybu.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "strength.guide.process",
+        "label": "Nadpis – Ako prebieha spolupráca",
+        "default": "Ako prebieha spolupráca",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "strength.guide.step.0.title",
+        "label": "Podnadpis – Dohodneme cieľ",
+        "default": "Dohodneme cieľ",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "strength.guide.step.0.text",
+        "label": "Text – Prejdeme si očakávania, doterajšie skúsenosti a časové možnosti. ",
+        "default": "Prejdeme si očakávania, doterajšie skúsenosti a časové možnosti. Upozornite nás aj na obmedzenia, ktoré ovplyvňujú pohyb.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "strength.guide.step.1.title",
+        "label": "Podnadpis – Pozrieme sa na východiskový stav",
+        "default": "Pozrieme sa na východiskový stav",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "strength.guide.step.1.text",
+        "label": "Text – V jednoduchých pohybových úlohách zistíme, z čoho môžeme vychádza",
+        "default": "V jednoduchých pohybových úlohách zistíme, z čoho môžeme vychádzať. Nejde o súťaž ani o potrebu ukázať maximálny výkon.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "strength.guide.step.2.title",
+        "label": "Podnadpis – Trénujeme pod vedením",
+        "default": "Trénujeme pod vedením",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "strength.guide.step.2.text",
+        "label": "Text – Po rozohriatí nasledujú vybrané cviky. Miro sleduje prevedenie, n",
+        "default": "Po rozohriatí nasledujú vybrané cviky. Miro sleduje prevedenie, nastavuje primeranú záťaž a vysvetľuje, na čo sa pri pohybe sústrediť.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "strength.guide.step.3.title",
+        "label": "Podnadpis – Vyhodnotíme ďalší krok",
+        "default": "Vyhodnotíme ďalší krok",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "strength.guide.step.3.text",
+        "label": "Text – Sledujeme, čo zvládate lepšie a kde treba zostať pri základoch. P",
+        "default": "Sledujeme, čo zvládate lepšie a kde treba zostať pri základoch. Podľa toho sa mení nadväzujúci tréning a dohodne vhodná pravidelnosť.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "strength.guide.faq.title",
+        "label": "Nadpis – Čo sa nás najčastejšie pýtate",
+        "default": "Čo sa nás najčastejšie pýtate",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "strength.guide.faq.0.question",
+        "label": "Otázka – Musím mať skúsenosti s posilňovňou?",
+        "default": "Musím mať skúsenosti s posilňovňou?",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "strength.guide.faq.0.answer",
+        "label": "Text – Nie. Začiatočníkom vysvetlíme jednotlivé cviky a začneme primeran",
+        "default": "Nie. Začiatočníkom vysvetlíme jednotlivé cviky a začneme primerane ich skúsenostiam. Pokročilým prispôsobíme tréning podľa konkrétneho cieľa a doterajšej prípravy.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "strength.guide.faq.1.question",
+        "label": "Otázka – Pomôže tréning aj pri chudnutí?",
+        "default": "Pomôže tréning aj pri chudnutí?",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "strength.guide.faq.1.answer",
+        "label": "Text – Silový tréning môže byť súčasťou práce na telesnej kompozícii. Vý",
+        "default": "Silový tréning môže byť súčasťou práce na telesnej kompozícii. Výsledok závisí aj od stravovania, celkovej aktivity, spánku a pravidelnosti. Samotná jedna tréningová hodina nenahrádza dlhodobý režim.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "strength.guide.faq.2.question",
+        "label": "Otázka – Ako často mám chodiť?",
+        "default": "Ako často mám chodiť?",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "strength.guide.faq.2.answer",
+        "label": "Text – Frekvenciu dohodneme podľa cieľa, času a možností regenerácie. Po",
+        "default": "Frekvenciu dohodneme podľa cieľa, času a možností regenerácie. Podstatné je zvoliť režim, ktorý viete pravidelne dodržiavať, a postupne na ňom stavať.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "strength.guide.booking",
+        "label": "Text – Máte konkrétny cieľ alebo otázku? Napíšte Mirovi a spoločne vyber",
+        "default": "Máte konkrétny cieľ alebo otázku? Napíšte Mirovi a spoločne vyberieme vhodný postup.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
       }
     ]
   },
@@ -969,6 +1177,206 @@
         "type": "text",
         "max": 220,
         "group": "Detail služby"
+      },
+      {
+        "key": "rehab.guide.title",
+        "label": "Nadpis – Postupný návrat k pravidelnému pohybu.",
+        "default": "Postupný návrat k pravidelnému pohybu.",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "rehab.guide.lead",
+        "label": "Text – Po prestávke alebo zranení býva najťažšie nájsť primeraný začiato",
+        "default": "Po prestávke alebo zranení býva najťažšie nájsť primeraný začiatok. V tréningu sa sústredíme na obnovu pohybových návykov, sily a istoty pri bežných aj športových činnostiach. Vychádzame z vašich aktuálnych možností a pri zdravotných ťažkostiach nadväzujeme na odporúčania lekára alebo fyzioterapeuta.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "rehab.guide.benefit.0.title",
+        "label": "Podnadpis – Zvládnuteľný začiatok",
+        "default": "Zvládnuteľný začiatok",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "rehab.guide.benefit.0.text",
+        "label": "Text – Vyberáme pohyby a rozsah, s ktorými môžete aktuálne pracovať. Dôl",
+        "default": "Vyberáme pohyby a rozsah, s ktorými môžete aktuálne pracovať. Dôležité je porozumieť prevedeniu a postupne vytvárať pravidelný režim.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "rehab.guide.benefit.1.title",
+        "label": "Podnadpis – Sila a stabilita",
+        "default": "Sila a stabilita",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "rehab.guide.benefit.1.text",
+        "label": "Text – Podľa potrieb sa venujeme kontrole pohybu, rovnováhe, mobilite a ",
+        "default": "Podľa potrieb sa venujeme kontrole pohybu, rovnováhe, mobilite a postupnému posilňovaniu. Cviky aj ich náročnosť sa priebežne prispôsobujú vašej reakcii.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "rehab.guide.benefit.2.title",
+        "label": "Podnadpis – Návrat k tomu, čo potrebujete",
+        "default": "Návrat k tomu, čo potrebujete",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "rehab.guide.benefit.2.text",
+        "label": "Text – Cieľ môže byť každodenný pohyb, návrat do posilňovne alebo nadväz",
+        "default": "Cieľ môže byť každodenný pohyb, návrat do posilňovne alebo nadväzujúca športová príprava. Podľa toho nastavíme ďalšie kroky a očakávania.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "rehab.guide.process",
+        "label": "Nadpis – Ako prebieha spolupráca",
+        "default": "Ako prebieha spolupráca",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "rehab.guide.step.0.title",
+        "label": "Podnadpis – Spoločný rozhovor",
+        "default": "Spoločný rozhovor",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "rehab.guide.step.0.text",
+        "label": "Text – Ujasníme si, čo chcete znovu zvládať, aké obmedzenia máte a aké o",
+        "default": "Ujasníme si, čo chcete znovu zvládať, aké obmedzenia máte a aké odporúčania ste dostali od zdravotníka.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "rehab.guide.step.1.title",
+        "label": "Podnadpis – Primerané pohybové úlohy",
+        "default": "Primerané pohybové úlohy",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "rehab.guide.step.1.text",
+        "label": "Text – Pozrieme sa na aktuálne možnosti pri jednoduchých cvikoch. Trénin",
+        "default": "Pozrieme sa na aktuálne možnosti pri jednoduchých cvikoch. Tréningové pozorovanie nenahrádza zdravotné vyšetrenie.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "rehab.guide.step.2.title",
+        "label": "Podnadpis – Vedený tréning",
+        "default": "Vedený tréning",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "rehab.guide.step.2.text",
+        "label": "Text – Pracujeme na vybraných pohyboch, technike a primeranej záťaži. Dô",
+        "default": "Pracujeme na vybraných pohyboch, technike a primeranej záťaži. Dôležitá je spätná väzba o tom, ako sa pri cvičení aj po ňom cítite.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "rehab.guide.step.3.title",
+        "label": "Podnadpis – Postupné nadväzovanie",
+        "default": "Postupné nadväzovanie",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "rehab.guide.step.3.text",
+        "label": "Text – Ak záťaž zvládate, môžeme pridávať náročnejšie úlohy. Pri nových ",
+        "default": "Ak záťaž zvládate, môžeme pridávať náročnejšie úlohy. Pri nových alebo zhoršujúcich sa ťažkostiach ďalší postup najprv riešime s príslušným zdravotníkom.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "rehab.guide.faq.title",
+        "label": "Nadpis – Čo sa nás najčastejšie pýtate",
+        "default": "Čo sa nás najčastejšie pýtate",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "rehab.guide.faq.0.question",
+        "label": "Otázka – Je táto služba zdravotnou fyzioterapiou?",
+        "default": "Je táto služba zdravotnou fyzioterapiou?",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "rehab.guide.faq.0.answer",
+        "label": "Text – Ide o vedený kondičný tréning a návrat k pohybu. Diagnostiku, lie",
+        "default": "Ide o vedený kondičný tréning a návrat k pohybu. Diagnostiku, liečbu a odbornú fyzioterapiu poskytuje príslušný zdravotnícky odborník. Tréning na jeho odporúčania môže nadviazať.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "rehab.guide.faq.1.question",
+        "label": "Otázka – Môžem prísť po úraze alebo operácii?",
+        "default": "Môžem prísť po úraze alebo operácii?",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "rehab.guide.faq.1.answer",
+        "label": "Text – Termín a vhodnú záťaž treba najprv posúdiť podľa vášho stavu a od",
+        "default": "Termín a vhodnú záťaž treba najprv posúdiť podľa vášho stavu a odporúčaní ošetrujúceho odborníka. Pred rezerváciou Mirovi povedzte, že riešite návrat po úraze alebo zákroku.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "rehab.guide.faq.2.question",
+        "label": "Otázka – Čo si priniesť na prvé stretnutie?",
+        "default": "Čo si priniesť na prvé stretnutie?",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "rehab.guide.faq.2.answer",
+        "label": "Text – Pohodlné oblečenie a obuv na cvičenie. Ak máte odporúčania alebo ",
+        "default": "Pohodlné oblečenie a obuv na cvičenie. Ak máte odporúčania alebo obmedzenia od lekára či fyzioterapeuta, prejdeme si ich osobne pri dohodnutí vhodného postupu.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "rehab.guide.booking",
+        "label": "Text – Máte konkrétny cieľ alebo otázku? Napíšte Mirovi a spoločne vyber",
+        "default": "Máte konkrétny cieľ alebo otázku? Napíšte Mirovi a spoločne vyberieme vhodný postup.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
       }
     ]
   },
@@ -1087,6 +1495,206 @@
         "type": "text",
         "max": 220,
         "group": "Detail služby"
+      },
+      {
+        "key": "running.guide.title",
+        "label": "Nadpis – Každý beh má mať svoj dôvod.",
+        "default": "Každý beh má mať svoj dôvod.",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "running.guide.lead",
+        "label": "Text – Bežecký plán vám pomáha spojiť ľahké behy, náročnejšie tréningy a",
+        "default": "Bežecký plán vám pomáha spojiť ľahké behy, náročnejšie tréningy a odpočinok do zmysluplného celku. Vychádzame z vašej súčasnej výkonnosti, cieľovej vzdialenosti a času, ktorý môžete príprave reálne venovať. Plán sa prispôsobuje vám a priebehu spolupráce.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "running.guide.benefit.0.title",
+        "label": "Podnadpis – Príprava na váš cieľ",
+        "default": "Príprava na váš cieľ",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "running.guide.benefit.0.text",
+        "label": "Text – Či chcete začať pravidelne behať, zvládnuť prvé preteky alebo sa ",
+        "default": "Či chcete začať pravidelne behať, zvládnuť prvé preteky alebo sa zlepšiť na známej vzdialenosti, potrebujeme poznať váš východiskový stav. Tempo aj objem preto vychádzajú z aktuálnych možností.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "running.guide.benefit.1.title",
+        "label": "Podnadpis – Rozdelenie intenzity",
+        "default": "Rozdelenie intenzity",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "running.guide.benefit.1.text",
+        "label": "Text – Ľahký beh, dlhší vytrvalostný tréning a svižnejšie úseky majú odl",
+        "default": "Ľahký beh, dlhší vytrvalostný tréning a svižnejšie úseky majú odlišnú úlohu. V pláne dostanú svoje miesto aj voľné dni. Vysvetlíme vám, na čo sa pri jednotlivých tréningoch zamerať.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "running.guide.benefit.2.title",
+        "label": "Podnadpis – Úpravy podľa reality",
+        "default": "Úpravy podľa reality",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "running.guide.benefit.2.text",
+        "label": "Text – Práca, rodina, únava aj zmena termínu pretekov ovplyvňujú príprav",
+        "default": "Práca, rodina, únava aj zmena termínu pretekov ovplyvňujú prípravu. Pri pravidelnej komunikácii môžeme plán upraviť podľa toho, čo ste skutočne absolvovali a ako ste tréning zvládli.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "running.guide.process",
+        "label": "Nadpis – Ako prebieha spolupráca",
+        "default": "Ako prebieha spolupráca",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "running.guide.step.0.title",
+        "label": "Podnadpis – Vstupné informácie",
+        "default": "Vstupné informácie",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "running.guide.step.0.text",
+        "label": "Text – Prejdeme si vaše ciele, posledné tréningy, dostupné dni a skúseno",
+        "default": "Prejdeme si vaše ciele, posledné tréningy, dostupné dni a skúsenosti s behom. Pomôžu aj aktuálne výsledky z pretekov alebo tréningové záznamy.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "running.guide.step.1.title",
+        "label": "Podnadpis – Nastavenie plánu",
+        "default": "Nastavenie plánu",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "running.guide.step.1.text",
+        "label": "Text – Dohodneme tréningové dni a primeraný začiatok. Jednotlivé behy do",
+        "default": "Dohodneme tréningové dni a primeraný začiatok. Jednotlivé behy dostanú účel a spôsob riadenia intenzity podľa dostupných údajov.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "running.guide.step.2.title",
+        "label": "Podnadpis – Tréning a spätná väzba",
+        "default": "Tréning a spätná väzba",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "running.guide.step.2.text",
+        "label": "Text – Vy absolvujete tréning a dáte vedieť, ako prebiehal. Dôležité sú ",
+        "default": "Vy absolvujete tréning a dáte vedieť, ako prebiehal. Dôležité sú nielen čísla z hodiniek, ale aj únava, regenerácia a váš pocit zo záťaže.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "running.guide.step.3.title",
+        "label": "Podnadpis – Priebežné vyhodnotenie",
+        "default": "Priebežné vyhodnotenie",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "running.guide.step.3.text",
+        "label": "Text – Podľa vývoja sa upravuje nadväzujúca príprava. Pri pretekovom cie",
+        "default": "Podľa vývoja sa upravuje nadväzujúca príprava. Pri pretekovom cieli zohľadníme aj termín štartu a prípravu na jeho konkrétne nároky.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "running.guide.faq.title",
+        "label": "Nadpis – Čo sa nás najčastejšie pýtate",
+        "default": "Čo sa nás najčastejšie pýtate",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "running.guide.faq.0.question",
+        "label": "Otázka – Funguje spolupráca aj na diaľku?",
+        "default": "Funguje spolupráca aj na diaľku?",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "running.guide.faq.0.answer",
+        "label": "Text – Áno, bežecké vedenie môže prebiehať online. Pred začiatkom si doh",
+        "default": "Áno, bežecké vedenie môže prebiehať online. Pred začiatkom si dohodneme spôsob odovzdávania plánu, tréningových záznamov a pravidelnej komunikácie.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "running.guide.faq.1.question",
+        "label": "Otázka – Potrebujem laktátový test?",
+        "default": "Potrebujem laktátový test?",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "running.guide.faq.1.answer",
+        "label": "Text – Nie je podmienkou každej spolupráce. Môže však spresniť nastaveni",
+        "default": "Nie je podmienkou každej spolupráce. Môže však spresniť nastavenie intenzity a poskytnúť užitočný východiskový bod. Vhodnosť testovania sa riadi vaším cieľom a skúsenosťami.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "running.guide.faq.2.question",
+        "label": "Otázka – Čo keď tréning nestihnem?",
+        "default": "Čo keď tréning nestihnem?",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "running.guide.faq.2.answer",
+        "label": "Text – Dajte Mirovi vedieť. Zmeškané tréningy nie je vhodné automaticky ",
+        "default": "Dajte Mirovi vedieť. Zmeškané tréningy nie je vhodné automaticky nahromadiť do ďalších dní. Nadväzujúci postup upravíme podľa situácie.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "running.guide.booking",
+        "label": "Text – Máte konkrétny cieľ alebo otázku? Napíšte Mirovi a spoločne vyber",
+        "default": "Máte konkrétny cieľ alebo otázku? Napíšte Mirovi a spoločne vyberieme vhodný postup.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
       }
     ]
   },
@@ -1168,8 +1776,8 @@
       },
       {
         "key": "lactate.p.2",
-        "label": "Text – Určenie aeróbneho a anaeróbneho prahu, tepových zón, temp a watto",
-        "default": "Určenie aeróbneho a anaeróbneho prahu, tepových zón, temp a wattov.",
+        "label": "Text – Odhad prahových oblastí a nastavenie zón podľa tepu a tempa alebo",
+        "default": "Odhad prahových oblastí a nastavenie zón podľa tepu a tempa alebo wattov podľa zvoleného testu.",
         "type": "textarea",
         "max": 3000,
         "group": "Detail služby"
@@ -1216,8 +1824,8 @@
       },
       {
         "key": "lactate.p.5",
-        "label": "Text – Počas testu využívame špičkové laboratórne senzory pre komplexný ",
-        "default": "Počas testu využívame špičkové laboratórne senzory pre komplexný obraz o vašom tele:",
+        "label": "Text – Laktátomer dopĺňame senzormi, ktoré pomáhajú vysvetliť reakciu te",
+        "default": "Laktátomer dopĺňame senzormi, ktoré pomáhajú vysvetliť reakciu tela na záťaž. Ich využitie sa riadi cieľom a podmienkami konkrétneho testu:",
         "type": "textarea",
         "max": 3000,
         "group": "Detail služby"
@@ -1232,24 +1840,24 @@
       },
       {
         "key": "lactate.p.7",
-        "label": "Text – Svalový oxymeter meriaci saturáciu kyslíka (SmO2) v svale.",
-        "default": "Svalový oxymeter meriaci saturáciu kyslíka (SmO2) v svale.",
+        "label": "Text – Sleduje lokálne okysličenie pracujúceho svalu (SmO₂). Tento údaj ",
+        "default": "Sleduje lokálne okysličenie pracujúceho svalu (SmO₂). Tento údaj dopĺňa laktát a tep pri hodnotení záťaže.",
         "type": "textarea",
         "max": 3000,
         "group": "Detail služby"
       },
       {
         "key": "lactate.p.8",
-        "label": "Text – Meranie teploty telesného jadra pre analýzu termoregulácie.",
-        "default": "Meranie teploty telesného jadra pre analýzu termoregulácie.",
+        "label": "Text – Odhaduje teplotu telesného jadra a umožňuje sledovať tepelnú záťa",
+        "default": "Odhaduje teplotu telesného jadra a umožňuje sledovať tepelnú záťaž počas výkonu.",
         "type": "textarea",
         "max": 3000,
         "group": "Detail služby"
       },
       {
         "key": "lactate.p.9",
-        "label": "Text – Analýza potu, dehydratácie a straty elektrolytov.",
-        "default": "Analýza potu, dehydratácie a straty elektrolytov.",
+        "label": "Text – Odhaduje potenie a straty sodíka počas záťaže. Údaje pomáhajú pri",
+        "default": "Odhaduje potenie a straty sodíka počas záťaže. Údaje pomáhajú pri plánovaní dopĺňania tekutín.",
         "type": "textarea",
         "max": 3000,
         "group": "Detail služby"
@@ -1269,6 +1877,270 @@
         "type": "text",
         "max": 220,
         "group": "Detail služby"
+      },
+      {
+        "key": "lactate.guide.title",
+        "label": "Nadpis – Spoznajte svoje zóny. Dajte tréningu smer.",
+        "default": "Spoznajte svoje zóny. Dajte tréningu smer.",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.lead",
+        "label": "Text – Laktátové testovanie je jednou z hlavných špecializácií Strengtho",
+        "default": "Laktátové testovanie je jednou z hlavných špecializácií StrengthofLife. Ukáže, ako vaše telo reaguje na postupne rastúcu intenzitu a ako sa pri záťaži mení koncentrácia laktátu v krvi. Výsledky spojíme s tepovou frekvenciou a tempom alebo výkonom. Z nameraných dát tak vzniknú praktické odporúčania pre váš ďalší tréning.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.benefit.0.title",
+        "label": "Podnadpis – Čo je laktátová krivka",
+        "default": "Čo je laktátová krivka",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.benefit.0.text",
+        "label": "Text – Laktát je prirodzenou súčasťou energetického metabolizmu a telo h",
+        "default": "Laktát je prirodzenou súčasťou energetického metabolizmu a telo ho využíva aj ako zdroj energie. Pri zvyšovaní záťaže sledujeme jeho koncentráciu v krvi. Krivka zachytáva tento priebeh a pomáha rozlíšiť intenzity, pri ktorých môžete budovať vytrvalosť, od tých, ktoré vyžadujú kratšie úseky a viac regenerácie.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.benefit.1.title",
+        "label": "Podnadpis – Zóny prispôsobené vám",
+        "default": "Zóny prispôsobené vám",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.benefit.1.text",
+        "label": "Text – Výpočet podľa veku alebo predvolené zóny v hodinkách nemusia vyst",
+        "default": "Výpočet podľa veku alebo predvolené zóny v hodinkách nemusia vystihovať vašu aktuálnu formu. Z merania odhadneme individuálne prahové oblasti a na ne nadviažeme tréningové zóny. Ich interpretácia vychádza z celého priebehu testu, nie z jedného univerzálneho čísla platného pre každého.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.benefit.2.title",
+        "label": "Podnadpis – Od výsledku k tréningu",
+        "default": "Od výsledku k tréningu",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.benefit.2.text",
+        "label": "Text – Cieľom je vedieť, ako intenzívne absolvovať ľahký tréning, tempov",
+        "default": "Cieľom je vedieť, ako intenzívne absolvovať ľahký tréning, tempové úseky či intervaly. Vysvetlíme si súvislosť medzi laktátom, tepom a tempom alebo wattmi podľa zvoleného typu testu. Pri opakovaní za porovnateľných podmienok sa dá sledovať, ako sa vaša reakcia na záťaž mení.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.process",
+        "label": "Nadpis – Ako prebieha laktátové testovanie",
+        "default": "Ako prebieha laktátové testovanie",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.step.0.title",
+        "label": "Podnadpis – Rozhovor a výber postupu",
+        "default": "Rozhovor a výber postupu",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.step.0.text",
+        "label": "Text – Prejdeme si váš šport, doterajší tréning, aktuálnu formu a cieľ. ",
+        "default": "Prejdeme si váš šport, doterajší tréning, aktuálnu formu a cieľ. Iné otázky rieši rekreačný bežec a iné človek pripravujúci sa na triatlon. Podľa toho sa dohodneme na vhodnej forme záťaže a priebehu testovania.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.step.1.title",
+        "label": "Podnadpis – Rozohriatie a stupňovaná záťaž",
+        "default": "Rozohriatie a stupňovaná záťaž",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.step.1.text",
+        "label": "Text – Po rozohriatí absolvujete postupne náročnejšie úseky. Ich intenzi",
+        "default": "Po rozohriatí absolvujete postupne náročnejšie úseky. Ich intenzita a trvanie sa riadia zvoleným protokolom a vašou pripravenosťou. Sledujeme reakciu na jednotlivé stupne záťaže, nielen konečné maximum.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.step.2.title",
+        "label": "Podnadpis – Malé odbery a súvisiace údaje",
+        "default": "Malé odbery a súvisiace údaje",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.step.2.text",
+        "label": "Text – V určených bodoch odoberieme malú vzorku kapilárnej krvi na meran",
+        "default": "V určených bodoch odoberieme malú vzorku kapilárnej krvi na meranie laktátu. Súčasne zaznamenávame tep a parametre výkonu. Doplnkové senzory pomáhajú zasadiť výsledok do širšieho kontextu podľa cieľa a podmienok merania.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.step.3.title",
+        "label": "Podnadpis – Rozbor a tréningové odporúčania",
+        "default": "Rozbor a tréningové odporúčania",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.step.3.text",
+        "label": "Text – Výsledky spoločne prejdeme zrozumiteľne, nie iba formou čísel. Vy",
+        "default": "Výsledky spoločne prejdeme zrozumiteľne, nie iba formou čísel. Vysvetlíme prahové oblasti, zóny a ich využitie vo vašej príprave. Odporúčania potom môžete premietnuť do vlastného tréningu alebo nadväzujúceho bežeckého plánu.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.callout.title",
+        "label": "Podnadpis – Údaje sú užitočné vtedy, keď im rozumiete.",
+        "default": "Údaje sú užitočné vtedy, keď im rozumiete.",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.callout.text",
+        "label": "Text – Najdôležitejší výstup testu je konkrétne rozhodnutie pre váš trén",
+        "default": "Najdôležitejší výstup testu je konkrétne rozhodnutie pre váš tréning: akú záťaž zvoliť, ako odlíšiť ľahké a náročné dni a čo sledovať pri ďalšom progrese. Práve preto sa venujeme aj spoločnému vysvetleniu výsledkov.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.faq.title",
+        "label": "Nadpis – Čo sa nás najčastejšie pýtate",
+        "default": "Čo sa nás najčastejšie pýtate",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.faq.0.question",
+        "label": "Otázka – Pre koho má test zmysel?",
+        "default": "Pre koho má test zmysel?",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.faq.0.answer",
+        "label": "Text – Pre rekreačných aj výkonnostných vytrvalcov, ktorí chcú lepšie ri",
+        "default": "Pre rekreačných aj výkonnostných vytrvalcov, ktorí chcú lepšie riadiť intenzitu tréningu. Pomôcť môže pri príprave na preteky, po období stagnácie aj pri nastavovaní nového tréningového bloku. Priebeh vždy prispôsobíme vašej úrovni a dohodnutému cieľu.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.faq.1.question",
+        "label": "Otázka – Je to to isté ako meranie VO₂max?",
+        "default": "Je to to isté ako meranie VO₂max?",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.faq.1.answer",
+        "label": "Text – Nie. Laktátový test sleduje koncentráciu laktátu pri záťaži. Pria",
+        "default": "Nie. Laktátový test sleduje koncentráciu laktátu pri záťaži. Priame stanovenie VO₂max si vyžaduje meranie dýchacích plynov. Svalové okysličenie z Moxy monitora je ďalší, odlišný údaj; nenahrádza priame meranie spotreby kyslíka.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.faq.2.question",
+        "label": "Otázka – Ako sa pripraviť a čo priniesť?",
+        "default": "Ako sa pripraviť a čo priniesť?",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.faq.2.answer",
+        "label": "Text – Prineste si športové oblečenie, vhodnú obuv, pitie a prípadne záz",
+        "default": "Prineste si športové oblečenie, vhodnú obuv, pitie a prípadne záznamy z posledných tréningov. Pred termínom si s Mirom dohodnite konkrétne pokyny k predchádzajúcej záťaži, jedlu a vybaveniu. Únava, strava a podmienky merania môžu výsledok ovplyvniť; na test neprichádzajte chorý ani výrazne vyčerpaný.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.faq.3.question",
+        "label": "Otázka – Dostanem aj hotový tréningový plán?",
+        "default": "Dostanem aj hotový tréningový plán?",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.faq.3.answer",
+        "label": "Text – Súčasťou testovania je rozbor nameraných údajov a odporúčania pre",
+        "default": "Súčasťou testovania je rozbor nameraných údajov a odporúčania pre nastavenie tréningu. Dlhodobý individuálny plán a pravidelné vedenie sú samostatnou formou spolupráce. Ak ich potrebujete, dohodneme si nadväzujúci postup.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.faq.4.question",
+        "label": "Otázka – Kedy test zopakovať?",
+        "default": "Kedy test zopakovať?",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.faq.4.answer",
+        "label": "Text – Podľa cieľa a priebehu prípravy, napríklad po ukončení tréningové",
+        "default": "Podľa cieľa a priebehu prípravy, napríklad po ukončení tréningového bloku. Rozhodujúce je, aby malo opakovanie jasný zmysel a aby sme čo najlepšie zachovali porovnateľné podmienky. Interval si dohodnete pri vyhodnotení.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.faq.5.question",
+        "label": "Otázka – Nahrádza test zdravotné vyšetrenie?",
+        "default": "Nahrádza test zdravotné vyšetrenie?",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.faq.5.answer",
+        "label": "Text – Test slúži na riadenie športového tréningu. Pri zdravotných obmed",
+        "default": "Test slúži na riadenie športového tréningu. Pri zdravotných obmedzeniach alebo návrate po ochorení najprv riešte vhodnosť záťaže s lekárom a informujte o tom trénera pred dohodnutím termínu.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "lactate.guide.booking",
+        "label": "Text – Máte konkrétny cieľ alebo otázku? Napíšte Mirovi a spoločne vyber",
+        "default": "Máte konkrétny cieľ alebo otázku? Napíšte Mirovi a spoločne vyberieme vhodný postup.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
       }
     ]
   },
@@ -1427,6 +2299,206 @@
         "type": "text",
         "max": 220,
         "group": "Referencie rodičov"
+      },
+      {
+        "key": "kids.guide.title",
+        "label": "Nadpis – Široký pohybový základ. Radosť zo športu.",
+        "default": "Široký pohybový základ. Radosť zo športu.",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "kids.guide.lead",
+        "label": "Text – Všeobecná športová príprava dáva deťom priestor rozvíjať rôzne po",
+        "default": "Všeobecná športová príprava dáva deťom priestor rozvíjať rôzne pohybové schopnosti. Striedame hry a cvičenia, pri ktorých sa učia behať, skákať, reagovať, udržať rovnováhu a spolupracovať. Cieľom je budovať základy využiteľné v ďalších športoch aj pozitívny vzťah k pravidelnému pohybu.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "kids.guide.benefit.0.title",
+        "label": "Podnadpis – Pohybová pestrosť",
+        "default": "Pohybová pestrosť",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "kids.guide.benefit.0.text",
+        "label": "Text – Deti skúšajú rozmanité úlohy namiesto jednostranného opakovania j",
+        "default": "Deti skúšajú rozmanité úlohy namiesto jednostranného opakovania jednej športovej činnosti. Rozvíjajú koordináciu, orientáciu v priestore a prácu s vlastným telom.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "kids.guide.benefit.1.title",
+        "label": "Podnadpis – Primerane veku",
+        "default": "Primerane veku",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "kids.guide.benefit.1.text",
+        "label": "Text – Mladšie deti sa učia najmä cez hru a jednoduché pohybové zadania.",
+        "default": "Mladšie deti sa učia najmä cez hru a jednoduché pohybové zadania. Starší postupne pracujú aj na technike pohybu, sile a kondícii. Náročnosť prispôsobujeme skupine a skúsenostiam.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "kids.guide.benefit.2.title",
+        "label": "Podnadpis – Pravidlá a spolupráca",
+        "default": "Pravidlá a spolupráca",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "kids.guide.benefit.2.text",
+        "label": "Text – Tréning je aj miestom, kde sa deti učia počúvať zadanie, rešpekto",
+        "default": "Tréning je aj miestom, kde sa deti učia počúvať zadanie, rešpektovať druhých a spolupracovať. Dôležité je zapojenie a postupný rozvoj, nie porovnávanie detí medzi sebou.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "kids.guide.process",
+        "label": "Nadpis – Ako prebieha spolupráca",
+        "default": "Ako prebieha spolupráca",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "kids.guide.step.0.title",
+        "label": "Podnadpis – Výber vhodnej skupiny",
+        "default": "Výber vhodnej skupiny",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "kids.guide.step.0.text",
+        "label": "Text – Pri prihlásení vyberiete vekovú skupinu. Ak si nie ste istý zarad",
+        "default": "Pri prihlásení vyberiete vekovú skupinu. Ak si nie ste istý zaradením alebo dieťa už športuje inde, poraďte sa s Mirom.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "kids.guide.step.1.title",
+        "label": "Podnadpis – Rozohriatie a pohybové hry",
+        "default": "Rozohriatie a pohybové hry",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "kids.guide.step.1.text",
+        "label": "Text – Začiatok tréningu pripraví deti na ďalšie aktivity. Hravé úlohy p",
+        "default": "Začiatok tréningu pripraví deti na ďalšie aktivity. Hravé úlohy pomáhajú so sústredením a zapojením celej skupiny.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "kids.guide.step.2.title",
+        "label": "Podnadpis – Pestré pohybové úlohy",
+        "default": "Pestré pohybové úlohy",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "kids.guide.step.2.text",
+        "label": "Text – Podľa veku nasledujú cvičenia zamerané na beh, skoky, rovnováhu, ",
+        "default": "Podľa veku nasledujú cvičenia zamerané na beh, skoky, rovnováhu, koordináciu alebo primeranú silu. Striedanie činností udržiava pozornosť a umožňuje skúšať rôzne zručnosti.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "kids.guide.step.3.title",
+        "label": "Podnadpis – Postupné napredovanie",
+        "default": "Postupné napredovanie",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "kids.guide.step.3.text",
+        "label": "Text – Pravidelnosť dáva priestor upevňovať zvládnuté zručnosti a nadväz",
+        "default": "Pravidelnosť dáva priestor upevňovať zvládnuté zručnosti a nadväzovať ďalšími úlohami. Tréner sleduje zapojenie detí a prispôsobuje zadania priebehu skupiny.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "kids.guide.faq.title",
+        "label": "Nadpis – Čo sa nás najčastejšie pýtate",
+        "default": "Čo sa nás najčastejšie pýtate",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "kids.guide.faq.0.question",
+        "label": "Otázka – Musí byť dieťa športovo nadané?",
+        "default": "Musí byť dieťa športovo nadané?",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "kids.guide.faq.0.answer",
+        "label": "Text – Nie. Všeobecná príprava je priestorom aj pre deti, ktoré si vzťah",
+        "default": "Nie. Všeobecná príprava je priestorom aj pre deti, ktoré si vzťah k športu ešte len vytvárajú. Dôležité je zvoliť primeranú skupinu a dať dieťaťu čas zvyknúť si.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "kids.guide.faq.1.question",
+        "label": "Otázka – Čo potrebuje na tréning?",
+        "default": "Čo potrebuje na tréning?",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "kids.guide.faq.1.answer",
+        "label": "Text – Pohodlné športové oblečenie, vhodnú obuv a vlastnú fľašu s vodou.",
+        "default": "Pohodlné športové oblečenie, vhodnú obuv a vlastnú fľašu s vodou. Konkrétne pokyny k prvému tréningu si potvrdíte pri prihlásení.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "kids.guide.faq.2.question",
+        "label": "Otázka – Ako dieťa prihlásim?",
+        "default": "Ako dieťa prihlásim?",
+        "type": "text",
+        "max": 220,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "kids.guide.faq.2.answer",
+        "label": "Text – Vyplňte prihlášku na tejto stránke a vyberte skupinu. Prihlášku p",
+        "default": "Vyplňte prihlášku na tejto stránke a vyberte skupinu. Prihlášku posiela rodič alebo zákonný zástupca. Účasť a dostupné miesto si následne potvrdíte s trénerom.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
+      },
+      {
+        "key": "kids.guide.booking",
+        "label": "Text – Máte konkrétny cieľ alebo otázku? Napíšte Mirovi a spoločne vyber",
+        "default": "Máte konkrétny cieľ alebo otázku? Napíšte Mirovi a spoločne vyberieme vhodný postup.",
+        "type": "textarea",
+        "max": 3000,
+        "group": "Vysvetlenie služby"
       },
       {
         "key": "kids.h2.1",

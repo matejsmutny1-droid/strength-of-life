@@ -1,30 +1,33 @@
 # Recenzie Google a QR na recepciu
 
-Overené 13. 12. 2026: profil **Strengthoflife**, Fullova 1, Rajec, otvára formulár na pridanie recenzie cez adresu v `data/google-reviews.json`. V čase kontroly profil zobrazoval „Žiadne recenzie“. Webový odkaz v profile už smeruje na `strengthoflife.sk`.
+## Aktuálny režim: ručná správa bez ďalších poplatkov
 
-Na pokyn vlastníka bola verejná sekcia s QR a výzvou odstránená. Homepage teraz nezobrazuje žiadnu sekciu recenzií a nenačítava `js/reviews.js` ani `css/reviews.css`. Dizajn budúcich kariet sa ukazuje iba v lokálnom náhľade mimo publikovaného repozitára. Tlačové QR podklady pre recepciu zostávajú samostatné. Pripravený kód pre skutočné Google údaje sa nepoužíva na verejnej stránke.
+Používateľ 14. 12. 2026 stanovil nulové dodatočné náklady. Web preto používa `mode: manual` v `data/google-reviews.json`. Nespúšťa Places API, platený widget ani novú fakturáciu. Existujúca databáza a oprávnenia administrácie zostávajú rovnaké.
 
-## Stav automatického načítania
+V profile **Strengthoflife**, Fullova 1, Rajec, bolo 14. 12. 2026 priamo overených 6 hodnotení s priemerom 5,0. Počiatočný výber obsahuje tri krátke, presné úryvky skutočných recenzií od Vladimíra Buchu, Patrika Klimeka a autora dani aug. Sú označené ako úryvky a odkazujú na profil Google, kde je dostupný celý originál. Podklady sú v `data/reviews-manual.json`. Nejde o ukážkové ani vymyslené recenzie. Celkový priemer sa nepočíta z vybraných kariet; zobrazuje stav skutočného profilu s dátumom overenia.
 
-**Zatiaľ nie je zapnuté.** Konfigurácia má prázdny `endpoint`. Frontend a serverová funkcia sú pripravené, ale chýba Google Places API prístup a jeho serverové nastavenie. Samotné pribudnutie recenzie na Google preto ešte nezobrazí kartu na webe.
+Homepage zobrazuje iba platné zverejnené záznamy. Pri prázdnom výbere sa skryje celá sekcia. QR ani výzva na napísanie recenzie sa na web nevracajú. Žiadne `aggregateRating` sa nepridáva do SEO údajov vlastnej firmy.
 
-Pred aktiváciou:
+## Postup pre Mira
 
-1. V oprávnenom Google Cloud projekte zapnúť Places API (New), nastaviť fakturáciu, obmedzenie kľúča na dané API a nízku kvótu podľa očakávanej návštevnosti. Každé načítanie sekcie môže vyvolať platenú požiadavku; obsah recenzií neukladáme ani necachujeme. Kľúč nevkladať do GitHubu, konfigurácie webu ani HTML.
-2. Doplniť verejné podmienky a informácie o ochrane údajov požadované Google Maps Platform; skontrolovať aktuálne pravidlá vrátane EEA podmienok pre daný účet. Aktuálne zdroje: [Place Details](https://developers.google.com/maps/documentation/places/web-service/place-details), [pravidlá a atribúcia](https://developers.google.com/maps/documentation/places/web-service/policies).
-3. V Supabase uložiť serverový secret `GOOGLE_PLACES_API_KEY` a nasadiť `klientsky-portal/supabase/functions/google-reviews/index.ts` ako `google-reviews` s `--no-verify-jwt`. Funkcia poskytuje iba verejné údaje jednej pevne určenej firmy; nečíta klientsku databázu. CORS nie je ochranou pred zneužitím kvóty, preto sú obmedzenia v Google Cloud nevyhnutné pred aktiváciou.
-4. Overiť úspešnú odpoveď pre Place ID `ChIJ4d1agon1FEcRcc3Hy6Y5djE`, správnu atribúciu a odkazy, potom nastaviť `endpoint` na `https://czcopmchkcakkhbhmtrb.supabase.co/functions/v1/google-reviews` a nasadiť web.
+1. Prihlásiť sa na `/admin/` trénerovým účtom a vybrať **Recenzie**.
+2. Pri novej recenzii na Google použiť **Zdieľať → Kopírovať odkaz**.
+3. V admine kliknúť **Pridať recenziu**, vyplniť meno, skutočný počet hviezdičiek, text alebo verný úryvok a zdrojový odkaz. Úryvok označiť príslušnou voľbou. Dátum možno ponechať prázdny, ak ho nepoznáme presne.
+4. Zvoliť poradie a **Zverejniť na stránke**, potom uložiť. Skryté záznamy možno neskôr zverejniť jedným kliknutím. Upravovať možno aj počiatočné tri recenzie.
+5. Podľa celého profilu Google aktualizovať aj celkový priemer, počet a dátum overenia. Nová recenzia sa sama z Googlu neprenesie.
 
-Places vracia najviac päť recenzií vybraných podľa relevantnosti Google, nie celý archív ani zaručene najnovšie. Sekcia obsahuje odkaz na celý profil, mená autorov, ich profilové odkazy/fotografie, ak sú dostupné, a odkazy na pôvodné recenzie. Pri chybe zdroja zostane výzva s QR použiteľná. Žiadne osobné údaje recenzentov sa neukladajú do našej databázy.
+Zápis využíva existujúci `save_site_content` RPC s kontrolou súbežných zmien a RLS pre rolu `trainer`. Záznamy sa ukladajú ako JSON do kľúčov `reviews.item.*`; súhrn do `reviews.summary`. Neprihlásený návštevník ani klient bez roly trénera nemôže zapisovať. Ukladať iba obsah verejných recenzií: tabuľka `site_content` je verejne čitateľná aj pre skryté záznamy. Skrývanie upravuje výber na homepage.
 
-## Tlač
+Verejný web spája základný výber s databázovými úpravami. Pri nedostupnej databáze použije overený počiatočný výber; nie je to synchronizácia s Googlom. Zmenu alebo odstránenie recenzie na Google treba premietnuť aj v admine.
 
-Hotové podklady sú `output/pdf/strengthoflife-google-recenzia-A4.pdf`, variant A5 a samostatný vysokokvalitný PNG v `output/images/strengthoflife-google-recenzia-qr.png`. QR v PDF je vektorový, má štyri voľné moduly na každej strane a opravný stupeň H. PDF obsahuje aj klikateľný odkaz. Tlačiť v skutočnej veľkosti (100 %), biele okolie QR zachovať.
+## Bezplatné možnosti automatiky
 
-Generovanie na macOS vyžaduje Python s ReportLab a Pillow, ImageMagick (`magick`) a systémové písma Arial/Arial Black:
+**Google Business Profile API je bez poplatku za používanie**, ale nejde o verejne dostupný zdroj ľubovoľnej firmy. Vyžaduje Google Cloud projekt, schválenie prístupu Googlom a autorizáciu vlastníka/správcu príslušného firemného profilu. Žiadateľ musí spĺňať podmienky Googlu vrátane overeného a aktívneho profilu najmenej 60 dní. Schválenie ani prístup Mirovho účtu v tomto projekte zatiaľ nemáme. Pozri [cenu](https://developers.google.com/my-business/content/pricing), [podmienky prístupu](https://developers.google.com/my-business/content/prereqs?hl=en) a [prehľad práce s recenziami](https://developers.google.com/my-business/content/review-data).
 
-```sh
-python3 scripts/build_review_print.py
-```
+**Places API nie je zvoleným riešením:** má síce bezplatnú mesačnú kvótu, ale vyžaduje fakturáciu a nad kvótu je platené. Používateľ nepovolil dodatočné náklady. Pripravená funkcia `klientsky-portal/supabase/functions/google-reviews/index.ts` nie je nasadená ani volaná; `endpoint` zostáva prázdny. Google demo kľúč je určený na prototypovanie, nie ako náhrada produkčného účtu. Nové externé widgety ani predplatné nepridávať.
 
-Generátor používa jediný overený cieľ z JSON konfigurácie pre SVG na webe, PNG aj oba plagáty. Pri zmene cieľa treba všetky výstupy znova vytvoriť a overiť skenovaním. Vydané A4/A5 PDF boli vyrenderované, vizuálne skontrolované a dekódované pomocou Apple Vision; všetky tri QR výstupy otvorili rovnaký overený cieľ.
+## Tlačový QR
+
+Samostatné A4/A5 PDF pre recepciu zostávajú v `output/pdf/`, PNG v `output/images/`. QR otvára overený formulár firmy s Place ID `ChIJ4d1agon1FEcRcc3Hy6Y5djE`. Na homepage sa nezobrazuje.
+
+Generovanie na macOS vyžaduje Python s ReportLab a Pillow, ImageMagick a systémové písma Arial/Arial Black: `python3 scripts/build_review_print.py`. Vydané tlačové podklady boli vyrenderované, vizuálne skontrolované a ich QR dekódované pomocou Apple Vision.

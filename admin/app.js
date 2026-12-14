@@ -1,5 +1,6 @@
 import { SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY, offerURL, offerImageURL, slugify, validateOffer, imageBucket } from '../js/offers-data.js?v=20261129-4';
 import { initContentEditor } from './content-editor.js?v=20261129-5';
+import { initReviewsEditor } from './reviews-editor.js?v=20261214-1';
 
 const authScreen = document.getElementById('auth-screen');
 const loginForm = document.getElementById('admin-login');
@@ -17,6 +18,7 @@ let objectURL;
 let authVersion = 0;
 let contentEditor;
 let contentOwner;
+let reviewsEditor;
 
 function message(id, value, error = false) {
     const target = document.getElementById(id);
@@ -139,6 +141,7 @@ async function enterAdmin(session) {
         user = null;
         dirty = false;
         if (dialog.open) dialog.close();
+        reviewsEditor?.discard();
         loginForm.reset();
         showLogin();
         return;
@@ -160,6 +163,10 @@ async function enterAdmin(session) {
             try { contentEditor = await initContentEditor(client); contentOwner = user.id; }
             catch (error) { message('content-status', error.message, true); }
         }
+        try {
+            if (!reviewsEditor) reviewsEditor = await initReviewsEditor(client);
+            else await reviewsEditor.reload();
+        } catch (error) { message('reviews-status', error.message, true); }
     } catch (error) {
         if (version === authVersion) showLogin('Overenie prístupu sa nepodarilo. Skontrolujte pripojenie a skúste to znova.');
     }
@@ -226,9 +233,7 @@ document.querySelectorAll('[data-close-editor]').forEach((button) => button.addE
 dialog.addEventListener('cancel', (event) => { event.preventDefault(); closeEditor(); });
 window.addEventListener('beforeunload', (event) => { if (dirty || working || contentEditor?.dirty) { event.preventDefault(); event.returnValue = ''; } });
 document.querySelectorAll('[data-admin-pane]').forEach((button) => button.addEventListener('click', () => {
-    const content = button.dataset.adminPane === 'content';
-    document.getElementById('content-pane').hidden = !content;
-    document.getElementById('offers-pane').hidden = content;
+    for (const pane of ['offers', 'content', 'reviews']) document.getElementById(`${pane}-pane`).hidden = button.dataset.adminPane !== pane;
     document.querySelectorAll('[data-admin-pane]').forEach((tab) => tab.classList.toggle('active', tab === button));
 }));
 form.addEventListener('input', () => { dirty = true; });
@@ -278,8 +283,10 @@ loginForm.addEventListener('submit', async (event) => {
 });
 document.getElementById('admin-logout').addEventListener('click', async () => {
     if (working) return;
+    if (reviewsEditor?.dirty && !window.confirm('Odhlásiť sa a zahodiť neuložené zmeny recenzie?')) return;
     if (contentEditor?.dirty && !window.confirm('Odhlásiť sa a zahodiť neuložené texty?')) return;
     contentEditor?.discard();
+    reviewsEditor?.discard();
     const { error } = await client.auth.signOut();
     if (error) message('workspace-status', 'Odhlásenie sa nepodarilo. Skúste to znova.', true);
 });

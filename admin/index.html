@@ -10,8 +10,8 @@
     <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48 64x64" type="image/x-icon">
     <link rel="icon" href="../favicon.png" sizes="192x192" type="image/png">
     <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-    <link rel="stylesheet" href="styles.css?v=20261129-4">
-    <script type="module" src="app.js?v=20261129-5"></script>
+    <link rel="stylesheet" href="styles.css?v=20261214-1">
+    <script type="module" src="app.js?v=20261214-1"></script>
 </head>
 <body>
     <header class="admin-header">
@@ -41,6 +41,7 @@
             <nav class="admin-tabs" aria-label="Časti administrácie">
                 <button type="button" class="active" data-admin-pane="offers">Ponuky a podujatia</button>
                 <button type="button" data-admin-pane="content">Texty a kontakty</button>
+                <button type="button" data-admin-pane="reviews">Recenzie</button>
             </nav>
             <div id="offers-pane">
             <div class="toolbar">
@@ -58,6 +59,20 @@
                     <div id="content-fields"></div>
                     <p class="status" id="content-status" role="status" aria-live="polite" tabindex="-1"></p>
                     <div class="content-actions"><button type="submit" class="button primary">Uložiť zmeny</button><button type="button" class="button secondary" id="reset-content">Obnoviť pôvodné texty tejto stránky</button></div>
+                </form>
+            </section>
+            <section id="reviews-pane" hidden>
+                <h2>Recenzie klientov z Google</h2>
+                <p class="hint">Bezplatná ručná správa. Novú recenziu pridajte podľa originálu na Google. Meno, počet hviezdičiek a znenie ponechajte verné zdroju. Samotné pribudnutie recenzie na Google ju na web neprenesie.</p>
+                <div class="toolbar"><button type="button" class="button primary" id="new-review">＋ Pridať recenziu</button><button type="button" class="button secondary" id="reload-reviews">Obnoviť zoznam</button></div>
+                <p class="status" id="reviews-status" role="status" aria-live="polite" tabindex="-1"></p>
+                <div id="admin-review-list"></div>
+                <form id="review-summary-form" class="review-summary-form">
+                    <h3>Celkové hodnotenie na Google</h3>
+                    <p class="hint">Prepíšte celkový priemer a počet zo skutočného profilu, nie iba priemer kariet vybraných na web. Pri pridávaní novej recenzie aktualizujte aj tieto údaje.</p>
+                    <div class="field-grid"><label>Priemer<input name="rating" type="number" min="1" max="5" step="0.1" required></label><label>Celkový počet hodnotení<input name="count" type="number" min="1" max="1000000" step="1" required></label></div>
+                    <label>Dátum overenia<input name="checkedAt" type="date" required></label>
+                    <button type="submit" class="button primary">Uložiť celkové hodnotenie</button>
                 </form>
             </section>
         </section>
@@ -78,6 +93,20 @@
                 <img id="image-preview" class="image-preview" alt="Náhľad fotografie ponuky">
                 <p class="status" id="editor-status" role="status" aria-live="polite" tabindex="-1"></p>
                 <div class="editor-footer"><button type="button" class="button secondary" data-close-editor>Zrušiť</button><button type="submit" class="button primary" id="save-offer">Uložiť koncept</button></div>
+            </form>
+        </dialog>
+        <dialog id="review-editor" aria-labelledby="review-editor-title">
+            <form id="review-form">
+                <div class="editor-heading"><h2 id="review-editor-title">Recenzia klienta</h2><button type="button" class="close-button" id="close-review-editor" aria-label="Zavrieť recenziu">×</button></div>
+                <label>Meno autora *<input name="author" required maxlength="160"></label>
+                <div class="field-grid"><label>Hviezdičky *<select name="rating" required><option value="5">5</option><option value="4">4</option><option value="3">3</option><option value="2">2</option><option value="1">1</option></select></label><label>Dátum recenzie<input name="date" type="date"></label></div>
+                <label>Text recenzie<textarea name="text" maxlength="4000" rows="6"></textarea></label>
+                <label class="review-checkbox"><input name="excerpt" type="checkbox"> Zobrazený text je iba úryvok recenzie</label>
+                <label>Odkaz na originál v Google Maps *<input name="source" type="url" required maxlength="1200" placeholder="https://maps.app.goo.gl/…"><small>Na Google použite pri konkrétnej recenzii Zdieľať → Kopírovať odkaz. Môžete vložiť aj odkaz na profil firmy.</small></label>
+                <label>Poradie na stránke<input name="order" type="number" min="0" max="9999" step="1" value="100" required><small>Nižšie číslo sa zobrazí skôr.</small></label>
+                <label class="review-checkbox"><input name="published" type="checkbox"> Zverejniť na stránke</label>
+                <p class="status" id="review-editor-status" role="status" aria-live="polite" tabindex="-1"></p>
+                <div class="editor-footer"><button type="button" class="button secondary" id="cancel-review-editor">Zrušiť</button><button type="submit" class="button primary">Uložiť recenziu</button></div>
             </form>
         </dialog>
     </main>
