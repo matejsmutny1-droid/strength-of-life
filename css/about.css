@@ -211,9 +211,16 @@
 }
 
 .collab-item {
+    display: block;
+    text-decoration: none;
     background: #fff;
     border: 1px solid #dcdcdc;
     padding: 30px;
+}
+
+.collab-item:hover,
+.collab-item:focus-visible {
+    border-color: #ff2a1a;
 }
 
 .collab-item h3 {

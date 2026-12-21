@@ -143,8 +143,8 @@
       },
       {
         "key": "home.p.1",
-        "label": "Text – Hľadáte trénera v Rajci? Som Miroslav Hájek. Osobný a kondičný tr",
-        "default": "Hľadáte trénera v Rajci? Som Miroslav Hájek. Osobný a kondičný tréning prispôsobím vašim cieľom - od správnej techniky po silu, vytrvalosť a lepší pohyb.",
+        "label": "Text – Som Miroslav Hájek. V centre StrengthofLife na Fullovej 1 v Rajci",
+        "default": "Som Miroslav Hájek. V centre StrengthofLife na Fullovej 1 v Rajci vás naučím základy silového tréningu, pripravím na preteky alebo vám podľa laktátového testu nastavím tréningové zóny.",
         "type": "textarea",
         "max": 3000,
         "group": "Úvod"
@@ -159,24 +159,24 @@
       },
       {
         "key": "home.h2.1",
-        "label": "Nadpis – KOMPLEXNÝ SYSTÉM VRCHOLNÉHO VÝKONU",
-        "default": "KOMPLEXNÝ SYSTÉM VRCHOLNÉHO VÝKONU",
+        "label": "Nadpis – TRÉNINGY A TESTOVANIE V RAJCI",
+        "default": "TRÉNINGY A TESTOVANIE V RAJCI",
         "type": "text",
         "max": 220,
         "group": "Služby"
       },
       {
         "key": "home.h3.0",
-        "label": "Podnadpis – Individuálny tréning",
-        "default": "Individuálny tréning",
+        "label": "Podnadpis – Individuálny silový tréning",
+        "default": "Individuálny silový tréning",
         "type": "text",
         "max": 220,
         "group": "Služby"
       },
       {
         "key": "home.p.2",
-        "label": "Text – Plán nastavený podľa vašich potrieb a fyziológie s dôrazom na tec",
-        "default": "Plán nastavený podľa vašich potrieb a fyziológie s dôrazom na techniku, balans a funkčnú silu.",
+        "label": "Text – Ukážem vám techniku cvikov a vyberieme záťaž, s ktorou zvládnete ",
+        "default": "Ukážem vám techniku cvikov a vyberieme záťaž, s ktorou zvládnete každé opakovanie. Postupne ju budeme zvyšovať.",
         "type": "textarea",
         "max": 3000,
         "group": "Služby"
@@ -191,8 +191,8 @@
       },
       {
         "key": "home.p.3",
-        "label": "Text – Rozvoj motoriky a disciplíny. Tvoríme pozitívny vzťah k pohybu ak",
-        "default": "Rozvoj motoriky a disciplíny. Tvoríme pozitívny vzťah k pohybu ako základ pre budúcnosť dieťaťa.",
+        "label": "Text – Pri hrách, behoch a skokoch si deti precvičia rovnováhu, koordiná",
+        "default": "Pri hrách, behoch a skokoch si deti precvičia rovnováhu, koordináciu aj rýchlosť.",
         "type": "textarea",
         "max": 3000,
         "group": "Služby"
@@ -207,8 +207,8 @@
       },
       {
         "key": "home.p.4",
-        "label": "Text – Návrat k aktivite bez obmedzení. Profesionálna obnova mobility a ",
-        "default": "Návrat k aktivite bez obmedzení. Profesionálna obnova mobility a sily po rôznych zraneniach.",
+        "label": "Text – Pri návrate k športu po zranení začneme pohybmi, ktoré zvládate, ",
+        "default": "Pri návrate k športu po zranení začneme pohybmi, ktoré zvládate, a postupne pridáme záťaž.",
         "type": "textarea",
         "max": 3000,
         "group": "Služby"
@@ -223,24 +223,24 @@
       },
       {
         "key": "home.p.5",
-        "label": "Text – Výrazný progres a systém. Analýza biomechaniky pre bežcov, ktorí ",
-        "default": "Výrazný progres a systém. Analýza biomechaniky pre bežcov, ktorí chcú rýchlosť bez bolesti.",
+        "label": "Text – Pripravujete sa na prvých päť kilometrov alebo na maratón? Beh aj",
+        "default": "Pripravujete sa na prvých päť kilometrov alebo na maratón? Beh aj oddych rozvrhneme podľa vášho cieľa a času.",
         "type": "textarea",
         "max": 3000,
         "group": "Služby"
       },
       {
-        "key": "home.h3.4",
-        "label": "Podnadpis – Ďalšie služby",
-        "default": "Ďalšie služby",
+        "key": "home.lactate.title",
+        "label": "Podnadpis – Laktátový test",
+        "default": "Laktátový test",
         "type": "text",
         "max": 220,
         "group": "Služby"
       },
       {
-        "key": "home.p.6",
-        "label": "Text – Test laktátovej krivky a kompletný prehľad služieb nájdete na jed",
-        "default": "Test laktátovej krivky a kompletný prehľad služieb nájdete na jednom mieste.",
+        "key": "home.lactate.summary",
+        "label": "Text – Ako rýchlo bežať ľahký tréning a kedy pridať? Podľa laktátovej kr",
+        "default": "Ako rýchlo bežať ľahký tréning a kedy pridať? Podľa laktátovej krivky, tepu a tempa vám nastavím tréningové zóny.",
         "type": "textarea",
         "max": 3000,
         "group": "Služby"
@@ -255,16 +255,16 @@
       },
       {
         "key": "home.h2.3",
-        "label": "Nadpis – Začnite ešte dnes",
-        "default": "Začnite ešte dnes",
+        "label": "Nadpis – Prvý tréning v Rajci",
+        "default": "Prvý tréning v Rajci",
         "type": "text",
         "max": 220,
         "group": "Výzva na kontakt"
       },
       {
         "key": "home.p.8",
-        "label": "Text – Pomáham klientom zlepšiť silu, kondíciu a zdravie cez individuáln",
-        "default": "Pomáham klientom zlepšiť silu, kondíciu a zdravie cez individuálny prístup a dlhodobý systém tréningu.",
+        "label": "Text – Napíšte mi, čo chcete zvládnuť a koľko času máte na tréning. Spol",
+        "default": "Napíšte mi, čo chcete zvládnuť a koľko času máte na tréning. Spoločne vyberieme, čím začať.",
         "type": "textarea",
         "max": 3000,
         "group": "Výzva na kontakt"
@@ -469,56 +469,56 @@
       },
       {
         "key": "about.p.13",
-        "label": "Text – Pracujem so širokým spektrom klientov, od začínajúcich športovcov",
-        "default": "Pracujem so širokým spektrom klientov, od začínajúcich športovcov až po profesionálov. Každý tréningový plán vytváram individuálne podľa cieľov, výkonnosti a aktuálneho stavu klienta.",
+        "label": "Text – V centre StrengthofLife na Fullovej 1 v Rajci trénujem deti aj do",
+        "default": "V centre StrengthofLife na Fullovej 1 v Rajci trénujem deti aj dospelých. Na úvod si povieme, ako sa teraz hýbete a čo chcete zvládnuť. Podľa toho vyberieme cviky, záťaž a počet tréningov v týždni.",
         "type": "textarea",
         "max": 3000,
         "group": "Spolupráca"
       },
       {
         "key": "about.p.14",
-        "label": "Text – Mládež a rozvoj pohybového talentu",
-        "default": "Mládež a rozvoj pohybového talentu",
+        "label": "Text – Športová príprava detí",
+        "default": "Športová príprava detí",
         "type": "textarea",
         "max": 3000,
         "group": "Spolupráca"
       },
       {
         "key": "about.p.15",
-        "label": "Text – Dospelí a rozvoj funkčnej sily",
-        "default": "Dospelí a rozvoj funkčnej sily",
+        "label": "Text – Individuálny silový tréning",
+        "default": "Individuálny silový tréning",
         "type": "textarea",
         "max": 3000,
         "group": "Spolupráca"
       },
       {
         "key": "about.p.16",
-        "label": "Text – Rehabilitácie a návrat po zraneniach",
-        "default": "Rehabilitácie a návrat po zraneniach",
+        "label": "Text – Návrat k pohybu po zranení",
+        "default": "Návrat k pohybu po zranení",
         "type": "textarea",
         "max": 3000,
         "group": "Spolupráca"
       },
       {
         "key": "about.p.17",
-        "label": "Text – Maximálny športový výkon",
-        "default": "Maximálny športový výkon",
+        "label": "Text – Laktátový test a tréningové zóny",
+        "default": "Laktátový test a tréningové zóny",
         "type": "textarea",
         "max": 3000,
         "group": "Spolupráca"
       },
       {
         "key": "about.h2.3",
-        "label": "Nadpis – Pripravený posunúť svoje telo na vyššiu úroveň?",
-        "default": "Pripravený posunúť svoje telo na vyššiu úroveň?",
+        "label": "Nadpis – Kde začať?",
+        "default": "Kde začať?",
         "type": "text",
         "max": 220,
         "group": "Výzva na kontakt"
       },
       {
         "key": "about.p.18",
-        "label": "Text – Či už chceš schudnúť, nabrať silu, zbaviť sa bolesti alebo zlepši",
-        "default": "Či už chceš schudnúť, nabrať silu, zbaviť sa bolesti alebo zlepšiť športový výkon, vytvoríme plán presne podľa tvojich cieľov.",
+        "label": "Text – Napíšte mi, s čím potrebujete pomôcť. Na konzultácii preberieme v",
+        "default": "Napíšte mi, s čím potrebujete pomôcť. Na konzultácii preberieme vaše možnosti a dohodneme sa na ďalšom postupe.",
         "type": "textarea",
         "max": 3000,
         "group": "Výzva na kontakt"
@@ -547,8 +547,8 @@
       },
       {
         "key": "services.h1.0",
-        "label": "Hlavný nadpis – AKO TI VIEM POMÔCŤ",
-        "default": "AKO TI VIEM POMÔCŤ",
+        "label": "Hlavný nadpis – TRÉNINGY A TESTOVANIE V RAJCI",
+        "default": "TRÉNINGY A TESTOVANIE V RAJCI",
         "type": "text",
         "max": 220,
         "group": "Prehľad služieb"
@@ -627,8 +627,8 @@
       },
       {
         "key": "services.p.4",
-        "label": "Text – Presná diagnostika aktuálnej kondície pre efektívnejšie nastaveni",
-        "default": "Presná diagnostika aktuálnej kondície pre efektívnejšie nastavenie tréningu a výkonu.",
+        "label": "Text – Meranie laktátu pri rastúcej záťaži a nastavenie tréningových zón",
+        "default": "Meranie laktátu pri rastúcej záťaži a nastavenie tréningových zón podľa tepu a tempa alebo výkonu.",
         "type": "textarea",
         "max": 3000,
         "group": "Prehľad služieb"
@@ -1061,8 +1061,8 @@
       },
       {
         "key": "strength.guide.booking",
-        "label": "Text – Máte konkrétny cieľ alebo otázku? Napíšte Mirovi a spoločne vyber",
-        "default": "Máte konkrétny cieľ alebo otázku? Napíšte Mirovi a spoločne vyberieme vhodný postup.",
+        "label": "Text – Chcete začať so silovým tréningom v Rajci? Napíšte mi, či už cvič",
+        "default": "Chcete začať so silovým tréningom v Rajci? Napíšte mi, či už cvičíte, čo chcete zlepšiť a ktoré dni vám vyhovujú.",
         "type": "textarea",
         "max": 3000,
         "group": "Vysvetlenie služby"
@@ -1379,8 +1379,8 @@
       },
       {
         "key": "rehab.guide.booking",
-        "label": "Text – Máte konkrétny cieľ alebo otázku? Napíšte Mirovi a spoločne vyber",
-        "default": "Máte konkrétny cieľ alebo otázku? Napíšte Mirovi a spoločne vyberieme vhodný postup.",
+        "label": "Text – Napíšte mi, ku ktorému športu alebo bežnej činnosti sa chcete vrá",
+        "default": "Napíšte mi, ku ktorému športu alebo bežnej činnosti sa chcete vrátiť. Dohodneme si úvodnú konzultáciu v Rajci.",
         "type": "textarea",
         "max": 3000,
         "group": "Vysvetlenie služby"
@@ -1697,8 +1697,8 @@
       },
       {
         "key": "running.guide.booking",
-        "label": "Text – Máte konkrétny cieľ alebo otázku? Napíšte Mirovi a spoločne vyber",
-        "default": "Máte konkrétny cieľ alebo otázku? Napíšte Mirovi a spoločne vyberieme vhodný postup.",
+        "label": "Text – Napíšte mi, koľko kilometrov týždenne teraz beháte, na akú trať s",
+        "default": "Napíšte mi, koľko kilometrov týždenne teraz beháte, na akú trať sa chystáte a kedy máte preteky.",
         "type": "textarea",
         "max": 3000,
         "group": "Vysvetlenie služby"
@@ -2143,8 +2143,8 @@
       },
       {
         "key": "lactate.guide.booking",
-        "label": "Text – Máte konkrétny cieľ alebo otázku? Napíšte Mirovi a spoločne vyber",
-        "default": "Máte konkrétny cieľ alebo otázku? Napíšte Mirovi a spoločne vyberieme vhodný postup.",
+        "label": "Text – Máte záujem o laktátový test v Rajci? Napíšte mi, akému športu sa",
+        "default": "Máte záujem o laktátový test v Rajci? Napíšte mi, akému športu sa venujete a na čo sa pripravujete. Dohodneme si termín aj spôsob testovania.",
         "type": "textarea",
         "max": 3000,
         "group": "Vysvetlenie služby"
@@ -2501,8 +2501,8 @@
       },
       {
         "key": "kids.guide.booking",
-        "label": "Text – Máte konkrétny cieľ alebo otázku? Napíšte Mirovi a spoločne vyber",
-        "default": "Máte konkrétny cieľ alebo otázku? Napíšte Mirovi a spoločne vyberieme vhodný postup.",
+        "label": "Text – Neviete, ktorú skupinu v Rajci vybrať? Napíšte mi vek dieťaťa a a",
+        "default": "Neviete, ktorú skupinu v Rajci vybrať? Napíšte mi vek dieťaťa a aké pohybové aktivity ho bavia.",
         "type": "textarea",
         "max": 3000,
         "group": "Vysvetlenie služby"
